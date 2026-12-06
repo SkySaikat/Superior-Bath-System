@@ -1,0 +1,32 @@
+[
+  {
+    "id": "texture-water-navy",
+    "purpose": "Abstract background texture for dark sections and the 404 page. Not a project photo.",
+    "aspect": "16:9",
+    "prompt": "Abstract macro photograph of gentle water ripples in deep navy blue and bright sky blue, soft light caustics, smooth and calm, no objects, no text, no logos, no people. Clean and modern, suitable as a website section background."
+  },
+  {
+    "id": "pattern-tile-soft",
+    "purpose": "Subtle light tile pattern for alternating section backgrounds. Not a product swatch.",
+    "aspect": "1:1",
+    "prompt": "Seamless-looking close-up of glossy white and pale grey square ceramic wall tiles with thin light grout lines, soft even lighting, very low contrast, minimal, no objects, no text, no logos."
+  },
+  {
+    "id": "concept-hard-water",
+    "purpose": "Concept image for blog posts about hard water and glass shower doors. Illustrative, not a customer project.",
+    "aspect": "3:2",
+    "prompt": "Close-up photograph of clear water droplets and light mineral spots on a glass surface, soft daylight from the side, shallow depth of field, cool blue-grey tones, no people, no text, no logos."
+  },
+  {
+    "id": "concept-spa-still-life",
+    "purpose": "Neutral lifestyle still life for generic blog thumbnails and OG backgrounds. Illustrative, not a customer project.",
+    "aspect": "3:2",
+    "prompt": "Bright minimal still life on a pale stone shelf: two folded white towels, a small sprig of eucalyptus in a glass, a bar of soap, soft morning window light, white and soft grey with a hint of navy blue, shallow depth of field, no people, no text, no logos, no bathtub or shower visible."
+  },
+  {
+    "id": "concept-sky-gradient",
+    "purpose": "Soft sky-blue gradient with light haze for hero fallbacks behind text. Abstract.",
+    "aspect": "16:9",
+    "prompt": "Very soft abstract gradient from pale sky blue to white with a faint light haze, smooth and minimal, no objects, no text, no logos."
+  }
+]

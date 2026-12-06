@@ -1,0 +1,9 @@
+{
+  "id": "concept-spa-still-life",
+  "model": "gemini-3.1-flash-image",
+  "purpose": "Neutral lifestyle still life for generic blog thumbnails and OG backgrounds. Illustrative, not a customer project.",
+  "prompt": "Bright minimal still life on a pale stone shelf: two folded white towels, a small sprig of eucalyptus in a glass, a bar of soap, soft morning window light, white and soft grey with a hint of navy blue, shallow depth of field, no people, no text, no logos, no bathtub or shower visible.",
+  "aspect": "3:2",
+  "generated": "2026-12-06T21:03:51.839Z",
+  "generatedByAI": true
+}

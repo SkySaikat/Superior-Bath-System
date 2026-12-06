@@ -1,0 +1,9 @@
+{
+  "id": "concept-sky-gradient",
+  "model": "gemini-3.1-flash-image",
+  "purpose": "Soft sky-blue gradient with light haze for hero fallbacks behind text. Abstract.",
+  "prompt": "Very soft abstract gradient from pale sky blue to white with a faint light haze, smooth and minimal, no objects, no text, no logos.",
+  "aspect": "16:9",
+  "generated": "2026-12-06T21:03:58.602Z",
+  "generatedByAI": true
+}

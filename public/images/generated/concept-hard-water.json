@@ -1,0 +1,9 @@
+{
+  "id": "concept-hard-water",
+  "model": "gemini-3.1-flash-image",
+  "purpose": "Concept image for blog posts about hard water and glass shower doors. Illustrative, not a customer project.",
+  "prompt": "Close-up photograph of clear water droplets and light mineral spots on a glass surface, soft daylight from the side, shallow depth of field, cool blue-grey tones, no people, no text, no logos.",
+  "aspect": "3:2",
+  "generated": "2026-12-06T21:03:44.696Z",
+  "generatedByAI": true
+}

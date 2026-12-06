@@ -1,6 +1,6 @@
 # Superior Bath System: WordPress → Next.js migration
 
-Planning and preparation package for rebuilding https://www.superiorbathsystem.com/ (WordPress + Elementor) as a Next.js site. **Nothing in the Next.js app has been built yet.** This folder is the plan; `migration/` is the prepared data; `scripts/` regenerates it.
+Planning package and build for https://www.superiorbathsystem.com/ (WordPress + Elementor → Next.js). This folder is the plan; `migration/` is the prepared data; `scripts/` regenerates it. **The site is built; see [14-build-notes.md](14-build-notes.md) for how to run it and what is still open.**
 
 Prepared 2026-12-07 from: the WordPress export (2026-12-06), a full crawl of the live site, the Elementor connector, Google Search Console and Ahrefs (project 6149432), and the Redirection plugin read from wp-admin.
 
@@ -22,6 +22,7 @@ Prepared 2026-12-07 from: the WordPress export (2026-12-06), a full crawl of the
 | 11 | [Testing and QA](11-testing-qa.md) | Automated and manual checks before launch |
 | 12 | [Launch checklist](12-launch-checklist.md) | Cutover day and the 30 days after |
 | 13 | [Open questions](13-open-questions.md) | Decisions needed from Built Right Digital / the client |
+| 14 | [Build notes](14-build-notes.md) | What was built, how to run it, verification results, what is not done |
 | A1 | [Appendix: redirect table](appendix-redirects.md) | Generated from `migration/data/redirects.json` |
 | A2 | [Appendix: URL groups](appendix-url-groups.md) | Generated lists per template |
 

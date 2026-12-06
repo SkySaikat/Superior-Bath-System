@@ -1,0 +1,9 @@
+{
+  "id": "pattern-tile-soft",
+  "model": "gemini-3.1-flash-image",
+  "purpose": "Subtle light tile pattern for alternating section backgrounds. Not a product swatch.",
+  "prompt": "Seamless-looking close-up of glossy white and pale grey square ceramic wall tiles with thin light grout lines, soft even lighting, very low contrast, minimal, no objects, no text, no logos.",
+  "aspect": "1:1",
+  "generated": "2026-12-06T21:03:36.570Z",
+  "generatedByAI": true
+}

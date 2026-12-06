@@ -1,0 +1,9 @@
+{
+  "id": "texture-water-navy",
+  "model": "gemini-3.1-flash-image",
+  "purpose": "Abstract background texture for dark sections and the 404 page. Not a project photo.",
+  "prompt": "Abstract macro photograph of gentle water ripples in deep navy blue and bright sky blue, soft light caustics, smooth and calm, no objects, no text, no logos, no people. Clean and modern, suitable as a website section background.",
+  "aspect": "16:9",
+  "generated": "2026-12-06T21:03:29.899Z",
+  "generatedByAI": true
+}

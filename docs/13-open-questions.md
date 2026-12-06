@@ -17,7 +17,8 @@ Each has a recommended default so work can proceed; the first two block the buil
 | Q11 | Source file for the homepage hero video, and a set of real project photos (20–40) for heroes and gallery | Screens currently show an empty grey hero when the video does not load | Client supplies; otherwise use the best gallery images |
 | Q12 | Hosting and repository: Vercel? Which Git host? Is committing 108 MB of media and 30 MB of screenshots acceptable, or use Git LFS / object storage? | Affects redirects, image optimisation, repo size | Vercel; media in the repo under `public/` for simplicity unless the host limits size |
 | Q13 | Export of Header Footer Code Manager and WPCode snippets, and a list of what GTM fires | Scripts outside Elementor's custom code are not in the export | Agency exports from wp-admin before the freeze |
-| Q14 | **Gemini API key.** The original request said a key was being provided, but none was in the message | Needed only if images are generated (doc 09) | Send it outside the repo; it goes in `.env.local` as `GEMINI_API_KEY` |
+| Q14 | ~~Gemini API key~~ Received later in chat and stored in the git-ignored `.env.local`. Used for 5 concept and background images. **The key was pasted into a chat, so rotate it when the project is finished** | Key hygiene | Rotate after launch |
+| Q17 | Vector or high-resolution colour logo, and an official favicon | The only colour logo on the site is 160×39 px | Client supplies SVG |
 | Q15 | Who edits content after launch, and how often (posts, events, offers)? | Decides whether markdown-in-repo is enough or a headless CMS is needed | Markdown in repo for launch; add a CMS for posts, events and offers if non-developers edit weekly |
 | Q16 | Keep Search Atlas OTTO? | It rewrites tags at render time through a WordPress plugin and will not run on the new site unless its script is installed | Do not install; its current output is already captured as the static values |
 
@@ -43,7 +44,7 @@ Each has a recommended default so work can proceed; the first two block the buil
 
 ## Not done in this package
 
-- No Next.js code, no deployment, no changes to the live WordPress site.
+- (Superseded: the Next.js app has since been built, see 14-build-notes.md.) No deployment and no changes to the live WordPress site.
 - Scheduled and draft items were inventoried but their bodies were not extracted.
 - Funnelforms step definitions, popup contents and Elementor form actions were identified but not yet exported.
 - The cleanup pass on extracted bodies (doc 06) is specified, not yet run.

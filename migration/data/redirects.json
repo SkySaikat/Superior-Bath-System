@@ -1130,6 +1130,16 @@
   "note": ""
  },
  {
+  "source": "/author/kevinmbuiltrightdigital-com/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
   "source": "/showers/",
   "destination": "/replacement-showers/",
   "permanent": true,

@@ -21,6 +21,7 @@ L = lambda n: json.load(open(os.path.join(D, n), encoding='utf-8'))
 
 # Hand-mapped targets for dead URLs that still have backlinks / impressions / repeated 404 hits.
 MANUAL = {
+    '/author/kevinmbuiltrightdigital-com/': '/blog/',  # archive named after a staff email address
     '/showers/': '/replacement-showers/', '/showers/tub-shower-conversion/': '/tub-to-shower-conversion/', '/showers/ada-compliant-showers/': '/accessible-bathrooms/',
     '/about/': '/about-us/', '/about/why-easycare/': '/about-us/', '/aboutus/': '/about-us/', '/bathtubs/': '/replacement-bathtubs/', '/bathtubs/bathtub-liners/': '/replacement-bathtubs/',
     '/bathtubs/bathtub-options/': '/replacement-bathtubs/', '/projects/': '/gallery/', '/contact/': '/contact-us/', '/contactus/': '/contact-us/', '/get-a-quote/': '/get-free-quote/',
