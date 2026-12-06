@@ -1,0 +1,265 @@
+{
+ "url": "https://www.superiorbathsystem.com/event/mansfield-mushroom-festival-and-car-show/",
+ "meta": {
+  "description": "Explore custom bath remodeling solutions with Superior Bath System at the Mansfield Mushroom Festival and Car Show in Parke County. Get a free quote!",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "link:canonical": "https://www.superiorbathsystem.com/event/mansfield-mushroom-festival-and-car-show/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "Mansfield Mushroom Festival & Car Show: Explore Bathroom Remodeling Solutions | Superior Bath System",
+  "og:description": "Explore custom bath remodeling solutions with Superior Bath System at the Mansfield Mushroom Festival and Car Show in Parke County. Get a free quote!",
+  "og:url": "https://www.superiorbathsystem.com/event/mansfield-mushroom-festival-and-car-show/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/04/0427-0429_MansfieldMushroomFestival.png",
+  "og:image:width": "1920",
+  "og:image:height": "1080",
+  "og:image:type": "image/png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Mansfield Mushroom Festival & Car Show: Explore Bathroom Remodeling Solutions | Superior Bath System",
+  "twitter:description": "Explore custom bath remodeling solutions with Superior Bath System at the Mansfield Mushroom Festival and Car Show in Parke County. Get a free quote!",
+  "twitter:label1": "Est. reading time",
+  "twitter:data1": "2 minutes",
+  "twitter:image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/04/0427-0429_MansfieldMushroomFestival-1024x576.png"
+ },
+ "title_tag": "Mansfield Mushroom Festival & Car Show: Explore Bathroom Remodeling Solutions | Superior Bath System",
+ "h1": [
+  "Mansfield Mushroom Festival and Car Show"
+ ],
+ "body_class": "wp-singular tribe_events-template-default single single-tribe_events postid-17313 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-events-page-template tribe-no-js tribe-filter-live hello-elementor-default events-single tribe-events-style-full tribe-events-style-theme elementor-default elementor-kit-21",
+ "elementor_templates": [
+  [
+   "header",
+   "192"
+  ],
+  [
+   "section",
+   "15641"
+  ],
+  [
+   "footer",
+   "195"
+  ],
+  [
+   "popup",
+   "18068"
+  ],
+  [
+   "popup",
+   "188"
+  ],
+  [
+   "widget",
+   "15799"
+  ]
+ ],
+ "widgets": {
+  "heading": 17,
+  "icon-list": 6,
+  "html": 5,
+  "image": 4,
+  "text-editor": 4,
+  "nav-menu": 3,
+  "spacer": 2,
+  "divider": 2,
+  "form": 2,
+  "button": 1,
+  "social-icons": 1,
+  "premium-addon-fancy-text": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": []
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Events",
+       "item": "https://www.superiorbathsystem.com/events/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Mansfield Mushroom Festival and Car Show"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  }
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "18068",
+    "form_id": "5b478c3",
+    "queried_id": "17313"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif",
+   "alt": "Loading Events",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2026/04/0427-0429_MansfieldMushroomFestival.png",
+   "alt": "Mansfield Mushroom Festival logo featuring morel mushrooms on a grassy background, promoting the April 2026 event in Mansfield, Indiana.",
+   "width": "1920",
+   "height": "1080"
+  }
+ ],
+ "links": [
+  {
+   "href": "/events/",
+   "text": "« All Events"
+  },
+  {
+   "href": "/",
+   "text": "**Click here to schedule your Free In-Home Estimate**"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "(317) 942-3277"
+  },
+  {
+   "href": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20260427T080000/20260429T170000&text=Mansfield%20Mushroom%20Festival%20and%20Car%20Show&details=%3Ch2%3E%3Cstrong%3EJoin+Superior+Bath+System+at+the+Mansfield+Mushroom+Festival+%26amp%3B+Car+Show%21%3C%2Fstrong%3E%3C%2Fh2%3EExperience+the+best+of+Parke+County%E2%80%94from+famous+mushroom+auctions+to+stunning+bathroom+transformations.%3Cp+class%3D%22p1%22%3E%3Cb%3EEvent+Details%3C%2Fb%3E%3C%2Fp%3E+%3Ctable+class%3D%22t1%22+cellspacing%3D%220%22+cellpadding%3D%220%22%3E%3Ctbody%3E%3Ctr%3E%3Ctd+class%3D%22td1%22+valign%3D%22middle%22%3E%3C%2Ftd%3E%3Ctd+class%3D%22td2%22+valign%3D%22middle%22%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd+class%3D%22td1%22+valign%3D%22middle%22%3E%3Cp+class%3D%22p3%22%3E%3Cb%3EDate%3A%3C%2Fb%3E%3Cb%3E%3C%2Fb%3E%3C%2Fp%3E+%3C%2Ftd%3E%3Ctd+class%3D%22td2%22+valign%3D%22middle%22%3E%3Cp+class%3D%22p3%22%3EApril+27th+%E2%80%93+April+29th%3C%2Fp%3E+%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd+class%3D%22td3%22+valign%3D%22middle%22%3E%3Cp+class%3D%22p3%22%3E%3Cb%3ELocation%3A%3C%2Fb%3E%3Cb%3E%3C%2Fb%3E%3C%2Fp%3E+%3C%2Ftd%3E%3Ctd+class%3D%22td4%22+valign%3D%22middle%22%3E%3Cp+class%3D%22p3%22%3EMansfield%2C+Indiana+%28Parke+County%29%3C%2Fp%3E+%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd+class%3D%22td5%22+valign%3D%22middle%22%3E%3Cp+class%3D%22p3%22%3E%3Cb%3EAdmission%3A%3C%2Fb%3E%3Cb%3E%3C%2Fb%3E%3C%2Fp%3E+%3C%2Ftd%3E%3Ctd+class%3D%22td6%22+valign%3D%22middle%22%3E%3Cp+class%3D%22p3%22%3EFree+to+the+public%3C%2Fp%3E+%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd+class%3D%22td5%22+valign%3D%22middle%22%3C%2Ftr%3E%3C%2Ftbody%3E%3C%2Ftable%3E+%28View+Full+event+Description+Here%3A+https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2Fmansfield-mushroom-festival-and-car-show%2F%29&location=Mansfield,%20Indiana%20(Parke%20County),%20Mansfield,%20Indiana%20(Located%20on%20SR%2059,%206%20miles%20south%20of%20US%2036)&trp=false&ctz=UTC-5&sprop=website:https://www.superiorbathsystem.com",
+   "text": "Google Calendar"
+  },
+  {
+   "href": "/event/mansfield-mushroom-festival-and-car-show/?ical=1",
+   "text": "iCalendar"
+  },
+  {
+   "href": "https://outlook.office.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2026-04-27T08%3A00%3A00-04%3A00&enddt=2026-04-29T17%3A00%3A00-04%3A00&location=Mansfield,%20Indiana%20(Parke%20County),%20Mansfield,%20Indiana%20(Located%20on%20SR%2059,%206%20miles%20south%20of%20US%2036)&subject=Mansfield%20Mushroom%20Festival%20and%20Car%20Show&body=Join%20Superior%20Bath%20System%20at%20the%20Mansfield%20Mushroom%20Festival%20%26amp%3B%20Car%20Show%21Experience%20the%20best%20of%20Parke%20County%E2%80%94from%20famous%20mushroom%20auctions%20to%20stunning%20bathroom%20transformations.%3Cp%20class%3D%22p1%22%3EEvent%20Details%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EDate%3A%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EApril%2027th%20%E2%80%93%20April%2029th%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3ELocation%3A%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EMansfield%2C%20Indiana%20%28Parke%20County%29%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EAdmission%3A%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EFree%20to%20the%20public%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EBooth%3A%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EVisit%20the%20Superior%20Bath%20System%20display%20in%20the%20vendor%20area%21%3C%2Fp%3E%3Cp%20class%3D%22p4%22%3E%3C%2Fp%3E%3Cp%20class%3D%22p1%22%3EAbout%20the%20Event%3C%2Fp%3E%3Cp%20class%3D%22p5%22%3ESpring%20in%20Indiana%20officially%20begins%20at%20the%20Mansfield%20Mushroom%20Festival.%20Located%20in%20the%20heart%20of%20Parke%20County%2C%20this%20weekend-long%20celebration%20is%20a%20favorite%20for%20locals%20and%20visitors%20alike.%20Whether%20you%20are%20a%20seasoned%20mushroom%20hu%20%28View%20Full%20Event%20Description%20Here%3A%20https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2Fmansfield-mushroom-festival-and-car-show%2F%29",
+   "text": "Outlook 365"
+  },
+  {
+   "href": "https://outlook.live.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2026-04-27T08%3A00%3A00-04%3A00&enddt=2026-04-29T17%3A00%3A00-04%3A00&location=Mansfield,%20Indiana%20(Parke%20County),%20Mansfield,%20Indiana%20(Located%20on%20SR%2059,%206%20miles%20south%20of%20US%2036)&subject=Mansfield%20Mushroom%20Festival%20and%20Car%20Show&body=Join%20Superior%20Bath%20System%20at%20the%20Mansfield%20Mushroom%20Festival%20%26amp%3B%20Car%20Show%21Experience%20the%20best%20of%20Parke%20County%E2%80%94from%20famous%20mushroom%20auctions%20to%20stunning%20bathroom%20transformations.%3Cp%20class%3D%22p1%22%3EEvent%20Details%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EDate%3A%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EApril%2027th%20%E2%80%93%20April%2029th%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3ELocation%3A%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EMansfield%2C%20Indiana%20%28Parke%20County%29%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EAdmission%3A%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EFree%20to%20the%20public%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EBooth%3A%3C%2Fp%3E%3Cp%20class%3D%22p3%22%3EVisit%20the%20Superior%20Bath%20System%20display%20in%20the%20vendor%20area%21%3C%2Fp%3E%3Cp%20class%3D%22p4%22%3E%3C%2Fp%3E%3Cp%20class%3D%22p1%22%3EAbout%20the%20Event%3C%2Fp%3E%3Cp%20class%3D%22p5%22%3ESpring%20in%20Indiana%20officially%20begins%20at%20the%20Mansfield%20Mushroom%20Festival.%20Located%20in%20the%20heart%20of%20Parke%20County%2C%20this%20weekend-long%20celebration%20is%20a%20favorite%20for%20locals%20and%20visitors%20alike.%20Whether%20you%20are%20a%20seasoned%20mushroom%20hu%20%28View%20Full%20Event%20Description%20Here%3A%20https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2Fmansfield-mushroom-festival-and-car-show%2F%29",
+   "text": "Outlook Live"
+  },
+  {
+   "href": "https://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=Mansfield%2C+Indiana+%28Located+on+SR+59%2C+6+miles+south+of+US+36%29",
+   "text": "+ Google Map"
+  }
+ ],
+ "wp_meta_seo": {
+  "_yoast_wpseo_primary_tribe_events_cat": "",
+  "_yoast_wpseo_title": "Mansfield Mushroom Festival & Car Show | Superior Bath System",
+  "_yoast_wpseo_metadesc": "Join Superior Bath System at the Mansfield Mushroom Festival and Car Show in Parke County, Indiana, April 27-29. See our latest bath remodeling designs!",
+  "_yoast_wpseo_content_score": "60",
+  "_yoast_wpseo_estimated-reading-time-minutes": "2",
+  "_metasync_otto_image_alt_data": "{\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png\":\"Superior Bath System logo featuring a blue and teal design with the slogan \"We Won't Let You Down,\" representing a business focused on high-quality bathroom renovations.\",\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/sbs-white-logo-e1749487533209.png\":\"Superior Bath System logo featuring stylized text and a circular design, promoting high-quality bathroom renovation services.\",\"https://www.superiorbathsystem.com/wp-content/uploads/2026/04/0427-0429_MansfieldMushroomFestival.png\":\"Mansfield Mushroom Festival logo featuring morel mushrooms on a grassy background, promoting the April 2026 event in Mansfield, Indiana.\",\"https://www.superiorbathsystem.com/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif\":\"Loading animation indicating processing for event details at the Mansfield Mushroom Festival and Car Show, promoting Superior Bath System's bathroom remodeling services.\",\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Built-by-Built-Right-Digital-Logo-White-300x38.png\":\"Built by Built Right Digital logo, featured on the Superior Bath System website, emphasizing quality design and renovation services.\"}",
+  "_metasync_otto_headings_data": "[{\"type\":\"h2\",\"current_value\":\"Join Superior Bath System at the Mansfield Mushroom Festival & Car Show!\",\"recommended_value\":\"Meet Superior Bath System at Mansfield Mushroom Festival & Car Show\"}]",
+  "_yoast_wpseo_meta-robots-noindex": "2",
+  "_metasync_plugin_sync_ts": "{\"yoast\":\"2026-08-09T21:28:30+00:00\"}",
+  "_metasync_otto_last_update": "1795492023",
+  "_metasync_otto_title": "Mansfield Mushroom Festival & Car Show: Explore Bathroom Remodeling Solutions | Superior Bath System",
+  "_metasync_otto_description": "Explore custom bath remodeling solutions with Superior Bath System at the Mansfield Mushroom Festival and Car Show in Parke County. Get a free quote!",
+  "_metasync_metatitle": "Mansfield Mushroom Festival & Car Show: Explore Bathroom Remodeling Solutions | Superior Bath System",
+  "_metasync_metadesc": "Explore custom bath remodeling solutions with Superior Bath System at the Mansfield Mushroom Festival and Car Show in Parke County. Get a free quote!"
+ }
+}

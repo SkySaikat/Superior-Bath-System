@@ -1,0 +1,467 @@
+{
+ "url": "https://www.superiorbathsystem.com/walk-in-showers-landing-page/",
+ "meta": {
+  "description": "Superior Bath System offers custom walk-in shower installations in Greater Indianapolis. Enjoy safe access and a free estimate. Call us today!",
+  "keywords": "walk-in showers, walk-in shower installation, custom walk-in showers, accessible showers, barrier-free showers, shower replacement, bathroom remodeling, Superior Bath System",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "link:canonical": "https://www.superiorbathsystem.com/walk-in-showers-landing-page/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "Walk-In Shower Installation Companies in Fishers | Superior Bath",
+  "og:description": "Superior Bath System offers custom walk-in shower installations in Greater Indianapolis. Enjoy safe access and a free estimate. Call us today!",
+  "og:url": "https://www.superiorbathsystem.com/walk-in-showers-landing-page/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+  "og:image:width": "160",
+  "og:image:height": "39",
+  "og:image:type": "image/png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Walk-In Shower Installation Companies in Fishers | Superior Bath",
+  "twitter:description": "Superior Bath System offers custom walk-in shower installations in Greater Indianapolis. Enjoy safe access and a free estimate. Call us today!",
+  "twitter:label1": "Est. reading time",
+  "twitter:data1": "10 minutes"
+ },
+ "title_tag": "Walk-In Shower Installation Companies in Fishers | Superior Bath",
+ "h1": [
+  "Transform Your Bathroom with a Sleek Walk-In Shower!"
+ ],
+ "body_class": "wp-singular page-template page-template-elementor_canvas page page-id-14285 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-no-js hello-elementor-default elementor-default elementor-template-canvas elementor-kit-21 elementor-page elementor-page-14285",
+ "elementor_templates": [
+  [
+   "wp-page",
+   "14285"
+  ],
+  [
+   "section",
+   "15641"
+  ]
+ ],
+ "widgets": {
+  "text-editor": 16,
+  "heading": 15,
+  "icon-box": 9,
+  "icon-list": 7,
+  "image": 5,
+  "divider": 4,
+  "counter": 3,
+  "button": 2,
+  "html": 2,
+  "menu-anchor": 1,
+  "form": 1,
+  "image-carousel": 1,
+  "premium-addon-testimonials": 1,
+  "social-icons": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": []
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Walk-in Showers Landing Page"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  },
+  [
+   {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "description": "BCI Acrylics is a top-of-the-line bathroom remodeling manufacturer that includes a limited lifetime warranty and exclusive colors",
+    "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+    "name": "BCI Bathtubs &amp; Shower products",
+    "url": "https://www.superiorbathsystem.com/",
+    "offers": {
+     "@type": "AggregateOffer",
+     "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": 5,
+     "reviewCount": 203,
+     "bestRating": 5,
+     "worstRating": 0
+    },
+    "@id": "https://www.superiorbathsystem.com/#product"
+   }
+  ]
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "14285",
+    "form_id": "2a3f46c",
+    "queried_id": "14285"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "tel",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "alt": "Superior Bath System logo featuring a blue and aqua design, representing a company specializing in walk-in shower installations for enhanced safety and comfort.",
+   "width": "160",
+   "height": "39"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2023/10/SuperiorBathSystem_7.jpg",
+   "alt": "Modern walk-in shower featuring low-threshold entry, stylish marble tiles, built-in shelving for toiletries, and a sleek design, enhancing bathroom accessibility and elegance.",
+   "width": "1600",
+   "height": "1600"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2023/06/Superior-Bath-System-Bathroom-Remodeling-in-Avon-IN.jpg",
+   "alt": "Modern walk-in shower with glass enclosure, rainfall showerhead, and textured wall design, showcasing a stylish bathroom remodel by Superior Bath System.",
+   "width": "768",
+   "height": "1024"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/elementor/thumbs/SuperiorBathSystem_10-qeoyejmnybd214r7692coed1du6aq9lmd0v3t5zwbs.jpg",
+   "alt": "SuperiorBathSystem_10",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/elementor/thumbs/SuperiorBathSystem_6-qeoyegt5dt972avampugyx2nlok736afcmwndc42ug.jpg",
+   "alt": "SuperiorBathSystem_6",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/elementor/thumbs/SuperiorBathSystem_7-qeoyegt5dt972avampugyx2nlok736afcmwndc42ug.jpg",
+   "alt": "Modern walk-in shower featuring low-threshold entry, stylish marble tiles, built-in shelving for toiletries, and a sleek design, enhancing bathroom accessibility and elegance.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/elementor/thumbs/SuperiorBathSystem_8-qeoyehqzknahdwtxh893jeu472fkave5ork4um2oo8.jpg",
+   "alt": "SuperiorBathSystem_8",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/elementor/thumbs/SuperiorBathSystem-qeoyec3yfn2rg924e5tc4g9cmr7d0orrnzn7yyb1pk.jpg",
+   "alt": "SuperiorBathSystem",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/elementor/thumbs/Indianapolis-Bathroom-remodeling-baths-showers-Indy-Superior-Bath-System-65-oz8c56wliegtq3k905ybp7i7aisyi9f1faad08rwx4.jpg",
+   "alt": "Indianapolis Bathroom remodeling - baths - showers - Indy - Superior Bath System (65)",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/elementor/thumbs/Indianapolis-Bathroom-remodeling-baths-showers-Indy-Superior-Bath-System-44-oxjr31er311a9nk5v9fflzo3j8s8yvsliigdi8f888.jpg",
+   "alt": "Indianapolis Bathroom remodeling - baths - showers - Indy - Superior Bath System (44)",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system-dark.png",
+   "alt": "Superior Bath System logo featuring a stylized floral design, representing the brand&apos;s focus on high-quality bathroom renovations and services.",
+   "width": "160",
+   "height": "39"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Built-by-Built-Right-Digital-Logo-White-300x38.png",
+   "alt": "Built by Built Right Digital logo, featured on the Superior Bath System website, emphasizing quality design and renovation services.",
+   "width": "300",
+   "height": "38"
+  }
+ ],
+ "links": [
+  {
+   "href": "/",
+   "text": ""
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "Call Now! (317) 942-3277"
+  },
+  {
+   "href": "/",
+   "text": ""
+  },
+  {
+   "href": "tel:+13179423277",
+   "text": "(317) 942-3277"
+  },
+  {
+   "href": "/sitemap/",
+   "text": "Sitemap"
+  },
+  {
+   "href": "/privacy-policy/",
+   "text": "Privacy Policy"
+  },
+  {
+   "href": "/terms-conditions/",
+   "text": "Terms and Conditions"
+  },
+  {
+   "href": "/bathroom-remodeling/",
+   "text": "Bathroom Remodel"
+  },
+  {
+   "href": "/baths/",
+   "text": "Baths"
+  },
+  {
+   "href": "/replacement-showers/",
+   "text": "Showers"
+  },
+  {
+   "href": "/bath-conversions/tub-to-shower-conversion/",
+   "text": "Tub to Shower"
+  },
+  {
+   "href": "/walk-in-bathtubs/",
+   "text": "Walk-In Bathtubs"
+  },
+  {
+   "href": "/bathroom-remodeling/bathroom-renovation/",
+   "text": "Bathroom Renovation"
+  },
+  {
+   "href": "/about-us/",
+   "text": "About"
+  },
+  {
+   "href": "/reviews/",
+   "text": "Reviews"
+  },
+  {
+   "href": "/special-financing/",
+   "text": "Finance"
+  },
+  {
+   "href": "/blog/",
+   "text": "Blog"
+  },
+  {
+   "href": "/offers/",
+   "text": "Offers"
+  },
+  {
+   "href": "/contact-us/",
+   "text": "Contact Us"
+  },
+  {
+   "href": "/bathroom-remodeling/",
+   "text": "Bathroom Remodel"
+  },
+  {
+   "href": "/bathroom-remodeling/bathroom-renovation/",
+   "text": "Bathroom Renovation"
+  },
+  {
+   "href": "/bathroom-remodeling/bathroom-remodelers/",
+   "text": "Bathroom Remodelers"
+  },
+  {
+   "href": "/bath-conversions/",
+   "text": "Bath Conversions"
+  },
+  {
+   "href": "/bath-conversions/tub-to-shower-conversion/",
+   "text": "Tub To Shower"
+  },
+  {
+   "href": "/bath-conversions/shower-to-tub-conversion/",
+   "text": "Shower To Tub"
+  },
+  {
+   "href": "/baths/",
+   "text": "Baths"
+  },
+  {
+   "href": "/baths/bath-remodel/",
+   "text": "Bath Remodel"
+  },
+  {
+   "href": "/baths/bath-installers/",
+   "text": "Bath Installation"
+  },
+  {
+   "href": "/baths/one-day-bath/",
+   "text": "One-Day Baths"
+  },
+  {
+   "href": "/walk-in-bathtubs/",
+   "text": "Walk-In Bathtubs"
+  },
+  {
+   "href": "/baths/bath-surrounds/",
+   "text": "Bath Surrounds"
+  },
+  {
+   "href": "/replacement-showers/",
+   "text": "Showers"
+  },
+  {
+   "href": "/replacement-showers/shower-remodel/",
+   "text": "Shower Remodel"
+  },
+  {
+   "href": "/replacement-showers/baths-and-showers/",
+   "text": "Baths & Showers"
+  },
+  {
+   "href": "/replacement-showers/shower-surrounds/",
+   "text": "Shower Surrounds"
+  },
+  {
+   "href": "/replacement-showers/shower-enclosures/",
+   "text": "Shower Enclosures"
+  },
+  {
+   "href": "/replacement-showers/shower-doors/",
+   "text": "Shower Doors"
+  },
+  {
+   "href": "/about-us/",
+   "text": "About"
+  },
+  {
+   "href": "/reviews/",
+   "text": "Reviews"
+  },
+  {
+   "href": "/offers/special-financing/",
+   "text": "Special Financing"
+  },
+  {
+   "href": "/contact-us/",
+   "text": "Offers"
+  },
+  {
+   "href": "/blog/",
+   "text": "Blog"
+  },
+  {
+   "href": "/contact-us/",
+   "text": "Contact"
+  },
+  {
+   "href": "https://builtrightdigital.com/bath-remodelers/",
+   "text": ""
+  }
+ ],
+ "wp_meta_seo": {
+  "_yoast_wpseo_estimated-reading-time-minutes": "10",
+  "_yoast_wpseo_content_score": "60",
+  "_metasync_otto_headings_data": "[{\"type\":\"h2\",\"current_value\":\"At Superior Bath System, we install sleek and accessible walk-in showers designed for safety, comfort, and style. With low-threshold entry and customizable features, our showers make bathing easier and more enjoyable for everyone.\",\"recommended_value\":\"Experience Custom Walk-In Shower Installations\"}]",
+  "_yoast_wpseo_meta-robots-noindex": "2",
+  "_metasync_otto_last_update": "1795616015",
+  "_metasync_otto_description": "Superior Bath System offers custom walk-in shower installations in Greater Indianapolis. Enjoy safe access and a free estimate. Call us today!",
+  "_metasync_metadesc": "Superior Bath System offers custom walk-in shower installations in Greater Indianapolis. Enjoy safe access and a free estimate. Call us today!",
+  "_metasync_otto_title": "Walk-In Shower Installation Companies in Fishers | Superior Bath",
+  "_metasync_metatitle": "Walk-In Shower Installation Companies in Fishers | Superior Bath",
+  "_metasync_otto_keywords": "walk-in showers, walk-in shower installation, custom walk-in showers, accessible showers, barrier-free showers, shower replacement, bathroom remodeling, Superior Bath System"
+ }
+}

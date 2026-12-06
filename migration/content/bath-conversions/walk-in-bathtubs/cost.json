@@ -1,0 +1,808 @@
+{
+ "url": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/cost/",
+ "meta": {
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "description": "How much does a walk-in tub cost in Indianapolis? Compare tub types, jets, brands and installation costs, plus what adds to the price.",
+  "link:canonical": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/cost/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "Walk-In Tub Cost in Indianapolis, IN | 2026 Price Guide",
+  "og:description": "How much does a walk-in tub cost in Indianapolis? Compare tub types, jets, brands and installation costs, plus what adds to the price.",
+  "og:url": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/cost/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/11/walk-in-bathtub.jpg",
+  "og:image:width": "1600",
+  "og:image:height": "893",
+  "og:image:type": "image/jpeg",
+  "twitter:card": "summary_large_image",
+  "twitter:label1": "Est. reading time",
+  "twitter:data1": "11 minutes"
+ },
+ "title_tag": "Walk-In Tub Cost in Indianapolis, IN | 2026 Price Guide",
+ "h1": [
+  "How Much Does a Walk-In Tub Cost in Indianapolis?"
+ ],
+ "body_class": "wp-singular page-template page-template-elementor_header_footer page page-id-18710 page-child parent-pageid-106 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-no-js hello-elementor-default elementor-default elementor-template-full-width elementor-kit-21 elementor-page elementor-page-18710",
+ "elementor_templates": [
+  [
+   "header",
+   "192"
+  ],
+  [
+   "wp-page",
+   "18710"
+  ],
+  [
+   "widget",
+   "15799"
+  ],
+  [
+   "section",
+   "17194"
+  ],
+  [
+   "section",
+   "15641"
+  ],
+  [
+   "footer",
+   "195"
+  ],
+  [
+   "popup",
+   "18068"
+  ],
+  [
+   "popup",
+   "188"
+  ],
+  [
+   "widget",
+   "15799"
+  ]
+ ],
+ "widgets": {
+  "heading": 10,
+  "divider": 10,
+  "icon-list": 5,
+  "button": 3,
+  "text-editor": 3,
+  "form": 2,
+  "star-rating": 2,
+  "shortcode": 2,
+  "spacer": 1,
+  "html": 1,
+  "premium-addon-fancy-text": 1,
+  "testimonial-carousel": 1,
+  "image-carousel": 1,
+  "google_maps": 1,
+  "premium-media-wheel": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/cost/",
+     "url": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/cost/",
+     "name": "Walk-In Tub Cost in Indianapolis, IN | 2026 Price Guide",
+     "isPartOf": {
+      "@id": "https://www.superiorbathsystem.com/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/cost/#primaryimage"
+     },
+     "image": {
+      "@id": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/cost/#primaryimage"
+     },
+     "thumbnailUrl": "https://www.superiorbathsystem.com/wp-content/uploads/2026/11/walk-in-bathtub.jpg",
+     "datePublished": "2026-12-02T21:58:38+00:00",
+     "dateModified": "2026-12-02T22:03:09+00:00",
+     "description": "How much does a walk-in tub cost in Indianapolis? Compare tub types, jets, brands and installation costs, plus what adds to the price.",
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/cost/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/cost/#primaryimage",
+     "url": "https://www.superiorbathsystem.com/wp-content/uploads/2026/11/walk-in-bathtub.jpg",
+     "contentUrl": "https://www.superiorbathsystem.com/wp-content/uploads/2026/11/walk-in-bathtub.jpg",
+     "width": 1600,
+     "height": 893,
+     "caption": "Walk-in bathtub with low entry door in a bright Indiana bathroom"
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.superiorbathsystem.com/#website",
+     "url": "https://www.superiorbathsystem.com/",
+     "name": "Superior Bath System",
+     "description": "Indianapolis Bathroom Remodeling",
+     "publisher": {
+      "@id": "https://www.superiorbathsystem.com/#organization"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.superiorbathsystem.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://www.superiorbathsystem.com/#organization",
+     "name": "Superior Bath System",
+     "url": "https://www.superiorbathsystem.com/",
+     "logo": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://www.superiorbathsystem.com/#/schema/logo/image/",
+      "url": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png",
+      "contentUrl": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png",
+      "width": 300,
+      "height": 92,
+      "caption": "Superior Bath System"
+     },
+     "image": {
+      "@id": "https://www.superiorbathsystem.com/#/schema/logo/image/"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Bath Conversions",
+       "item": "https://www.superiorbathsystem.com/bath-conversions/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Walk-in Bathtubs",
+       "item": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "name": "How Much Does a Walk-In Tub Cost in Indianapolis?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  }
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "18710",
+    "form_id": "50572fe1",
+    "queried_id": "18710"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Limited-Lifetime-Warranty-Superior-Bath-System.png",
+   "alt": "Limited Lifetime Warranty graphic for Superior Bath System, emphasizing durability and peace of mind for bathroom remodeling.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/bbb-A-rated-Superior-Bath-System.png",
+   "alt": "BBB Accredited Business logo for Superior Bath System, emphasizing trust and quality in bathroom remodeling services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Made-in-USA-Superior-Bath-System.png",
+   "alt": "Made in USA logo featuring American flag design, emphasizing Superior Bath System's commitment to quality and local manufacturing for bathroom remodeling products.",
+   "width": null,
+   "height": null
+  }
+ ],
+ "links": [
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  },
+  {
+   "href": "/",
+   "text": "Home"
+  },
+  {
+   "href": "/bath-conversions/",
+   "text": "Bath Conversions"
+  },
+  {
+   "href": "/bath-conversions/walk-in-bathtubs/",
+   "text": "Walk-in Bathtubs"
+  },
+  {
+   "href": "https://homeguide.com/costs/walk-in-tub-cost",
+   "text": "HomeGuide walk-in tub cost guide"
+  },
+  {
+   "href": "/bath-conversions/walk-in-bathtubs/",
+   "text": "walk-in bathtubs"
+  },
+  {
+   "href": "/bath-conversions/therapeutic-tubs/",
+   "text": "therapeutic tubs"
+  },
+  {
+   "href": "/blog/therapeutic-tubs-vs-standard-walk-in-bathtubs-indianapolis/",
+   "text": "therapeutic tubs vs. standard walk-in bathtubs"
+  },
+  {
+   "href": "/accessible-bathrooms/",
+   "text": "accessible bathrooms"
+  },
+  {
+   "href": "/tub-to-shower-conversion/cost/",
+   "text": "tub to shower conversion cost guide"
+  },
+  {
+   "href": "/blog/top-5-benefits-of-walk-in-tubs-for-aging-in-place-in-hamilton-county/",
+   "text": "walk-in tubs for aging in place"
+  },
+  {
+   "href": "/special-financing/",
+   "text": "special financing"
+  },
+  {
+   "href": "/warranty/",
+   "text": "warranty details"
+  },
+  {
+   "href": "/contact-us/",
+   "text": "Request a free estimate"
+  },
+  {
+   "href": "tel:+13179423277",
+   "text": "(317) 942-3277"
+  },
+  {
+   "href": "/bath-conversions/walk-in-bathtubs/",
+   "text": "Indianapolis walk-in bathtubs"
+  },
+  {
+   "href": "/bath-conversions/",
+   "text": "bath conversions"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  },
+  {
+   "href": "/bathroom-remodeling/",
+   "text": "Bathroom Remodel"
+  },
+  {
+   "href": "/bathroom-remodeling/bathroom-renovation/",
+   "text": "Bathroom Renovation"
+  },
+  {
+   "href": "/bathroom-remodeling/bathroom-remodelers/",
+   "text": "Bathroom Remodelers"
+  },
+  {
+   "href": "/bathroom-remodeling/replacement-bathtubs/",
+   "text": "Replacement Bathtubs"
+  },
+  {
+   "href": "/baths/",
+   "text": "Baths"
+  },
+  {
+   "href": "/baths/bath-remodel/",
+   "text": "Bath Remodel"
+  },
+  {
+   "href": "/baths/bath-installers/",
+   "text": "Bath Installation"
+  },
+  {
+   "href": "/baths/new-bathtubs/",
+   "text": "New Bathtubs"
+  },
+  {
+   "href": "/baths/one-day-bath/",
+   "text": "One-Day Baths"
+  },
+  {
+   "href": "/walk-in-bathtubs/",
+   "text": "Walk-In Bathtubs"
+  },
+  {
+   "href": "/replacement-showers/",
+   "text": "Shower Replacement"
+  },
+  {
+   "href": "/replacement-showers/shower-remodel/",
+   "text": "Shower Remodel"
+  },
+  {
+   "href": "/replacement-showers/baths-and-showers/",
+   "text": "Bath & Showers"
+  },
+  {
+   "href": "/replacement-showers/shower-surrounds/",
+   "text": "Shower Surrounds"
+  },
+  {
+   "href": "/bath-conversions/",
+   "text": "Bath Conversions"
+  },
+  {
+   "href": "/bath-conversions/tub-to-shower-conversion/",
+   "text": "Tub To Shower Conversions"
+  },
+  {
+   "href": "/bath-conversions/shower-to-tub-conversion/",
+   "text": "Shower to Tub Conversions"
+  },
+  {
+   "href": "/carmel/",
+   "text": "Carmel, IN, USA"
+  },
+  {
+   "href": "/fishers/",
+   "text": "Fishers, IN, USA"
+  },
+  {
+   "href": "/frankton/",
+   "text": "Frankton"
+  },
+  {
+   "href": "/franklin/",
+   "text": "Franklin"
+  },
+  {
+   "href": "/friendswood/",
+   "text": "Friendswood"
+  },
+  {
+   "href": "/hamilton-county/",
+   "text": "Hamilton County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Indianapolis, IN, USA"
+  },
+  {
+   "href": "/kirklin/",
+   "text": "Kirklin"
+  },
+  {
+   "href": "/lawrence/",
+   "text": "Lawrence"
+  },
+  {
+   "href": "/lizton/",
+   "text": "Lizton"
+  },
+  {
+   "href": "/marion-county/",
+   "text": "Marion County, IN, USA"
+  },
+  {
+   "href": "/markleville/",
+   "text": "Markleville"
+  },
+  {
+   "href": "/morgan-county/",
+   "text": "Morgan County, IN, USA"
+  },
+  {
+   "href": "/westfield/",
+   "text": "Westfield"
+  },
+  {
+   "href": "/pittsboro/",
+   "text": "Pittsboro"
+  },
+  {
+   "href": "/springtown/",
+   "text": "Springtown"
+  },
+  {
+   "href": "/stilesville/",
+   "text": "Stilesville"
+  },
+  {
+   "href": "/zionsville/",
+   "text": "Zionsville"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Howard County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Hancock County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Clarksville, IN 46060, USA"
+  },
+  {
+   "href": "/avon/",
+   "text": "Avon"
+  },
+  {
+   "href": "/brownsburg/",
+   "text": "Brownsburg"
+  },
+  {
+   "href": "/cicero/",
+   "text": "Cicero"
+  },
+  {
+   "href": "/clermont/",
+   "text": "Clermont"
+  },
+  {
+   "href": "/daleville/",
+   "text": "Daleville"
+  },
+  {
+   "href": "/greencastle/",
+   "text": "Greencastle"
+  },
+  {
+   "href": "/greenfield/",
+   "text": "Greenfield"
+  },
+  {
+   "href": "/greenwood/",
+   "text": "Greenwood"
+  },
+  {
+   "href": "/jamestown/",
+   "text": "Jamestown"
+  },
+  {
+   "href": "/lebanon/",
+   "text": "Lebanon"
+  },
+  {
+   "href": "/little-point/",
+   "text": "Little Point"
+  },
+  {
+   "href": "/mccordsville/",
+   "text": "McCordsville"
+  },
+  {
+   "href": "/mooresville/",
+   "text": "Mooresville"
+  },
+  {
+   "href": "/morristown/",
+   "text": "Morristown"
+  },
+  {
+   "href": "/noblesville/",
+   "text": "Noblesville, IN, USA"
+  },
+  {
+   "href": "/north-salem/",
+   "text": "North Salem"
+  },
+  {
+   "href": "/plainfield/",
+   "text": "Plainfield"
+  },
+  {
+   "href": "/ulen/",
+   "text": "Ulen"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Shelby County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Johnson County, IN, USA"
+  },
+  {
+   "href": "/anderson/",
+   "text": "Anderson"
+  },
+  {
+   "href": "/beech-grove/",
+   "text": "Beech Grove"
+  },
+  {
+   "href": "/bloomington/",
+   "text": "Bloomington"
+  },
+  {
+   "href": "/camby/",
+   "text": "Camby"
+  },
+  {
+   "href": "/clayton/",
+   "text": "Clayton"
+  },
+  {
+   "href": "/greensburg/",
+   "text": "Greensburg"
+  },
+  {
+   "href": "/ingalls/",
+   "text": "Ingalls"
+  },
+  {
+   "href": "/lafayette/",
+   "text": "Lafayette"
+  },
+  {
+   "href": "/middletown/",
+   "text": "Middletown"
+  },
+  {
+   "href": "/monrovia/",
+   "text": "Monrovia"
+  },
+  {
+   "href": "/new-palestine",
+   "text": "New Palestine"
+  },
+  {
+   "href": "/pendleton/",
+   "text": "Pendleton"
+  },
+  {
+   "href": "/southport/",
+   "text": "Southport"
+  },
+  {
+   "href": "/terhune/",
+   "text": "Terhune"
+  },
+  {
+   "href": "/warren-park/",
+   "text": "Warren Park"
+  },
+  {
+   "href": "/westport/",
+   "text": "Westport"
+  },
+  {
+   "href": "/whiteland/",
+   "text": "Whiteland"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Boone County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Tipton County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Madison County, IN, USA"
+  },
+  {
+   "href": "/cloverdale/",
+   "text": "Cloverdale"
+  },
+  {
+   "href": "/coatesville/",
+   "text": "Coatesville"
+  },
+  {
+   "href": "/columbus/",
+   "text": "Columbus"
+  },
+  {
+   "href": "/country-club-heights/",
+   "text": "Country Club Heights"
+  },
+  {
+   "href": "/danville/",
+   "text": "Danville"
+  },
+  {
+   "href": "/edinburgh/",
+   "text": "Edinburgh"
+  },
+  {
+   "href": "/fairland/",
+   "text": "Fairland"
+  },
+  {
+   "href": "/fortville/",
+   "text": "Fortville"
+  },
+  {
+   "href": "/hendricks-county/",
+   "text": "Hendricks County, IN, USA"
+  },
+  {
+   "href": "/homecroft/",
+   "text": "Homecroft"
+  },
+  {
+   "href": "/lapel/",
+   "text": "Lapel"
+  },
+  {
+   "href": "/martinsville/",
+   "text": "Martinsville"
+  },
+  {
+   "href": "/mechanicsburg/",
+   "text": "Mechanicsburg"
+  },
+  {
+   "href": "/meridian-hills/",
+   "text": "Meridian Hills"
+  },
+  {
+   "href": "/providence/",
+   "text": "Providence"
+  },
+  {
+   "href": "/sheridan/",
+   "text": "Sheridan"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Rush County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Henry County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Clinton County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Delaware County, IN, USA"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "Call Now! (317) 942-3277"
+  }
+ ],
+ "wp_meta_seo": {
+  "_yoast_wpseo_title": "Walk-In Tub Cost in Indianapolis, IN | 2026 Price Guide",
+  "_yoast_wpseo_content_score": "30",
+  "_yoast_wpseo_estimated-reading-time-minutes": "11",
+  "_yoast_wpseo_metadesc": "How much does a walk-in tub cost in Indianapolis? Compare tub types, jets, brands and installation costs, plus what adds to the price.",
+  "_yoast_wpseo_wordproof_timestamp": "",
+  "_metasync_otto_title": "",
+  "_metasync_plugin_sync_ts": "",
+  "_metasync_otto_description": "",
+  "_metasync_metatitle": "Tub to Shower Conversion in Greater Indianapolis | Superior Bath System",
+  "_metasync_metadesc": "Transform your bathroom with a tub-to-shower conversion from Superior Bath System! Enjoy a stylish, accessible shower designed with durable acrylic. Contact",
+  "_metasync_otto_last_update": "1795620244",
+  "_metasync_otto_keywords": "",
+  "_metasync_otto_og_title": "",
+  "_metasync_otto_og_description": "",
+  "_metasync_otto_twitter_title": "",
+  "_metasync_otto_twitter_description": "",
+  "_metasync_otto_headings_data": "[{\"type\":\"h2\",\"current_value\":\"After\",\"recommended_value\":\"Before & After: Tub-to-Shower Conversions in Indianapolis\"}]",
+  "_yoast_wpseo_schema_page_type": "WebPage",
+  "_yoast_wpseo_meta-robots-noindex": "2",
+  "metasync_advance_robots": "a:3:{s:11:\"max-snippet\";a:1:{s:6:\"length\";s:0:\"\";}s:17:\"max-video-preview\";a:1:{s:6:\"length\";s:0:\"\";}s:17:\"max-image-preview\";a:1:{s:6:\"length\";s:5:\"large\";}}",
+  "_metasync_og_enabled": "1",
+  "_metasync_og_image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/11/walk-in-bathtub-1024x572.jpg",
+  "_metasync_og_url": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/cost/",
+  "_metasync_og_type": "article",
+  "_metasync_twitter_card": "summary_large_image",
+  "_metasync_twitter_image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/11/walk-in-bathtub-1024x572.jpg",
+  "_metasync_otto_canonical": "",
+  "_metasync_otto_disabled": "1"
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "url": "https://www.superiorbathsystem.com/event/visit-superior-bath-system-at-the-suburban-indy-fall-home-show/",
+ "meta": {
+  "keywords": "Superior Bath System, Suburban Indy Fall Home Show, bathroom remodeling Indianapolis, one-day bath remodel, walk-in tubs, accessible bathroom solutions, Grand Park Events Center, home show financing",
+  "twitter:title": "Visit Superior Bath System at the Indy Fall Home Show",
+  "twitter:description": "Visit Superior Bath System at Suburban Indy Fall Home Show for one-day remodels and accessible solutions.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "description": "Attending the Suburban Indy Fall Home Show Sept 18-20? Visit the Superior Bath System booth to learn about 1-day bath remodels and our walk-in tubs!",
+  "link:canonical": "https://www.superiorbathsystem.com/event/visit-superior-bath-system-at-the-suburban-indy-fall-home-show/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "Superior Bath System | Suburban Indy Fall Show",
+  "og:description": "Attending the Suburban Indy Fall Home Show Sept 18-20? Visit the Superior Bath System booth to learn about 1-day bath remodels and our walk-in tubs!",
+  "og:url": "https://www.superiorbathsystem.com/event/visit-superior-bath-system-at-the-suburban-indy-fall-home-show/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/09/SIS-Fall-Horiz-Logo-Sticker.webp",
+  "og:image:width": "794",
+  "og:image:height": "296",
+  "og:image:type": "image/webp",
+  "twitter:card": "summary_large_image",
+  "twitter:label1": "Est. reading time",
+  "twitter:data1": "2 minutes",
+  "twitter:image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/09/SIS-Fall-Horiz-Logo-Sticker.webp"
+ },
+ "title_tag": "Superior Bath System | Suburban Indy Fall Show",
+ "h1": [
+  "Visit Superior Bath System at the Suburban Indy Fall Home Show!"
+ ],
+ "body_class": "wp-singular tribe_events-template-default single single-tribe_events postid-18153 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-events-page-template tribe-no-js tribe-filter-live hello-elementor-default events-single tribe-events-style-full tribe-events-style-theme elementor-default elementor-kit-21",
+ "elementor_templates": [
+  [
+   "header",
+   "192"
+  ],
+  [
+   "section",
+   "15641"
+  ],
+  [
+   "footer",
+   "195"
+  ],
+  [
+   "popup",
+   "18068"
+  ],
+  [
+   "popup",
+   "188"
+  ],
+  [
+   "widget",
+   "15799"
+  ]
+ ],
+ "widgets": {
+  "heading": 17,
+  "icon-list": 6,
+  "html": 5,
+  "image": 4,
+  "text-editor": 4,
+  "nav-menu": 3,
+  "spacer": 2,
+  "divider": 2,
+  "form": 2,
+  "button": 1,
+  "social-icons": 1,
+  "premium-addon-fancy-text": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": []
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Events",
+       "item": "https://www.superiorbathsystem.com/events/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Visit Superior Bath System at the Suburban Indy Fall Home Show!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  }
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "18068",
+    "form_id": "5b478c3",
+    "queried_id": "18153"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif",
+   "alt": "Loading Events",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2026/09/SIS-Fall-Horiz-Logo-Sticker.webp",
+   "alt": "Logo for the Suburban Indy",
+   "width": "794",
+   "height": "296"
+  }
+ ],
+ "links": [
+  {
+   "href": "/events/",
+   "text": "« All Events"
+  },
+  {
+   "href": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20260918T100000/20260920T160000&text=Visit%20Superior%20Bath%20System%20at%20the%20Suburban%20Indy%20Fall%20Home%20Show%21&details=%3Cp+data-path-to-node%3D%223%22%3E%3Cb+data-path-to-node%3D%223%22+data-index-in-node%3D%220%22%3EWhen%3A%3C%2Fb%3E+September+18th+%E2%80%93+20th+%28Fri+%26amp%3B+Sat%3A+10am-7pm+%7C+Sun%3A+10am-4pm%29%3C%2Fp%3E+%3Cp+data-path-to-node%3D%223%22%3E%3Cb+data-path-to-node%3D%223%22+data-index-in-node%3D%2266%22%3EWhere%3A%3C%2Fb%3E+Grand+Park+Events+Center+%2819000+Grand+Park+Blvd%2C+Westfield%2C+IN%29%3C%2Fp%3E+%3Cp+data-path-to-node%3D%224%22%3EIf+you%27re+thinking+about+a+home+refresh+before+the+holiday+season+arrives%2C+this+is+the+event+for+you%21+%3Cb+data-path-to-node%3D%224%22+data-index-in-node%3D%22102%22%3ESuperior+Bath+System%3C%2Fb%3E+is+thrilled+to+be+exhibiting+at+the+10th+annual+Suburban+Indy+Fall+Home+%26amp%3B+Outdoor+Living+Show+at+the+world-class+Grand+Park+Events+Center+in+Westfield.+As+Central+Indiana%E2%80%99s+only+fall+home+show%2C+it%E2%80%99s+the+perfect+place+to+gather+inspiration+without+the+high-pressure+sales+pitches.%3C%2Fp%3E+%3Cp+data-path-to-node%3D%225%22%3EWhile+you%27re+browsing+the+Fall+Marketplace+and+enjoying+the+family-friendly+entertainment%2C+be+sure+to+stop+by+the+Superior+Bath+System+booth.+The+holidays+will+be+he%3C%2Fp%3E+%28View+Full+event+Description+Here%3A+https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2Fvisit-superior-bath-system-at-the-suburban-indy-fall-home-show%2F%29&location=Grand%20Park%20Events%20Center,%2019000%20Grand%20Park%20Blvd,%20Westfield,%20IN&trp=false&ctz=UTC-5&sprop=website:https://www.superiorbathsystem.com",
+   "text": "Google Calendar"
+  },
+  {
+   "href": "/event/visit-superior-bath-system-at-the-suburban-indy-fall-home-show/?ical=1",
+   "text": "iCalendar"
+  },
+  {
+   "href": "https://outlook.office.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2026-09-18T10%3A00%3A00-04%3A00&enddt=2026-09-20T16%3A00%3A00-04%3A00&location=Grand%20Park%20Events%20Center,%2019000%20Grand%20Park%20Blvd,%20Westfield,%20IN&subject=Visit%20Superior%20Bath%20System%20at%20the%20Suburban%20Indy%20Fall%20Home%20Show%21&body=%3Cp%20data-path-to-node%3D%223%22%3EWhen%3A%20September%2018th%20%E2%80%93%2020th%20%28Fri%20%26amp%3B%20Sat%3A%2010am-7pm%20%7C%20Sun%3A%2010am-4pm%29%3C%2Fp%3E%3Cp%20data-path-to-node%3D%223%22%3EWhere%3A%20Grand%20Park%20Events%20Center%20%2819000%20Grand%20Park%20Blvd%2C%20Westfield%2C%20IN%29%3C%2Fp%3E%3Cp%20data-path-to-node%3D%224%22%3EIf%20you%27re%20thinking%20about%20a%20home%20refresh%20before%20the%20holiday%20season%20arrives%2C%20this%20is%20the%20event%20for%20you%21%20Superior%20Bath%20System%20is%20thrilled%20to%20be%20exhibiting%20at%20the%2010th%20annual%20Suburban%20Indy%20Fall%20Home%20%26amp%3B%20Outdoor%20Living%20Show%20at%20the%20world-class%20Grand%20Park%20Events%20Center%20in%20Westfield.%20As%20Central%20Indiana%E2%80%99s%20only%20fall%20home%20show%2C%20it%E2%80%99s%20the%20perfect%20place%20to%20gather%20inspiration%20without%20the%20high-pressure%20sales%20pitches.%3C%2Fp%3E%3Cp%20data-path-to-node%3D%225%22%3EWhile%20you%27re%20browsing%20the%20Fall%20Marketplace%20and%20enjoying%20the%20family-friendly%20entertainment%2C%20be%20sure%20to%20stop%20by%20the%20Superior%20Bath%20System%20booth.%20The%20holidays%20will%20be%20here%20before%20you%20know%20it%E2%80%94so%20why%20not%20get%20your%20guest%20bathroom%20or%20mast%20%28View%20Full%20Event%20Description%20Here%3A%20https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2Fvisit-superior-bath-system-at-the-suburban-indy-fall-home-show%2F%29",
+   "text": "Outlook 365"
+  },
+  {
+   "href": "https://outlook.live.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2026-09-18T10%3A00%3A00-04%3A00&enddt=2026-09-20T16%3A00%3A00-04%3A00&location=Grand%20Park%20Events%20Center,%2019000%20Grand%20Park%20Blvd,%20Westfield,%20IN&subject=Visit%20Superior%20Bath%20System%20at%20the%20Suburban%20Indy%20Fall%20Home%20Show%21&body=%3Cp%20data-path-to-node%3D%223%22%3EWhen%3A%20September%2018th%20%E2%80%93%2020th%20%28Fri%20%26amp%3B%20Sat%3A%2010am-7pm%20%7C%20Sun%3A%2010am-4pm%29%3C%2Fp%3E%3Cp%20data-path-to-node%3D%223%22%3EWhere%3A%20Grand%20Park%20Events%20Center%20%2819000%20Grand%20Park%20Blvd%2C%20Westfield%2C%20IN%29%3C%2Fp%3E%3Cp%20data-path-to-node%3D%224%22%3EIf%20you%27re%20thinking%20about%20a%20home%20refresh%20before%20the%20holiday%20season%20arrives%2C%20this%20is%20the%20event%20for%20you%21%20Superior%20Bath%20System%20is%20thrilled%20to%20be%20exhibiting%20at%20the%2010th%20annual%20Suburban%20Indy%20Fall%20Home%20%26amp%3B%20Outdoor%20Living%20Show%20at%20the%20world-class%20Grand%20Park%20Events%20Center%20in%20Westfield.%20As%20Central%20Indiana%E2%80%99s%20only%20fall%20home%20show%2C%20it%E2%80%99s%20the%20perfect%20place%20to%20gather%20inspiration%20without%20the%20high-pressure%20sales%20pitches.%3C%2Fp%3E%3Cp%20data-path-to-node%3D%225%22%3EWhile%20you%27re%20browsing%20the%20Fall%20Marketplace%20and%20enjoying%20the%20family-friendly%20entertainment%2C%20be%20sure%20to%20stop%20by%20the%20Superior%20Bath%20System%20booth.%20The%20holidays%20will%20be%20here%20before%20you%20know%20it%E2%80%94so%20why%20not%20get%20your%20guest%20bathroom%20or%20mast%20%28View%20Full%20Event%20Description%20Here%3A%20https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2Fvisit-superior-bath-system-at-the-suburban-indy-fall-home-show%2F%29",
+   "text": "Outlook Live"
+  },
+  {
+   "href": "https://suburbanindyshows.com/fall/",
+   "text": "https://suburbanindyshows.com/fall/"
+  },
+  {
+   "href": "https://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=19000+Grand+Park+Blvd%2C+Westfield%2C+IN",
+   "text": "+ Google Map"
+  }
+ ],
+ "wp_meta_seo": {
+  "metasync_advance_robots": "a:3:{s:11:\"max-snippet\";a:1:{s:6:\"length\";s:0:\"\";}s:17:\"max-video-preview\";a:1:{s:6:\"length\";s:0:\"\";}s:17:\"max-image-preview\";a:1:{s:6:\"length\";s:5:\"large\";}}",
+  "_metasync_og_enabled": "1",
+  "_metasync_og_title": "Auto Draft",
+  "_metasync_plugin_sync_ts": "{\"yoast\":\"2026-09-14T14:51:57+00:00\"}",
+  "_metasync_og_description": "Auto Draft",
+  "_metasync_og_image": "",
+  "_metasync_og_type": "article",
+  "_metasync_twitter_card": "summary_large_image",
+  "_metasync_twitter_site": "",
+  "_metasync_twitter_title": "Auto Draft",
+  "_metasync_twitter_description": "Auto Draft",
+  "_metasync_twitter_image": "",
+  "_metasync_twitter_image_alt": "",
+  "_metasync_og_url": "https://www.superiorbathsystem.com/event/visit-superior-bath-system-at-the-suburban-indy-fall-home-show/",
+  "_yoast_wpseo_primary_tribe_events_cat": "",
+  "_yoast_wpseo_title": "Superior Bath System | Suburban Indy Fall Show",
+  "_yoast_wpseo_metadesc": "Attending the Suburban Indy Fall Home Show Sept 18-20? Visit the Superior Bath System booth to learn about 1-day bath remodels and our walk-in tubs!",
+  "_yoast_wpseo_content_score": "30",
+  "_yoast_wpseo_seo_title_score": "61",
+  "_yoast_wpseo_meta_description_score": "50",
+  "_yoast_wpseo_estimated-reading-time-minutes": "2",
+  "_metasync_otto_keywords": "Superior Bath System, Suburban Indy Fall Home Show, bathroom remodeling Indianapolis, one-day bath remodel, walk-in tubs, accessible bathroom solutions, Grand Park Events Center, home show financing",
+  "_metasync_otto_twitter_title": "Visit Superior Bath System at the Indy Fall Home Show",
+  "_metasync_otto_twitter_description": "Visit Superior Bath System at Suburban Indy Fall Home Show for one-day remodels and accessible solutions.",
+  "_metasync_otto_image_alt_data": "{\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png\":\"Superior Bath System logo featuring a blue and teal design with the slogan \"We Won't Let You Down,\" representing a business focused on high-quality bathroom renovations.\",\"https://www.superiorbathsystem.com/wp-content/uploads/2026/09/SIS-Fall-Horiz-Logo-Sticker.webp\":\"Logo for the Suburban Indy\",\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/sbs-white-logo-e1749487533209.png\":\"Superior Bath System logo featuring stylized text and a circular design, promoting high-quality bathroom renovation services.\",\"https://www.superiorbathsystem.com/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif\":\"Loading animation indicating processing for event details at the Mansfield Mushroom Festival and Car Show, promoting Superior Bath System's bathroom remodeling services.\",\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Built-by-Built-Right-Digital-Logo-White-300x38.png\":\"Built by Built Right Digital logo, featured on the Superior Bath System website, emphasizing quality design and renovation services.\"}",
+  "_metasync_otto_headings_data": "[{\"type\":\"h2\",\"current_value\":\"Details\",\"recommended_value\":\"Suburban Indy Fall Home Show Dates and Times\"}]",
+  "_metasync_otto_last_update": "1795395810"
+ }
+}

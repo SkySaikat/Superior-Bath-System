@@ -1,0 +1,809 @@
+{
+ "url": "https://www.superiorbathsystem.com/bathrooms/renovation/",
+ "meta": {
+  "description": "Superior Bath System: Expert bathroom renovation in Indianapolis, IN. Custom bath & shower remodels. Get a free estimate!",
+  "og:description": "Transform your bathroom with Superior Bath Systems! Top-quality renovations in Indianapolis.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "keywords": "bathroom renovation, bath remodel, shower remodel, bathroom remodeling Indianapolis, bath renovation services, custom bathrooms, home bathroom renovation, bath and shower replacement",
+  "link:canonical": "https://www.superiorbathsystem.com/bathrooms/renovation/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "Transform Your Bathroom with Indianapolis Remodeling Experts",
+  "og:url": "https://www.superiorbathsystem.com/bathrooms/renovation/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Limited-Lifetime-Warranty-Superior-Bath-System.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Quick Bathroom Makeover in One Day! Get Your Free Quote.",
+  "twitter:description": "Transform your bathroom with Superior Bath Systems! Fast, custom remodels in Indianapolis. #BathroomRemodel",
+  "twitter:label1": "Est. reading time",
+  "twitter:data1": "10 minutes"
+ },
+ "title_tag": "Bathroom Renovation Services in Indianapolis, IN | Superior Bath System",
+ "h1": [
+  "Indianapolis Bathroom Renovation"
+ ],
+ "body_class": "wp-singular page-template page-template-elementor_header_footer page page-id-79 page-child parent-pageid-110 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-no-js hello-elementor-default elementor-default elementor-template-full-width elementor-kit-21 elementor-page elementor-page-79",
+ "elementor_templates": [
+  [
+   "header",
+   "192"
+  ],
+  [
+   "wp-page",
+   "79"
+  ],
+  [
+   "section",
+   "17194"
+  ],
+  [
+   "section",
+   "15641"
+  ],
+  [
+   "footer",
+   "195"
+  ],
+  [
+   "popup",
+   "18068"
+  ],
+  [
+   "popup",
+   "188"
+  ],
+  [
+   "widget",
+   "15799"
+  ]
+ ],
+ "widgets": {
+  "heading": 9,
+  "divider": 8,
+  "icon-list": 5,
+  "text-editor": 3,
+  "button": 2,
+  "star-rating": 2,
+  "shortcode": 2,
+  "testimonial-carousel": 1,
+  "image-carousel": 1,
+  "google_maps": 1,
+  "premium-media-wheel": 1,
+  "form": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.superiorbathsystem.com/bathrooms/renovation/",
+     "url": "https://www.superiorbathsystem.com/bathrooms/renovation/",
+     "name": "Bathroom Renovation Services in Indianapolis, IN | Superior Bath System",
+     "isPartOf": {
+      "@id": "https://www.superiorbathsystem.com/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://www.superiorbathsystem.com/bathrooms/renovation/#primaryimage"
+     },
+     "image": {
+      "@id": "https://www.superiorbathsystem.com/bathrooms/renovation/#primaryimage"
+     },
+     "thumbnailUrl": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Limited-Lifetime-Warranty-Superior-Bath-System.png",
+     "datePublished": "2020-10-27T19:25:21+00:00",
+     "dateModified": "2026-04-27T16:16:50+00:00",
+     "description": "Superior Bath System: Expert bathroom renovation in Indianapolis, IN. Custom bath & shower remodels. Get a free estimate!",
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://www.superiorbathsystem.com/bathrooms/renovation/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.superiorbathsystem.com/#website",
+     "url": "https://www.superiorbathsystem.com/",
+     "name": "Superior Bath System",
+     "description": "Indianapolis Bathroom Remodeling",
+     "publisher": {
+      "@id": "https://www.superiorbathsystem.com/#organization"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.superiorbathsystem.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://www.superiorbathsystem.com/#organization",
+     "name": "Superior Bath System",
+     "url": "https://www.superiorbathsystem.com/",
+     "logo": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://www.superiorbathsystem.com/#/schema/logo/image/",
+      "url": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png",
+      "contentUrl": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png",
+      "width": 300,
+      "height": 92,
+      "caption": "Superior Bath System"
+     },
+     "image": {
+      "@id": "https://www.superiorbathsystem.com/#/schema/logo/image/"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Bathrooms",
+       "item": "https://www.superiorbathsystem.com/bathrooms/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Bathroom Renovation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Bathroom Renovation in Indianapolis",
+   "url": "https://www.superiorbathsystem.com/bathrooms/renovation/",
+   "description": "Superior Bath System provides bathroom renovation services in Indianapolis, including bath and shower renovations with custom-built acrylic products. Services include skilled installation, easy-maintenance surfaces, and customizable styles, materials, designs, and hardware.",
+   "serviceType": "Bathroom renovation",
+   "category": "Bathroom remodeling",
+   "areaServed": {
+    "@type": "Place",
+    "name": "Indianapolis, Indiana"
+   },
+   "provider": {
+    "@type": "Organization",
+    "name": "Superior Bath System",
+    "url": "https://www.superiorbathsystem.com"
+   },
+   "mainEntityOfPage": "https://www.superiorbathsystem.com/bathrooms/renovation/",
+   "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.9,
+    "reviewCount": 312
+   },
+   "review": [
+    {
+     "@type": "Review",
+     "author": {
+      "@type": "Person",
+      "name": "John C."
+     },
+     "reviewBody": "I contracted with Superior to install a new walk in shower as well as a new vanity with sinks and faucets. The work was recently completed and we are very happy with the results. Everything Superior discussed was completed and done very well. The installers were incredible, they kept us involved during the install and asked our opinion on various aspects along the way. Doing this made the entire project very personalized. I would recommend Superior to anyone.",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 5,
+      "bestRating": 5
+     }
+    },
+    {
+     "@type": "Review",
+     "author": {
+      "@type": "Person",
+      "name": "Marsha W."
+     },
+     "reviewBody": "Superior Bath installed a new shower for us about a month ago. We are very pleased with the final result. The walls & base look great & are easy to clean. The shower doors are good quality & slide easily. Everyone at the company has been very courteous & professional. Would recommend Superior bath for a quality bathroom remodel!",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 5,
+      "bestRating": 5
+     }
+    }
+   ]
+  },
+  [
+   {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUtqGoB6yvGbY4hn85YCen1tdEFv3y9WMsjqtt_S3YlTVZe7Q=w40-h40-c-rp-mo-br100",
+    "caption": "Dog's face in a circular frame, representing customer reviews for Superior Bath System's bathroom remodeling services."
+   }
+  ],
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  }
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "79",
+    "form_id": "6411ac94",
+    "queried_id": "79"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Limited-Lifetime-Warranty-Superior-Bath-System.png",
+   "alt": "Limited Lifetime Warranty graphic for Superior Bath System, emphasizing durability and peace of mind for bathroom remodeling.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/bbb-A-rated-Superior-Bath-System.png",
+   "alt": "BBB Accredited Business logo for Superior Bath System, emphasizing trust and quality in bathroom remodeling services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Made-in-USA-Superior-Bath-System.png",
+   "alt": "Made in USA logo featuring American flag design, emphasizing Superior Bath System's commitment to quality and local manufacturing for bathroom remodeling products.",
+   "width": null,
+   "height": null
+  }
+ ],
+ "links": [
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  },
+  {
+   "href": "/",
+   "text": "Home"
+  },
+  {
+   "href": "/bathrooms/",
+   "text": "Bathrooms"
+  },
+  {
+   "href": "/",
+   "text": "Superior Bath System"
+  },
+  {
+   "href": "/",
+   "text": "bathroom remodeling"
+  },
+  {
+   "href": "https://www.in.gov/",
+   "text": "Indiana"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "(317) 942-3277"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  },
+  {
+   "href": "/bathroom-remodeling/",
+   "text": "Bathroom Remodel"
+  },
+  {
+   "href": "/bathroom-remodeling/bathroom-renovation/",
+   "text": "Bathroom Renovation"
+  },
+  {
+   "href": "/bathroom-remodeling/bathroom-remodelers/",
+   "text": "Bathroom Remodelers"
+  },
+  {
+   "href": "/bathroom-remodeling/replacement-bathtubs/",
+   "text": "Replacement Bathtubs"
+  },
+  {
+   "href": "/baths/",
+   "text": "Baths"
+  },
+  {
+   "href": "/baths/bath-remodel/",
+   "text": "Bath Remodel"
+  },
+  {
+   "href": "/baths/bath-installers/",
+   "text": "Bath Installation"
+  },
+  {
+   "href": "/baths/new-bathtubs/",
+   "text": "New Bathtubs"
+  },
+  {
+   "href": "/baths/one-day-bath/",
+   "text": "One-Day Baths"
+  },
+  {
+   "href": "/walk-in-bathtubs/",
+   "text": "Walk-In Bathtubs"
+  },
+  {
+   "href": "/replacement-showers/",
+   "text": "Shower Replacement"
+  },
+  {
+   "href": "/replacement-showers/shower-remodel/",
+   "text": "Shower Remodel"
+  },
+  {
+   "href": "/replacement-showers/baths-and-showers/",
+   "text": "Bath & Showers"
+  },
+  {
+   "href": "/replacement-showers/shower-surrounds/",
+   "text": "Shower Surrounds"
+  },
+  {
+   "href": "/bath-conversions/",
+   "text": "Bath Conversions"
+  },
+  {
+   "href": "/bath-conversions/tub-to-shower-conversion/",
+   "text": "Tub To Shower Conversions"
+  },
+  {
+   "href": "/bath-conversions/shower-to-tub-conversion/",
+   "text": "Shower to Tub Conversions"
+  },
+  {
+   "href": "/carmel/",
+   "text": "Carmel, IN, USA"
+  },
+  {
+   "href": "/fishers/",
+   "text": "Fishers, IN, USA"
+  },
+  {
+   "href": "/frankton/",
+   "text": "Frankton"
+  },
+  {
+   "href": "/franklin/",
+   "text": "Franklin"
+  },
+  {
+   "href": "/friendswood/",
+   "text": "Friendswood"
+  },
+  {
+   "href": "/hamilton-county/",
+   "text": "Hamilton County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Indianapolis, IN, USA"
+  },
+  {
+   "href": "/kirklin/",
+   "text": "Kirklin"
+  },
+  {
+   "href": "/lawrence/",
+   "text": "Lawrence"
+  },
+  {
+   "href": "/lizton/",
+   "text": "Lizton"
+  },
+  {
+   "href": "/marion-county/",
+   "text": "Marion County, IN, USA"
+  },
+  {
+   "href": "/markleville/",
+   "text": "Markleville"
+  },
+  {
+   "href": "/morgan-county/",
+   "text": "Morgan County, IN, USA"
+  },
+  {
+   "href": "/westfield/",
+   "text": "Westfield"
+  },
+  {
+   "href": "/pittsboro/",
+   "text": "Pittsboro"
+  },
+  {
+   "href": "/springtown/",
+   "text": "Springtown"
+  },
+  {
+   "href": "/stilesville/",
+   "text": "Stilesville"
+  },
+  {
+   "href": "/zionsville/",
+   "text": "Zionsville"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Howard County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Hancock County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Clarksville, IN 46060, USA"
+  },
+  {
+   "href": "/avon/",
+   "text": "Avon"
+  },
+  {
+   "href": "/brownsburg/",
+   "text": "Brownsburg"
+  },
+  {
+   "href": "/cicero/",
+   "text": "Cicero"
+  },
+  {
+   "href": "/clermont/",
+   "text": "Clermont"
+  },
+  {
+   "href": "/daleville/",
+   "text": "Daleville"
+  },
+  {
+   "href": "/greencastle/",
+   "text": "Greencastle"
+  },
+  {
+   "href": "/greenfield/",
+   "text": "Greenfield"
+  },
+  {
+   "href": "/greenwood/",
+   "text": "Greenwood"
+  },
+  {
+   "href": "/jamestown/",
+   "text": "Jamestown"
+  },
+  {
+   "href": "/lebanon/",
+   "text": "Lebanon"
+  },
+  {
+   "href": "/little-point/",
+   "text": "Little Point"
+  },
+  {
+   "href": "/mccordsville/",
+   "text": "McCordsville"
+  },
+  {
+   "href": "/mooresville/",
+   "text": "Mooresville"
+  },
+  {
+   "href": "/morristown/",
+   "text": "Morristown"
+  },
+  {
+   "href": "/noblesville/",
+   "text": "Noblesville, IN, USA"
+  },
+  {
+   "href": "/north-salem/",
+   "text": "North Salem"
+  },
+  {
+   "href": "/plainfield/",
+   "text": "Plainfield"
+  },
+  {
+   "href": "/ulen/",
+   "text": "Ulen"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Shelby County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Johnson County, IN, USA"
+  },
+  {
+   "href": "/anderson/",
+   "text": "Anderson"
+  },
+  {
+   "href": "/beech-grove/",
+   "text": "Beech Grove"
+  },
+  {
+   "href": "/bloomington/",
+   "text": "Bloomington"
+  },
+  {
+   "href": "/camby/",
+   "text": "Camby"
+  },
+  {
+   "href": "/clayton/",
+   "text": "Clayton"
+  },
+  {
+   "href": "/greensburg/",
+   "text": "Greensburg"
+  },
+  {
+   "href": "/ingalls/",
+   "text": "Ingalls"
+  },
+  {
+   "href": "/lafayette/",
+   "text": "Lafayette"
+  },
+  {
+   "href": "/middletown/",
+   "text": "Middletown"
+  },
+  {
+   "href": "/monrovia/",
+   "text": "Monrovia"
+  },
+  {
+   "href": "/new-palestine",
+   "text": "New Palestine"
+  },
+  {
+   "href": "/pendleton/",
+   "text": "Pendleton"
+  },
+  {
+   "href": "/southport/",
+   "text": "Southport"
+  },
+  {
+   "href": "/terhune/",
+   "text": "Terhune"
+  },
+  {
+   "href": "/warren-park/",
+   "text": "Warren Park"
+  },
+  {
+   "href": "/westport/",
+   "text": "Westport"
+  },
+  {
+   "href": "/whiteland/",
+   "text": "Whiteland"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Boone County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Tipton County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Madison County, IN, USA"
+  },
+  {
+   "href": "/cloverdale/",
+   "text": "Cloverdale"
+  },
+  {
+   "href": "/coatesville/",
+   "text": "Coatesville"
+  },
+  {
+   "href": "/columbus/",
+   "text": "Columbus"
+  },
+  {
+   "href": "/country-club-heights/",
+   "text": "Country Club Heights"
+  },
+  {
+   "href": "/danville/",
+   "text": "Danville"
+  },
+  {
+   "href": "/edinburgh/",
+   "text": "Edinburgh"
+  },
+  {
+   "href": "/fairland/",
+   "text": "Fairland"
+  },
+  {
+   "href": "/fortville/",
+   "text": "Fortville"
+  },
+  {
+   "href": "/hendricks-county/",
+   "text": "Hendricks County, IN, USA"
+  },
+  {
+   "href": "/homecroft/",
+   "text": "Homecroft"
+  },
+  {
+   "href": "/lapel/",
+   "text": "Lapel"
+  },
+  {
+   "href": "/martinsville/",
+   "text": "Martinsville"
+  },
+  {
+   "href": "/mechanicsburg/",
+   "text": "Mechanicsburg"
+  },
+  {
+   "href": "/meridian-hills/",
+   "text": "Meridian Hills"
+  },
+  {
+   "href": "/providence/",
+   "text": "Providence"
+  },
+  {
+   "href": "/sheridan/",
+   "text": "Sheridan"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Rush County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Henry County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Clinton County, IN, USA"
+  },
+  {
+   "href": "/service-areas/",
+   "text": "Delaware County, IN, USA"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "Call Now! (317) 942-3277"
+  }
+ ],
+ "wp_meta_seo": {
+  "_yoast_wpseo_title": "Bathroom Renovation Services in Indianapolis, IN | Superior Bath System",
+  "_yoast_wpseo_content_score": "30",
+  "_yoast_wpseo_estimated-reading-time-minutes": "10",
+  "_yoast_wpseo_metadesc": "Superior Bath System: Expert bathroom renovation in Indianapolis, IN. Custom bath & shower remodels. Get a free estimate!",
+  "_yoast_wpseo_wordproof_timestamp": "",
+  "_metasync_otto_title": "Bathroom Renovation Services in Indianapolis, IN | Superior Bath System",
+  "_metasync_plugin_sync_ts": "{\"yoast\":\"2026-09-28T19:54:06+00:00\"}",
+  "_metasync_otto_description": "Superior Bath System: Expert bathroom renovation in Indianapolis, IN. Custom bath & shower remodels. Get a free estimate!",
+  "_metasync_metatitle": "Bathroom Renovation Services in Indianapolis, IN | Superior Bath System",
+  "_metasync_metadesc": "Superior Bath System: Expert bathroom renovation in Indianapolis, IN. Custom bath & shower remodels. Get a free estimate!",
+  "_metasync_otto_last_update": "1795125100",
+  "_metasync_otto_keywords": "bathroom renovation, bath remodel, shower remodel, bathroom remodeling Indianapolis, bath renovation services, custom bathrooms, home bathroom renovation, bath and shower replacement",
+  "_metasync_otto_og_description": "Transform your bathroom with Superior Bath Systems! Top-quality renovations in Indianapolis.",
+  "_metasync_otto_twitter_title": "Quick Bathroom Makeover in One Day! Get Your Free Quote.",
+  "_metasync_otto_twitter_description": "Transform your bathroom with Superior Bath Systems! Fast, custom remodels in Indianapolis. #BathroomRemodel",
+  "_yoast_wpseo_meta-robots-noindex": "2",
+  "_metasync_otto_headings_data": "[{\"type\":\"h2\",\"current_value\":\"Why Choose Superior Bath Systems for Your Indianapolis Bathroom Renovation?\",\"recommended_value\":\"Why Choose Superior Bath Systems for Indianapolis Bathroom Remodeling?\"}]",
+  "_metasync_otto_og_title": "Transform Your Bathroom with Indianapolis Remodeling Experts"
+ }
+}

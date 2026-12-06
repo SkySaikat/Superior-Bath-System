@@ -1,0 +1,249 @@
+{
+ "url": "https://www.superiorbathsystem.com/get-free-quote/",
+ "meta": {
+  "description": "Superior Bath System delivers expert bathroom remodeling in Fishers, IN. Request a free quote for custom one-day bath and shower updates today.",
+  "keywords": "bathroom remodeling quote, free bathroom estimate, shower replacement cost, tub to shower conversion estimate, one day bath remodel quote, walk in tub estimate, bathroom renovation cost Indianapolis",
+  "og:title": "Transform Your Bathroom: Request a Free Quote Today",
+  "twitter:title": "Upgrade your bathroom fast. Get a free quote today!",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "link:canonical": "https://www.superiorbathsystem.com/get-free-quote/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:description": "Superior Bath System delivers expert bathroom remodeling in Fishers, IN. Request a free quote for custom one-day bath and shower updates today.",
+  "og:url": "https://www.superiorbathsystem.com/get-free-quote/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/11/Luxury-Bath-Technologies-of-indianapolis-white.png",
+  "og:image:width": "300",
+  "og:image:height": "150",
+  "og:image:type": "image/png",
+  "twitter:card": "summary_large_image",
+  "twitter:description": "Superior Bath System delivers expert bathroom remodeling in Fishers, IN. Request a free quote for custom one-day bath and shower updates today.",
+  "twitter:label1": "Est. reading time",
+  "twitter:data1": "1 minute"
+ },
+ "title_tag": "Request a Free Quote for Bathroom Remodeling in Fishers, IN | Superior Bath System",
+ "h1": [],
+ "body_class": "wp-singular page-template page-template-elementor_header_footer page page-id-2619 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-no-js hello-elementor-default elementor-default elementor-template-full-width elementor-kit-21 elementor-page elementor-page-2619",
+ "elementor_templates": [
+  [
+   "header",
+   "192"
+  ],
+  [
+   "wp-page",
+   "2619"
+  ],
+  [
+   "section",
+   "15641"
+  ],
+  [
+   "footer",
+   "195"
+  ],
+  [
+   "popup",
+   "18068"
+  ],
+  [
+   "popup",
+   "188"
+  ],
+  [
+   "widget",
+   "15799"
+  ]
+ ],
+ "widgets": {
+  "heading": 2,
+  "image": 1,
+  "form": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": []
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Get Free Quote"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  }
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "2619",
+    "form_id": "2a9bb30",
+    "queried_id": "2619"
+   },
+   "fields": [
+    {
+     "name": "form_fields[name]",
+     "type": "text",
+     "placeholder": "Full Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[city]",
+     "type": "text",
+     "placeholder": "City",
+     "required": true
+    },
+    {
+     "name": "form_fields[sms_consent]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  },
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "18068",
+    "form_id": "5b478c3",
+    "queried_id": "2619"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/11/Luxury-Bath-Technologies-of-indianapolis-white.png",
+   "alt": "Luxury Bath of Indianapolis logo featuring elegant typography and wave design, representing bathroom remodeling services.",
+   "width": "300",
+   "height": "150"
+  }
+ ],
+ "links": [],
+ "wp_meta_seo": {
+  "_yoast_wpseo_estimated-reading-time-minutes": "1",
+  "_yoast_wpseo_meta-robots-noindex": "2",
+  "_yoast_wpseo_content_score": "90",
+  "_metasync_otto_title": "Request a Free Quote for Bathroom Remodeling in Fishers, IN | Superior Bath System",
+  "_yoast_wpseo_title": "Request a Free Quote for Bathroom Remodeling in Fishers, IN | Superior Bath System",
+  "_metasync_plugin_sync_ts": "{\"yoast\":\"2026-10-04T02:00:32+00:00\"}",
+  "_metasync_metatitle": "Request a Free Quote for Bathroom Remodeling in Fishers, IN | Superior Bath System",
+  "_metasync_otto_last_update": "1795537917",
+  "_metasync_otto_image_alt_data": "{\"https:\\/\\/www.superiorbathsystem.com\\/wp-content\\/uploads\\/2020\\/10\\/superior-bath-systems.png\":\"Superior Bath System logo featuring a blue and teal design with the slogan \\\"We Won't Let You Down,\\\" representing a business focused on high-quality bathroom renovations.\",\"https:\\/\\/www.superiorbathsystem.com\\/wp-content\\/uploads\\/2020\\/10\\/sbs-white-logo-e1749487533209.png\":\"Superior Bath System logo featuring stylized text and a circular design, promoting high-quality bathroom renovation services.\",\"https:\\/\\/www.superiorbathsystem.com\\/wp-content\\/uploads\\/2020\\/10\\/Built-by-Built-Right-Digital-Logo-White-300x38.png\":\"Built by Built Right Digital logo, featured on the Superior Bath System website, emphasizing quality design and renovation services.\",\"https:\\/\\/www.superiorbathsystem.com\\/wp-content\\/uploads\\/2020\\/11\\/Luxury-Bath-Technologies-of-indianapolis-white.png\":\"Luxury Bath of Indianapolis logo featuring elegant typography and wave design, representing bathroom remodeling services.\"}",
+  "_metasync_otto_description": "Superior Bath System delivers expert bathroom remodeling in Fishers, IN. Request a free quote for custom one-day bath and shower updates today.",
+  "_yoast_wpseo_metadesc": "Superior Bath System delivers expert bathroom remodeling in Fishers, IN. Request a free quote for custom one-day bath and shower updates today.",
+  "_metasync_metadesc": "Superior Bath System delivers expert bathroom remodeling in Fishers, IN. Request a free quote for custom one-day bath and shower updates today.",
+  "_metasync_otto_keywords": "bathroom remodeling quote, free bathroom estimate, shower replacement cost, tub to shower conversion estimate, one day bath remodel quote, walk in tub estimate, bathroom renovation cost Indianapolis",
+  "_yoast_wpseo_focuskw": "bathroom remodeling quote, free bathroom estimate, shower replacement cost, tub to shower conversion estimate, one day bath remodel quote, walk in tub estimate, bathroom renovation cost Indianapolis",
+  "_metasync_otto_og_title": "Transform Your Bathroom: Request a Free Quote Today",
+  "_metasync_otto_twitter_title": "Upgrade your bathroom fast. Get a free quote today!"
+ }
+}

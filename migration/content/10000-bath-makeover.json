@@ -1,0 +1,300 @@
+{
+ "url": "https://www.superiorbathsystem.com/10000-bath-makeover/",
+ "meta": {
+  "description": "Win a $10,000 bath makeover from Superior Bath System! Enter our sweepstakes for a chance to transform your bathroom. Get a free quote for your remodel.",
+  "keywords": "$10, 000 bath makeover sweepstakes, bathroom remodel giveaway, bath remodeling contest, shower remodel sweepstakes, win a bathroom remodel, Superior Bath System sweepstakes, bathroom makeover prize, Indianapolis bath remodel giveaway",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "link:canonical": "https://www.superiorbathsystem.com/10000-bath-makeover/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "$10,000 Bath Makeover Sweepstakes | Superior Bath System",
+  "og:description": "Win a $10,000 bath makeover from Superior Bath System! Enter our sweepstakes for a chance to transform your bathroom. Get a free quote for your remodel.",
+  "og:url": "https://www.superiorbathsystem.com/10000-bath-makeover/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system-dark.png",
+  "og:image:width": "160",
+  "og:image:height": "39",
+  "og:image:type": "image/png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "$10,000 Bath Makeover Sweepstakes | Superior Bath System",
+  "twitter:description": "Win a $10,000 bath makeover from Superior Bath System! Enter our sweepstakes for a chance to transform your bathroom. Get a free quote for your remodel.",
+  "twitter:label1": "Est. reading time",
+  "twitter:data1": "3 minutes"
+ },
+ "title_tag": "$10,000 Bath Makeover Sweepstakes | Superior Bath System",
+ "h1": [
+  "Win a $10,000 Bathroom Remodel with Superior Bath System"
+ ],
+ "body_class": "wp-singular page-template page-template-elementor_header_footer page page-id-1651 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-no-js hello-elementor-default elementor-default elementor-template-full-width elementor-kit-21 elementor-page elementor-page-1651",
+ "elementor_templates": [
+  [
+   "header",
+   "192"
+  ],
+  [
+   "wp-page",
+   "1651"
+  ],
+  [
+   "section",
+   "15641"
+  ],
+  [
+   "footer",
+   "195"
+  ],
+  [
+   "popup",
+   "18068"
+  ],
+  [
+   "popup",
+   "188"
+  ],
+  [
+   "widget",
+   "15799"
+  ],
+  [
+   "popup",
+   "1716"
+  ]
+ ],
+ "widgets": {
+  "heading": 5,
+  "image": 2,
+  "countdown": 1,
+  "form": 1,
+  "image-carousel": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": []
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "$10,000 Bath makeover"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  }
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "Sweepstakes Form",
+   "hidden": {
+    "post_id": "1651",
+    "form_id": "f476a97",
+    "queried_id": "1651"
+   },
+   "fields": [
+    {
+     "name": "form_fields[name]",
+     "type": "text",
+     "placeholder": "Full Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[address]",
+     "type": "text",
+     "placeholder": "Address",
+     "required": true
+    },
+    {
+     "name": "form_fields[city]",
+     "type": "text",
+     "placeholder": "City",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_b919345]",
+     "type": "select",
+     "placeholder": null,
+     "required": true
+    },
+    {
+     "name": "form_fields[field_823a36b]",
+     "type": "select",
+     "placeholder": null,
+     "required": true
+    },
+    {
+     "name": "form_fields[sms_consent]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  },
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "18068",
+    "form_id": "5b478c3",
+    "queried_id": "1651"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system-dark.png",
+   "alt": "Superior Bath System logo featuring a stylized floral design, representing the brand&apos;s focus on high-quality bathroom renovations and services.",
+   "width": "160",
+   "height": "39"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2021/02/cc5bbf76-62a8-4c2e-a394-de5bc48a7378.png",
+   "alt": "Red badge with text \"ENTER TO WIN ,000 BATH OR SHOWER MAKEOVER SWEEPSTAKES!\" promoting a bathroom remodel sweepstakes by Superior Bath System.",
+   "width": "400",
+   "height": "400"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/bbb-A-rated-Superior-Bath-System.png",
+   "alt": "BBB Accredited Business logo for Superior Bath System, emphasizing trust and quality in bathroom remodeling services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Made-in-USA-Superior-Bath-System.png",
+   "alt": "Made in USA logo featuring American flag design, emphasizing Superior Bath System's commitment to quality and local manufacturing for bathroom remodeling products.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Limited-Lifetime-Warranty-Superior-Bath-System.png",
+   "alt": "Limited Lifetime Warranty graphic for Superior Bath System, emphasizing durability and peace of mind for bathroom remodeling.",
+   "width": null,
+   "height": null
+  }
+ ],
+ "links": [],
+ "wp_meta_seo": {
+  "_yoast_wpseo_estimated-reading-time-minutes": "3",
+  "_yoast_wpseo_meta-robots-noindex": "2",
+  "_yoast_wpseo_content_score": "90",
+  "_metasync_otto_description": "Win a $10,000 bath makeover from Superior Bath System! Enter our sweepstakes for a chance to transform your bathroom. Get a free quote for your remodel.",
+  "_yoast_wpseo_metadesc": "Win a $10,000 bath makeover from Superior Bath System! Enter our sweepstakes for a chance to transform your bathroom. Get a free quote for your remodel.",
+  "_metasync_plugin_sync_ts": "{\"yoast\":\"2026-10-04T01:48:12+00:00\"}",
+  "_metasync_metadesc": "Win a $10,000 bath makeover from Superior Bath System! Enter our sweepstakes for a chance to transform your bathroom. Get a free quote for your remodel.",
+  "_metasync_otto_last_update": "1795489827",
+  "_metasync_otto_title": "$10,000 Bath Makeover Sweepstakes | Superior Bath System",
+  "_metasync_metatitle": "$10,000 Bath Makeover Sweepstakes | Superior Bath System",
+  "_metasync_otto_keywords": "$10, 000 bath makeover sweepstakes, bathroom remodel giveaway, bath remodeling contest, shower remodel sweepstakes, win a bathroom remodel, Superior Bath System sweepstakes, bathroom makeover prize, Indianapolis bath remodel giveaway"
+ }
+}

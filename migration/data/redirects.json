@@ -1,0 +1,1482 @@
+[
+ {
+  "source": "/news/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=389"
+ },
+ {
+  "source": "/news/adding-a-jacuzzi-tub-to-your-bathroom/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=101"
+ },
+ {
+  "source": "/news/bathroom-makeover-stick-with-the-plan/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=91"
+ },
+ {
+  "source": "/news/functional-bath-or-bathroom-suite/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=113"
+ },
+ {
+  "source": "/news/goodbye-copper-hello-pex/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=226"
+ },
+ {
+  "source": "/news/handling-paint-problems-in-your-bathroom/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=81"
+ },
+ {
+  "source": "/news/keeping-shower-doors-clean/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=146"
+ },
+ {
+  "source": "/news/large-bathroom-renovations/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=140"
+ },
+ {
+  "source": "/news/making-the-most-of-the-small-bath/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=84"
+ },
+ {
+  "source": "/news/remodeling-your-bathroom-before-you-sell/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=119"
+ },
+ {
+  "source": "/news/remodeling-your-bathroom-five-things-to-look-for-when-choosing-a-contractor/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=106"
+ },
+ {
+  "source": "/news/remodeling-your-bathtub-into-a-large-shower/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=91"
+ },
+ {
+  "source": "/news/renovating-your-bathroom-on-a-budget/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=88"
+ },
+ {
+  "source": "/news/renovating-your-bathroom-over-time/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=114"
+ },
+ {
+  "source": "/news/repairing-holes-in-the-bathroom/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=137"
+ },
+ {
+  "source": "/news/security-in-the-bathroom/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=142"
+ },
+ {
+  "source": "/news/the-cost-of-remodeling-your-bathroom/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=193"
+ },
+ {
+  "source": "/news/the-focus-of-your-bathroom-remodeling/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=85"
+ },
+ {
+  "source": "/news/three-must-haves-for-your-bathroom-remodel/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=133"
+ },
+ {
+  "source": "/news/tips-for-bathroom-renovation/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=117"
+ },
+ {
+  "source": "/news/tub-or-shower-stall/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 2,
+  "note": "hits=259"
+ },
+ {
+  "source": "/news/two-exciting-remodeling-trends-for-the-bathroom/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=125"
+ },
+ {
+  "source": "/news/what-to-change-about-your-bathroom/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=74"
+ },
+ {
+  "source": "/news/why-do-we-call-a-bathroom-remodel-a-makeover/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=221"
+ },
+ {
+  "source": "/news/why-renovate-your-bathroom/",
+  "destination": "/blog/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=88"
+ },
+ {
+  "source": "/about/reviews/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 2,
+  "note": "hits=311"
+ },
+ {
+  "source": "/customer-reviews/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=0"
+ },
+ {
+  "source": "/customer-reviews/beth-w/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=62"
+ },
+ {
+  "source": "/customer-reviews/brian-f/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=71"
+ },
+ {
+  "source": "/customer-reviews/christy-b/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=93"
+ },
+ {
+  "source": "/customer-reviews/cindy-p/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=73"
+ },
+ {
+  "source": "/customer-reviews/john-c/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=97"
+ },
+ {
+  "source": "/customer-reviews/karen-r/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=97"
+ },
+ {
+  "source": "/customer-reviews/katelyn-b/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=73"
+ },
+ {
+  "source": "/customer-reviews/marsha-w/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=76"
+ },
+ {
+  "source": "/customer-reviews/mr-mrs-langton/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=87"
+ },
+ {
+  "source": "/customer-reviews/mr-mrs-mcmillan/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=89"
+ },
+ {
+  "source": "/customer-reviews/mrs-dallin/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=84"
+ },
+ {
+  "source": "/customer-reviews/rod-w/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=70"
+ },
+ {
+  "source": "/customer-reviews/symone-p/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=81"
+ },
+ {
+  "source": "/customer-reviews/zoey-t/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=74"
+ },
+ {
+  "source": "/warrenpark/",
+  "destination": "/warren-park/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=29"
+ },
+ {
+  "source": "/bathroom-remodeling/advantages-of-a-tub-to-shower-conversion-from-superior-bath-system/",
+  "destination": "/bathroom-remodeling/advantages-of-a-tub-to-shower-conversion/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=0"
+ },
+ {
+  "source": "/marleville/",
+  "destination": "/markleville/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=14"
+ },
+ {
+  "source": "/bathroom-remodeling/how-slab-flooring-can-transform-your-footprints/",
+  "destination": "/bathroom-remodeling/concrete-slabs-and-bathroom-remodeling-what-you-need-to-know/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=20"
+ },
+ {
+  "source": "/dreamstone/",
+  "destination": "/bathrooms/dreamstone/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=0"
+ },
+ {
+  "source": "/form-test/",
+  "destination": "/price-calculator/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=9"
+ },
+ {
+  "source": "/form/",
+  "destination": "/price-calculator/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=16"
+ },
+ {
+  "source": "/test/",
+  "destination": "/bathroom-remodel/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=2"
+ },
+ {
+  "source": "/bathroom-project/",
+  "destination": "/bathroom-remodel/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=6"
+ },
+ {
+  "source": "/bathroom-remodel-in-carmel/",
+  "destination": "/service-areas/carmel/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=0"
+ },
+ {
+  "source": "/bathroom-remodel-in-frankton/",
+  "destination": "/frankton/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=0"
+ },
+ {
+  "source": "/bathroom-remodeling/",
+  "destination": "/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 2,
+  "refdomains": 2,
+  "note": "hits=2744"
+ },
+ {
+  "source": "/baths/bath-remodel/",
+  "destination": "/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=1393"
+ },
+ {
+  "source": "/baths/",
+  "destination": "/bathrooms/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 2,
+  "note": "hits=2707"
+ },
+ {
+  "source": "/bathroom-remodeling/bathroom-renovation/",
+  "destination": "/bathrooms/renovation/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=1306"
+ },
+ {
+  "source": "/bathroom-remodeling/bathroom-remodelers/",
+  "destination": "/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=1417"
+ },
+ {
+  "source": "/bathroom-remodeling/replacement-bathtubs/",
+  "destination": "/replacement-bathtubs/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=1575"
+ },
+ {
+  "source": "/bathroom-remodeling/replacement-tubs/",
+  "destination": "/replacement-bathtubs/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=404"
+ },
+ {
+  "source": "/bathroom-remodeling/replacement-baths/",
+  "destination": "/replacement-bathtubs/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=114"
+ },
+ {
+  "source": "/bathroom-remodeling/accessible-bathroom/",
+  "destination": "/accessible-bathrooms/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=429"
+ },
+ {
+  "source": "/bathroom-remodeling/aging-in-place/",
+  "destination": "/accessible-bathrooms/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=203"
+ },
+ {
+  "source": "/bathroom-remodeling/accessories/",
+  "destination": "/bathrooms/accessories/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=260"
+ },
+ {
+  "source": "/bathroom-remodeling/cabinetry/",
+  "destination": "/bathrooms/cabinetry/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=142"
+ },
+ {
+  "source": "/bathroom-remodeling/flooring-options/",
+  "destination": "/bathrooms/flooring-options/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=439"
+ },
+ {
+  "source": "/bathroom-remodeling/colors-patterns/",
+  "destination": "/bathrooms/color-patterns/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=91"
+ },
+ {
+  "source": "/baths/dreamstone/",
+  "destination": "/bathrooms/dreamstone/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=138"
+ },
+ {
+  "source": "/baths/bath-installers/",
+  "destination": "/bathrooms/installers/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=1370"
+ },
+ {
+  "source": "/walk-in-bathtubs/",
+  "destination": "/bath-conversions/walk-in-bathtubs/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 3,
+  "note": "hits=3078"
+ },
+ {
+  "source": "/walk-in-bathtubs/therapeutic-tubs/",
+  "destination": "/bath-conversions/therapeutic-tubs/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=350"
+ },
+ {
+  "source": "/baths/new-bathtubs/",
+  "destination": "/replacement-bathtubs/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=937"
+ },
+ {
+  "source": "/baths/one-day-bath/",
+  "destination": "/bathrooms/one-day-baths/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 3,
+  "note": "hits=2262"
+ },
+ {
+  "source": "/baths/bath-surrounds/",
+  "destination": "/bath-surrounds/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=963"
+ },
+ {
+  "source": "/baths/bath-liner/",
+  "destination": "/replacement-bathtubs/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=172"
+ },
+ {
+  "source": "/baths/acrylic-wall-systems/",
+  "destination": "/bath-surrounds/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=152"
+ },
+ {
+  "source": "/baths/acrylic-tub-liners/",
+  "destination": "/replacement-bathtubs/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=531"
+ },
+ {
+  "source": "/replacement-showers/shower-remodel/",
+  "destination": "/shower-remodel/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=1125"
+ },
+ {
+  "source": "/replacement-showers/baths-and-showers/",
+  "destination": "/replacement-showers/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=933"
+ },
+ {
+  "source": "/replacement-showers/shower-surrounds/",
+  "destination": "/shower-surrounds/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=1074"
+ },
+ {
+  "source": "/replacement-showers/shower-enclosures/",
+  "destination": "/shower-enclosures/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 2,
+  "note": "hits=1105"
+ },
+ {
+  "source": "/replacement-showers/acrylic-shower/",
+  "destination": "/acrylic-showers/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=752"
+ },
+ {
+  "source": "/replacement-showers/shower-doors/",
+  "destination": "/shower-enclosures/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 2,
+  "note": "hits=951"
+ },
+ {
+  "source": "/replacement-showers/shower-pans/",
+  "destination": "/shower-pans/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=171"
+ },
+ {
+  "source": "/bath-conversions/tub-to-shower-conversion/",
+  "destination": "/tub-to-shower-conversion/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=1571"
+ },
+ {
+  "source": "/bath-conversions/shower-to-tub-conversion/",
+  "destination": "/shower-to-tub-conversion/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "hits=1056"
+ },
+ {
+  "source": "/safe-bathing/",
+  "destination": "/accessible-bathrooms/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=209"
+ },
+ {
+  "source": "/onyx/",
+  "destination": "/bath-conversions/onyx/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 3,
+  "note": "hits=259"
+ },
+ {
+  "source": "/case-study/-case-study-debbies-great-kokomo-shower-upgrade-adventure-with-superior-bath-system/",
+  "destination": "/case-study/debbies-great-kokomo-shower-upgrade-adventure-with-superior-bath-system/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=1"
+ },
+ {
+  "source": "/expert-walk-in-shower-installation-near-you/",
+  "destination": "/walk-in-shower/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=0"
+ },
+ {
+  "source": "/news/how-much-does-a-full-bathroom-remodel-cost-in-fishers-in/",
+  "destination": "/blog/how-much-does-a-full-bathroom-remodel-cost-in-fishers-in/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=40"
+ },
+ {
+  "source": "/news/your-guide-to-a-premium-bathroom-remodel-in-franklin-in/",
+  "destination": "/blog/your-guide-to-a-premium-bathroom-remodel-in-franklin-in/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=31"
+ },
+ {
+  "source": "/news/how-to-choose-the-best-shower-system-for-your-hamilton-county-bathroom-2/",
+  "destination": "/blog/how-to-choose-the-best-shower-system-for-your-hamilton-county-bathroom/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=36"
+ },
+ {
+  "source": "/news/what-to-expect-during-your-hamilton-county-bath-remodel-with-superior-2/",
+  "destination": "/blog/what-to-expect-during-your-hamilton-county-bath-remodel-with-superior/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=51"
+ },
+ {
+  "source": "/news/how-to-increase-your-home-value-with-a-bathroom-upgrade-in-hamilton-county/",
+  "destination": "/blog/how-to-increase-your-home-value-with-a-bathroom-upgrade-in-hamilton-county/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=55"
+ },
+ {
+  "source": "/redirect/",
+  "destination": "/yes-payback/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=7"
+ },
+ {
+  "source": "/authors/mitch-richey/",
+  "destination": "/blog/mitch-richey/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=206"
+ },
+ {
+  "source": "/news/what-to-expect-during-your-hamilton-county-bath-remodel-with-superior/",
+  "destination": "/blog/what-to-expect-during-your-hamilton-county-bath-remodel-with-superior/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=25"
+ },
+ {
+  "source": "/bathroom-remodeling/transform-your-indianapolis-home-with-a-one-day-bathtub-installation/",
+  "destination": "/blog/transform-your-indianapolis-home-with-a-one-day-bathtub-installation/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=61"
+ },
+ {
+  "source": "/baths/superior-bath-system-bath-remodel-bath-installation-and-one-day-baths/",
+  "destination": "/blog/superior-bath-system-bath-remodel-bath-installation-and-one-day-baths/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=135"
+ },
+ {
+  "source": "/event/",
+  "destination": "/events/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=3"
+ },
+ {
+  "source": "/case-study/case-study-the-eagle-creek-expedition-from-campsite-to-resort/",
+  "destination": "/case-study/the-eagle-creek-expedition-from-campsite-to-resort/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=0"
+ },
+ {
+  "source": "/bathrooms/tile-bathroom/",
+  "destination": "/bathrooms/tile-bathroom-renovation/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=29"
+ },
+ {
+  "source": "/shower-remodel/custom-tile/",
+  "destination": "/custom-tile-showers/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=1"
+ },
+ {
+  "source": "/replacement-showers/custom-tile/",
+  "destination": "/custom-tile-showers/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=1"
+ },
+ {
+  "source": "/news/accessible-bathroom-remodel-carmel-in/",
+  "destination": "/blog/accessible-bathroom-remodel-carmel-in/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=111"
+ },
+ {
+  "source": "/news/best-tub-shower-conversions-noblesville/",
+  "destination": "/blog/best-tub-shower-conversions-noblesville/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=1"
+ },
+ {
+  "source": "/blog/what-to-expect-during-your-hamilton-county-bath-remodel-with-superior-2/",
+  "destination": "/blog/what-to-expect-during-your-hamilton-county-bath-remodel-with-superior/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=207"
+ },
+ {
+  "source": "/blog/how-to-choose-the-best-shower-system-for-your-hamilton-county-bathroom-2/",
+  "destination": "/blog/how-to-choose-the-best-shower-system-for-your-hamilton-county-bathroom/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=217"
+ },
+ {
+  "source": "/frankton-2/",
+  "destination": "/frankton/",
+  "permanent": true,
+  "origin": "redirection-plugin",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "hits=146"
+ },
+ {
+  "source": "/case-study/\ud83d\udebf-case-study-debbies-great-kokomo-shower-upgrade-adventure-with-superior-bath-system/",
+  "destination": "/case-study/debbies-great-kokomo-shower-upgrade-adventure-with-superior-bath-system/",
+  "permanent": true,
+  "origin": "wp-old-slug",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": ""
+ },
+ {
+  "source": "/project/shower-remodel/",
+  "destination": "/shower-remodel/",
+  "permanent": true,
+  "origin": "live-redirect-observed",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": ""
+ },
+ {
+  "source": "/showers/shower-pans/",
+  "destination": "/shower-pans/",
+  "permanent": true,
+  "origin": "live-redirect-observed",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": ""
+ },
+ {
+  "source": "/showers/tub-shower-conversion/",
+  "destination": "/tub-shower-conversion-carmel-in/",
+  "permanent": true,
+  "origin": "live-redirect-observed",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 3,
+  "note": ""
+ },
+ {
+  "source": "/showers/",
+  "destination": "/replacement-showers/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 12,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/showers/ada-compliant-showers/",
+  "destination": "/accessible-bathrooms/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/about/",
+  "destination": "/about-us/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 3,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/about/why-easycare/",
+  "destination": "/about-us/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/aboutus/",
+  "destination": "/about-us/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/bathtubs/",
+  "destination": "/replacement-bathtubs/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 3,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/bathtubs/bathtub-liners/",
+  "destination": "/replacement-bathtubs/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/bathtubs/bathtub-options/",
+  "destination": "/replacement-bathtubs/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/projects/",
+  "destination": "/gallery/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 3,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/contact/",
+  "destination": "/contact-us/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/contactus/",
+  "destination": "/contact-us/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/get-a-quote/",
+  "destination": "/get-free-quote/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/free-estimate/",
+  "destination": "/get-free-quote/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/get-in-touch/",
+  "destination": "/contact-us/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/walk-in-tubs/",
+  "destination": "/bath-conversions/walk-in-bathtubs/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/walk-in-tubs/hydrotherapy-tubs/",
+  "destination": "/bath-conversions/therapeutic-tubs/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/walk-in-tubs/safe-bathing/",
+  "destination": "/accessible-bathrooms/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/one-day-baths/",
+  "destination": "/bathrooms/one-day-baths/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/tub-to-shower-conversions/",
+  "destination": "/tub-to-shower-conversion/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/shower-doors/",
+  "destination": "/shower-enclosures/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/services/",
+  "destination": "/bathrooms/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/our-services/",
+  "destination": "/bathrooms/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/accessibility/",
+  "destination": "/accessible-bathrooms/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/bathroom-remodeling/full-shower-replacement/",
+  "destination": "/replacement-showers/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/bathroom-remodeling/tub-to-shower-conversions/",
+  "destination": "/tub-to-shower-conversion/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/customer-reviews/mark-peters/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/customer-reviews/penny-ford-williams/",
+  "destination": "/reviews/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/thank-you-brochure/",
+  "destination": "/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/thank-you-inquiry/",
+  "destination": "/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/blog/onyx-shower-surround-systems-fishers/",
+  "destination": "/bath-conversions/onyx/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/project/walk-bathtub-dayton-oh/",
+  "destination": "/bath-conversions/walk-in-bathtubs/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/shower-remodeling/",
+  "destination": "/shower-remodel/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/virtual-estimate/",
+  "destination": "/get-free-quote/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 1,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/blog/one-day-bath-remodel-noblesville-2/",
+  "destination": "/noblesville/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ },
+ {
+  "source": "/blog/one-day-bath-remodel-noblesville/",
+  "destination": "/noblesville/",
+  "permanent": true,
+  "origin": "proposed-new",
+  "destination_live": true,
+  "gsc_clicks": 0,
+  "refdomains": 0,
+  "note": "dead URL with backlinks / impressions / 404-log hits"
+ }
+]

@@ -1,0 +1,259 @@
+{
+ "url": "https://www.superiorbathsystem.com/event/27th-annual-senior-expo-visit-superior-bath-system/",
+ "meta": {
+  "description": "Visit Superior Bath System at the 27th Annual Senior Expo in 2026. Discover custom, accessible bathroom solutions and safe walk-in showers. Call (317) 942-3277.",
+  "keywords": "27th Annual Senior Expo Greenwood, Senior Expo Greenwood Indiana, Superior Bath System Senior Expo, senior bathroom safety, aging in place bathroom solutions, walk-in tubs for seniors, barrier-free showers, accessible bathroom remodeling Indiana",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "link:canonical": "https://www.superiorbathsystem.com/event/27th-annual-senior-expo-visit-superior-bath-system/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "27th Annual Senior Expo: Visit Superior Bath System",
+  "og:description": "Visit Superior Bath System at the 27th Annual Senior Expo in 2026. Discover custom, accessible bathroom solutions and safe walk-in showers. Call (317) 942-3277.",
+  "og:url": "https://www.superiorbathsystem.com/event/27th-annual-senior-expo-visit-superior-bath-system/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/05/050726_27thSeniorExpo.png",
+  "og:image:width": "1200",
+  "og:image:height": "1553",
+  "og:image:type": "image/png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "27th Annual Senior Expo: Visit Superior Bath System",
+  "twitter:description": "Visit Superior Bath System at the 27th Annual Senior Expo in 2026. Discover custom, accessible bathroom solutions and safe walk-in showers. Call (317) 942-3277.",
+  "twitter:label1": "Est. reading time",
+  "twitter:data1": "2 minutes",
+  "twitter:image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/05/050726_27thSeniorExpo-791x1024.png"
+ },
+ "title_tag": "27th Annual Senior Expo: Visit Superior Bath System",
+ "h1": [
+  "27th Annual Senior Expo – Visit Superior Bath System"
+ ],
+ "body_class": "wp-singular tribe_events-template-default single single-tribe_events postid-17342 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-events-page-template tribe-no-js tribe-filter-live hello-elementor-default events-single tribe-events-style-full tribe-events-style-theme elementor-default elementor-kit-21",
+ "elementor_templates": [
+  [
+   "header",
+   "192"
+  ],
+  [
+   "section",
+   "15641"
+  ],
+  [
+   "footer",
+   "195"
+  ],
+  [
+   "popup",
+   "18068"
+  ],
+  [
+   "popup",
+   "188"
+  ],
+  [
+   "widget",
+   "15799"
+  ]
+ ],
+ "widgets": {
+  "heading": 17,
+  "icon-list": 6,
+  "html": 5,
+  "image": 4,
+  "text-editor": 4,
+  "nav-menu": 3,
+  "spacer": 2,
+  "divider": 2,
+  "form": 2,
+  "button": 1,
+  "social-icons": 1,
+  "premium-addon-fancy-text": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": []
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Events",
+       "item": "https://www.superiorbathsystem.com/events/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "27th Annual Senior Expo – Visit Superior Bath System"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  }
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "18068",
+    "form_id": "5b478c3",
+    "queried_id": "17342"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif",
+   "alt": "Loading Events",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2026/05/050726_27thSeniorExpo.png",
+   "alt": "27th Annual Senior Expo promotional graphic featuring event details, sponsors, and images of seniors engaging, emphasizing community support and accessible solutions for seniors.",
+   "width": "1200",
+   "height": "1553"
+  }
+ ],
+ "links": [
+  {
+   "href": "/events/",
+   "text": "« All Events"
+  },
+  {
+   "href": "/",
+   "text": "**Click Here to Schedule Your Free In-Home Safety Estimate**"
+  },
+  {
+   "href": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20260507T090000/20260507T130000&text=27th%20Annual%20Senior%20Expo%20%E2%80%93%20Visit%20Superior%20Bath%20System&details=%3Cstrong%3EJoin+Superior+Bath+System+at+the+27th+Annual+Senior+Expo%21%3C%2Fstrong%3EEmpowering+Greenwood+seniors+with+safer%2C+more+accessible%2C+and+beautiful+bathroom+solutions.%26nbsp%3B%3Cstrong%3EEvent+Details%3C%2Fstrong%3E%3Ctable%3E%3Cthead%3E%3Ctr%3E%3Ctd%3E%3C%2Ftd%3E%3Ctd%3E%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Fthead%3E%3Ctbody%3E%3Ctr%3E%3Ctd%3E%3Cstrong%3EDate%3A%3C%2Fstrong%3E%3C%2Ftd%3E%3Ctd%3EThursday%2C+May+7%2C+2025%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3E%3Cstrong%3ETime%3A%3C%2Fstrong%3E%3C%2Ftd%3E%3Ctd%3E9%3A00+AM+%E2%80%93+1%3A00+PM%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3E%3Cstrong%3ELocation%3A%3C%2Fstrong%3E%3C%2Ftd%3E%3Ctd%3E%3Cstrong%3EThe+Social+of+Greenwood%3C%2Fstrong%3E%26nbsp%3B550+Polk+St.%2C+Greenwood%2C+IN+46143%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3E%3Cstrong%3EAdmission%3A%3C%2Fstrong%3E%3C%2Ftd%3E%3Ctd%3EFREE%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3E%3Cstrong%3EBooth%3A%3C%2Fstrong%3E%3C%2Ftd%3E%3Ctd%3ELook+for+the+%3Cstrong%3ESuperior+Bath+System%3C%2Fstrong%3E+exhibit%21%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftbody%3E%3C%2Ftable%3E%3Cstrong%3EAbout+the+27th+Annual+Senior+Expo%3C%2Fstrong%3EHosted+by+%3Cstrong%3EThe+Social+of+Greenwood%3C%2Fstrong%3E%2C+the+Senior+Expo+is+the+region%27s+premier+event+for+seniors%2C+retirees%2C+and+their+caregivers.+This+an+%28View+Full+event+Description+Here%3A+https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2F27th-annual-senior-expo-visit-superior-bath-system%2F%29&location=The%20Social%20of%20Greenwood,%20550%20Polk%20St.,%20Greenwood,%20IN%2046143,%20Greenwood,%20IN,%20United%20States&trp=false&ctz=UTC-5&sprop=website:https://www.superiorbathsystem.com",
+   "text": "Google Calendar"
+  },
+  {
+   "href": "/event/27th-annual-senior-expo-visit-superior-bath-system/?ical=1",
+   "text": "iCalendar"
+  },
+  {
+   "href": "https://outlook.office.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2026-05-07T09%3A00%3A00-04%3A00&enddt=2026-05-07T13%3A00%3A00-04%3A00&location=The%20Social%20of%20Greenwood,%20550%20Polk%20St.,%20Greenwood,%20IN%2046143,%20Greenwood,%20IN,%20United%20States&subject=27th%20Annual%20Senior%20Expo%20%E2%80%93%20Visit%20Superior%20Bath%20System&body=Join%20Superior%20Bath%20System%20at%20the%2027th%20Annual%20Senior%20Expo%21Empowering%20Greenwood%20seniors%20with%20safer%2C%20more%20accessible%2C%20and%20beautiful%20bathroom%20solutions.%26nbsp%3BEvent%20DetailsDate%3AThursday%2C%20May%207%2C%202025Time%3A9%3A00%20AM%20%E2%80%93%201%3A00%20PMLocation%3AThe%20Social%20of%20Greenwood%26nbsp%3B550%20Polk%20St.%2C%20Greenwood%2C%20IN%2046143Admission%3AFREEBooth%3ALook%20for%20the%20Superior%20Bath%20System%20exhibit%21About%20the%2027th%20Annual%20Senior%20ExpoHosted%20by%20The%20Social%20of%20Greenwood%2C%20the%20Senior%20Expo%20is%20the%20region%27s%20premier%20event%20for%20seniors%2C%20retirees%2C%20and%20their%20caregivers.%20This%20annual%20gathering%20brings%20together%20over%2070%20vendors%20and%20community%20resources%20dedicated%20to%20helping%20older%20adults%20live%20their%20best%2C%20most%20independent%20lives.What%20you%E2%80%99ll%20find%20at%20the%20Expo%3A%20%09Health%20%26amp%3B%20Wellness%3A%20On-site%20screenings%20and%20information%20from%20local%20healthcare%20providers.%20%09Lifestyle%20Resource%20%28View%20Full%20Event%20Description%20Here%3A%20https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2F27th-annual-senior-expo-visit-superior-bath-system%2F%29",
+   "text": "Outlook 365"
+  },
+  {
+   "href": "https://outlook.live.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2026-05-07T09%3A00%3A00-04%3A00&enddt=2026-05-07T13%3A00%3A00-04%3A00&location=The%20Social%20of%20Greenwood,%20550%20Polk%20St.,%20Greenwood,%20IN%2046143,%20Greenwood,%20IN,%20United%20States&subject=27th%20Annual%20Senior%20Expo%20%E2%80%93%20Visit%20Superior%20Bath%20System&body=Join%20Superior%20Bath%20System%20at%20the%2027th%20Annual%20Senior%20Expo%21Empowering%20Greenwood%20seniors%20with%20safer%2C%20more%20accessible%2C%20and%20beautiful%20bathroom%20solutions.%26nbsp%3BEvent%20DetailsDate%3AThursday%2C%20May%207%2C%202025Time%3A9%3A00%20AM%20%E2%80%93%201%3A00%20PMLocation%3AThe%20Social%20of%20Greenwood%26nbsp%3B550%20Polk%20St.%2C%20Greenwood%2C%20IN%2046143Admission%3AFREEBooth%3ALook%20for%20the%20Superior%20Bath%20System%20exhibit%21About%20the%2027th%20Annual%20Senior%20ExpoHosted%20by%20The%20Social%20of%20Greenwood%2C%20the%20Senior%20Expo%20is%20the%20region%27s%20premier%20event%20for%20seniors%2C%20retirees%2C%20and%20their%20caregivers.%20This%20annual%20gathering%20brings%20together%20over%2070%20vendors%20and%20community%20resources%20dedicated%20to%20helping%20older%20adults%20live%20their%20best%2C%20most%20independent%20lives.What%20you%E2%80%99ll%20find%20at%20the%20Expo%3A%20%09Health%20%26amp%3B%20Wellness%3A%20On-site%20screenings%20and%20information%20from%20local%20healthcare%20providers.%20%09Lifestyle%20Resource%20%28View%20Full%20Event%20Description%20Here%3A%20https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2F27th-annual-senior-expo-visit-superior-bath-system%2F%29",
+   "text": "Outlook Live"
+  },
+  {
+   "href": "https://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=550+Polk+St.%2C+Greenwood%2C+IN+46143+Greenwood+IN+United+States",
+   "text": "+ Google Map"
+  }
+ ],
+ "wp_meta_seo": {
+  "_yoast_wpseo_primary_tribe_events_cat": "",
+  "_yoast_wpseo_content_score": "60",
+  "_yoast_wpseo_estimated-reading-time-minutes": "2",
+  "_metasync_otto_title": "27th Annual Senior Expo: Visit Superior Bath System",
+  "_metasync_otto_description": "Visit Superior Bath System at the 27th Annual Senior Expo in 2026. Discover custom, accessible bathroom solutions and safe walk-in showers. Call (317) 942-3277.",
+  "_metasync_metatitle": "27th Annual Senior Expo: Visit Superior Bath System",
+  "_metasync_metadesc": "Visit Superior Bath System at the 27th Annual Senior Expo in 2026. Discover custom, accessible bathroom solutions and safe walk-in showers. Call (317) 942-3277.",
+  "_metasync_otto_last_update": "1795372714",
+  "_metasync_otto_image_alt_data": "{\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png\":\"Superior Bath System logo featuring a blue and teal design with the slogan \"We Won't Let You Down,\" representing a business focused on high-quality bathroom renovations.\",\"https://www.superiorbathsystem.com/wp-content/uploads/2026/05/050726_27thSeniorExpo.png\":\"27th Annual Senior Expo promotional graphic featuring event details, sponsors, and images of seniors engaging, emphasizing community support and accessible solutions for seniors.\",\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/sbs-white-logo-e1749487533209.png\":\"Superior Bath System logo featuring stylized text and a circular design, promoting high-quality bathroom renovation services.\",\"https://www.superiorbathsystem.com/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif\":\"Loading animation indicating processing for event details at the Mansfield Mushroom Festival and Car Show, promoting Superior Bath System's bathroom remodeling services.\",\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Built-by-Built-Right-Digital-Logo-White-300x38.png\":\"Built by Built Right Digital logo, featured on the Superior Bath System website, emphasizing quality design and renovation services.\"}",
+  "_metasync_otto_headings_data": "[{\"type\":\"h2\",\"current_value\":\"Venue\",\"recommended_value\":\"Senior Expo Date and Time: May 7, 9 AM\\u20131 PM\"}]",
+  "_metasync_otto_keywords": "27th Annual Senior Expo Greenwood, Senior Expo Greenwood Indiana, Superior Bath System Senior Expo, senior bathroom safety, aging in place bathroom solutions, walk-in tubs for seniors, barrier-free showers, accessible bathroom remodeling Indiana"
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "url": "https://www.superiorbathsystem.com/ads/",
+ "meta": {
+  "description": "Superior Bath System offers custom bath and shower remodels in Greater Indianapolis. Enjoy flexible financing and free estimates. Call today for a quote!",
+  "keywords": "bathroom remodeling Indianapolis, one-day bath remodel, shower replacement, bathtub replacement, walk-in tubs, tub-to-shower conversion, bathroom remodeling offers, bathroom remodel financing",
+  "og:title": "Bathroom Remodeling Deals & Flexible Financing | Superior",
+  "twitter:title": "Refresh Your Bathroom: Remodeling Deals & Financing Options",
+  "twitter:description": "Custom Indianapolis bath and shower remodels, flexible financing, and free estimates. Call today!",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "link:canonical": "https://www.superiorbathsystem.com/ads/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:description": "Superior Bath System offers custom bath and shower remodels in Greater Indianapolis. Enjoy flexible financing and free estimates. Call today for a quote!",
+  "og:url": "https://www.superiorbathsystem.com/ads/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system-dark.png",
+  "og:image:width": "160",
+  "og:image:height": "39",
+  "og:image:type": "image/png",
+  "twitter:card": "summary_large_image",
+  "twitter:label1": "Est. reading time",
+  "twitter:data1": "13 minutes"
+ },
+ "title_tag": "Bathroom Remodeling Promotions & Financing | Superior Bath System",
+ "h1": [
+  "Indy's #1 Bathroom Remodeler"
+ ],
+ "body_class": "wp-singular page-template page-template-elementor_header_footer page page-id-13019 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-no-js hello-elementor-default elementor-default elementor-template-full-width elementor-kit-21 elementor-page elementor-page-13019",
+ "elementor_templates": [
+  [
+   "wp-page",
+   "13019"
+  ],
+  [
+   "widget",
+   "15799"
+  ],
+  [
+   "section",
+   "15641"
+  ]
+ ],
+ "widgets": {
+  "heading": 14,
+  "divider": 7,
+  "icon-list": 7,
+  "button": 5,
+  "text-editor": 3,
+  "call-to-action": 3,
+  "image": 2,
+  "form": 2,
+  "image-carousel": 2,
+  "spacer": 1,
+  "menu-anchor": 1,
+  "premium-addon-fancy-text": 1,
+  "video": 1,
+  "star-rating": 1,
+  "testimonial-carousel": 1,
+  "google_maps": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": []
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Ads"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "13019",
+    "form_id": "5d968b6",
+    "queried_id": "13019"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_d9a29d7]",
+     "type": "select",
+     "placeholder": null,
+     "required": false
+    },
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system-dark.png",
+   "alt": "Superior Bath System logo featuring a stylized floral design, representing the brand&apos;s focus on high-quality bathroom renovations and services.",
+   "width": "160",
+   "height": "39"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/elementor/thumbs/Google-Reviews-Superior-Bath-System-oz8b62nhh12y1k8w6f07wpcreajxervj88veuxle9a.png",
+   "alt": "Google Reviews logo with five stars, highlighting positive customer feedback for Superior Bath System's bathroom remodeling services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/elementor/thumbs/Yelp-Reviews-Superior-Bath-System-oz8b58knebxrq1gl2205owy0dyo6kgk4g3zvi2tzse.png",
+   "alt": "Yelp reviews featuring five-star ratings highlighting customer satisfaction with Superior Bath System's bathroom remodeling services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/elementor/thumbs/Facebook-Reviews-Superior-Bath-System-oz8b6howidnj7bn1qli90lk4wghstxj8mbb6jcz3hq.png",
+   "alt": "Facebook reviews for Superior Bath System featuring five-star ratings, emphasizing customer satisfaction and quality bathroom remodeling services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/elementor/thumbs/Home-Advisor-Reviews-Superior-Bath-System-oz8b5mo88uh2k6w3rq3k8bdxaqqorx43i1s5p89372.png",
+   "alt": "HomeAdvisor logo with five-star reviews highlighting customer satisfaction for Superior Bath System's bathroom remodeling services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/hqdefault-Superior-bath-System-2.jpg",
+   "alt": "Man in a suit smiling in a bathroom setting, with a red \"Lifetime Guarantee\" seal prominently displayed, emphasizing quality and assurance for bathroom remodeling services.",
+   "width": "1277",
+   "height": "680"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/bbb.png",
+   "alt": "BBB Accredited Business logo symbolizing trust and quality in bathroom remodeling services by Superior Bath System in Indianapolis.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/va.png",
+   "alt": "U.S. Department of Veterans Affairs logo featuring the \"VA\" abbreviation and an emblem with an eagle, symbolizing support for veterans and their services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/angies2019.png",
+   "alt": "Angie's List 2019 Super Service Award badge, highlighting Superior Bath System's recognition for exceptional bathroom remodeling services in Indianapolis.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/rileychildrens.png",
+   "alt": "Riley Children's Health logo featuring two cartoon children in a red wagon, representing Indiana University Health.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/wishforourheros.png",
+   "alt": "Gold text \"WISH FOR OUR HEROES\" with a silver ribbon and American flag, symbolizing support for veterans and heroes, relevant to community engagement and home improvement initiatives.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/pinkribbon.png",
+   "alt": "Pink Ribbon International logo featuring bold pink and gray text with a pink ribbon symbol, representing awareness and support for breast cancer initiatives.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2023/07/Before-and-After-Affordable-1-Day-Bath-4.png",
+   "alt": "Before and after comparison of a bathroom remodel by Superior Bath System, featuring a modern walk-in shower with glass enclosure and non-porous surfaces, highlighting the transformation from an outdated space to an elegant, easy-to-clean design.",
+   "width": "800",
+   "height": "800"
+  }
+ ],
+ "links": [
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  },
+  {
+   "href": "/bathroom-remodeling/",
+   "text": "bathroom remodeling"
+  },
+  {
+   "href": "/bath-conversions/tub-to-shower-conversion/",
+   "text": "tub to shower conversion"
+  },
+  {
+   "href": "/walk-in-bathtubs/",
+   "text": "walk-in tub installation"
+  },
+  {
+   "href": "/bathroom-remodeling/replacement-bathtubs/",
+   "text": "bathtub replacement"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "Call Now! (317) 942-3277"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "Call Now! (317) 942-3277"
+  }
+ ],
+ "wp_meta_seo": {
+  "_yoast_wpseo_estimated-reading-time-minutes": "13",
+  "_yoast_wpseo_wordproof_timestamp": "",
+  "_yoast_wpseo_content_score": "30",
+  "_metasync_otto_title": "Bathroom Remodeling Promotions & Financing | Superior Bath System",
+  "_yoast_wpseo_title": "Bathroom Remodeling Promotions & Financing | Superior Bath System",
+  "_metasync_plugin_sync_ts": "{\"yoast\":\"2026-10-05T20:57:49+00:00\"}",
+  "_metasync_metatitle": "Bathroom Remodeling Promotions & Financing | Superior Bath System",
+  "_metasync_otto_last_update": "1796178199",
+  "_metasync_otto_headings_data": "[{\"type\":\"h2\",\"current_value\":\"Baths\",\"recommended_value\":\"Custom Bath Remodels in Indianapolis \\u2013 Save $1,500\"}]",
+  "_yoast_wpseo_meta-robots-noindex": "2",
+  "_metasync_otto_description": "Superior Bath System offers custom bath and shower remodels in Greater Indianapolis. Enjoy flexible financing and free estimates. Call today for a quote!",
+  "_metasync_metadesc": "Superior Bath System offers custom bath and shower remodels in Greater Indianapolis. Enjoy flexible financing and free estimates. Call today for a quote!",
+  "_metasync_otto_keywords": "bathroom remodeling Indianapolis, one-day bath remodel, shower replacement, bathtub replacement, walk-in tubs, tub-to-shower conversion, bathroom remodeling offers, bathroom remodel financing",
+  "_metasync_otto_og_title": "Bathroom Remodeling Deals &amp; Flexible Financing | Superior",
+  "_metasync_otto_twitter_title": "Refresh Your Bathroom: Remodeling Deals &amp; Financing Options",
+  "_metasync_otto_twitter_description": "Custom Indianapolis bath and shower remodels, flexible financing, and free estimates. Call today!"
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "url": "https://www.superiorbathsystem.com/news/accessible-bathrooms-lawrence/",
+ "meta": {
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "description": "Upgrade your Lawrence home with safe, stylish accessible bathrooms. Call Superior Bath System at 317-942-3277 for expert barrier-free installations.",
+  "link:canonical": "https://www.superiorbathsystem.com/news/accessible-bathrooms-lawrence/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "Key Upgrades for Accessible Bathrooms in Lawrence",
+  "og:description": "Upgrade your Lawrence home with safe, stylish accessible bathrooms. Call Superior Bath System at 317-942-3277 for expert barrier-free installations.",
+  "og:url": "https://www.superiorbathsystem.com/news/accessible-bathrooms-lawrence/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Indianapolis-Bathroom-remodeling-baths-showers-Indy-Superior-Bath-System-1-1024x683.jpg",
+  "author": "[redacted-email]",
+  "twitter:card": "summary_large_image",
+  "twitter:label1": "Written by",
+  "twitter:data1": "[redacted-email]",
+  "twitter:label2": "Est. reading time",
+  "twitter:data2": "9 minutes",
+  "article:published_time": "2026-11-20T22:30:19+00:00",
+  "article:modified_time": "2026-11-20T22:30:19+00:00",
+  "article:author": "http://mitchr2.sg-host.com",
+  "article:section": "News",
+  "article:tag": "accessible bathrooms Lawrence",
+  "twitter:title": "Key Upgrades for Accessible Bathrooms in Lawrence",
+  "twitter:description": "Discover essential structural upgrades, doorway expansions, and low-profile fixtures for accessible bathrooms in Lawrence. Learn how expert installations prevent injuries and support long-term mobility at home.",
+  "twitter:image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/11/accessible-bathroom-1024x572.jpg"
+ },
+ "title_tag": "Key Upgrades for Accessible Bathrooms in Lawrence",
+ "h1": [
+  "Key Upgrades for Accessible Bathrooms in Lawrence"
+ ],
+ "body_class": "wp-singular post-template-default single single-post postid-18470 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-no-js hello-elementor-default elementor-default elementor-template-full-width elementor-kit-21 elementor-page-631",
+ "elementor_templates": [
+  [
+   "header",
+   "192"
+  ],
+  [
+   "single-post",
+   "631"
+  ],
+  [
+   "section",
+   "15641"
+  ],
+  [
+   "widget",
+   "15799"
+  ],
+  [
+   "footer",
+   "195"
+  ],
+  [
+   "popup",
+   "18068"
+  ],
+  [
+   "popup",
+   "188"
+  ],
+  [
+   "widget",
+   "15799"
+  ]
+ ],
+ "widgets": {
+  "spacer": 3,
+  "divider": 2,
+  "button": 2,
+  "heading": 2,
+  "theme-post-title": 1,
+  "theme-post-excerpt": 1,
+  "post-info": 1,
+  "share-buttons": 1,
+  "theme-post-content": 1,
+  "facebook-button": 1,
+  "posts": 1,
+  "premium-addon-fancy-text": 1,
+  "form": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": []
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "News",
+       "item": "https://www.superiorbathsystem.com/category/news/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Key Upgrades for Accessible Bathrooms in Lawrence"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Key Upgrades for Accessible Bathrooms in Lawrence",
+   "description": "Upgrade your Lawrence home with safe, stylish accessible bathrooms. Call Superior Bath System at 317-942-3277 for expert barrier-free installations.",
+   "author": {
+    "@type": "Organization",
+    "name": "Superior Bath System",
+    "url": "https://www.superiorbathsystem.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Superior Bath System",
+    "url": "https://www.superiorbathsystem.com/",
+    "telephone": "+1-317-942-3277"
+   },
+   "datePublished": "2026-11-11T17:28:03",
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.superiorbathsystem.com/news/accessible-bathrooms-lawrence/"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/11/accessible-bathroom.jpg"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What makes a shower truly curbless?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A curbless shower features a completely flat entry with zero step-over threshold between the main bathroom floor and the shower pan. Installers achieve this by recessing the subfloor framing or sloping the entry pan to maintain seamless drainage. This design eliminates trip hazards and provides barrier-free entry for walkers and wheelchairs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you install grab bars into existing tile without wood blocking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "While specialized hollow-wall anchors exist, they do not offer the robust structural security of solid wood blocking. Anchoring directly into two-by-six backing studs ensures the hardware withstands up to 500 pounds of sudden force. Retrofitting behind existing walls during a remodel provides the safest long-term outcome."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the recommended toilet height for mobility challenges?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Comfort-height or ADA-compliant toilets measure 17 to 19 inches from the floor to the top of the seat, compared to standard 15-inch models. This added height significantly reduces strain on knees and hips during sitting and standing transfers. It pairs well with adjacent wall-mounted grab bars for maximum leverage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How wide must a bathroom door be for wheelchair access?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A bathroom doorway should provide at least 32 inches of clear passage width, which typically requires a 34-inch or 36-inch door slab. Standard 28-inch doors restrict mobility equipment and catch hand pedals or knuckles. Widening the rough framing during renovation creates an accessible entry that meets universal design standards."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are accessible bathrooms expensive to install?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The investment depends on whether the remodel requires structural subfloor modifications, doorway reframing, or plumbing relocations. Prioritizing essential safety upgrades like zero-barrier showers and reinforced wall blocking prevents costly injuries down the road. Quality conversions also add long-term resale value for future aging-in-place buyers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does an accessible bathroom conversion take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most residential accessibility conversions require between one and two weeks depending on the project scope and plumbing layout adjustments. Simple tub-to-shower conversions wrap up faster, while complete footprint reconfigurations require extra time for framing, drywall, and custom tile curing. Your contractor will outline an exact timeline during the initial site evaluation."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  }
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "631",
+    "form_id": "9ecef6a",
+    "queried_id": "18470"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Indianapolis-Bathroom-remodeling-baths-showers-Indy-Superior-Bath-System-1-1024x683.jpg",
+   "alt": "Modern bathroom featuring a walk-in shower, bathtub, and stylish decor with a mirror, sink, and colorful towels, emphasizing accessibility and comfort for a refreshing, mold-free environment.",
+   "width": "800",
+   "height": "534"
+  }
+ ],
+ "links": [
+  {
+   "href": "/author/kevinmbuiltrightdigital-com/",
+   "text": "[redacted-email]"
+  },
+  {
+   "href": "/2026/11/20/",
+   "text": "November 20, 2026"
+  },
+  {
+   "href": "/accessible-bathrooms/",
+   "text": "accessible bathrooms"
+  },
+  {
+   "href": "/shower-pans/",
+   "text": "shower pans"
+  },
+  {
+   "href": "/bathrooms/",
+   "text": "bathroom"
+  },
+  {
+   "href": "/get-quote/",
+   "text": "estimate"
+  },
+  {
+   "href": "/tub-to-shower-conversion/",
+   "text": "tub-to-shower conversions"
+  },
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  }
+ ],
+ "wp_meta_seo": {
+  "_yoast_wpseo_metadesc": "Upgrade your Lawrence home with safe, stylish accessible bathrooms. Call Superior Bath System at 317-942-3277 for expert barrier-free installations.",
+  "rank_math_description": "Upgrade your Lawrence home with safe, stylish accessible bathrooms. Call Superior Bath System at 317-942-3277 for expert barrier-free installations.",
+  "_aioseo_description": "Upgrade your Lawrence home with safe, stylish accessible bathrooms. Call Superior Bath System at 317-942-3277 for expert barrier-free installations.",
+  "_yoast_wpseo_title": "Key Upgrades for Accessible Bathrooms in Lawrence",
+  "rank_math_title": "Key Upgrades for Accessible Bathrooms in Lawrence",
+  "_aioseo_title": "Key Upgrades for Accessible Bathrooms in Lawrence",
+  "_yoast_wpseo_focuskw": "accessible bathrooms in Lawrence",
+  "rank_math_focus_keyword": "accessible bathrooms in Lawrence",
+  "_metasync_otto_last_update": "1795982739"
+ }
+}

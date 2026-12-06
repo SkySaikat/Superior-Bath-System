@@ -1,0 +1,1898 @@
+[
+  {
+    "url_to": "https://superiorbathsystem.com/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/",
+    "refdomains_target": 1086,
+    "links_to_target": 1217,
+    "dofollow_to_target": 487
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 934,
+    "links_to_target": 1206,
+    "dofollow_to_target": 580
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/product-slider/bathroom-remodel.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 63,
+    "links_to_target": 96,
+    "dofollow_to_target": 95
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/bathcrest-5-06.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 52,
+    "links_to_target": 139,
+    "dofollow_to_target": 137
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/",
+    "refdomains_target": 48,
+    "links_to_target": 175,
+    "dofollow_to_target": 84
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/slide/bathroom-remodeling.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 37,
+    "links_to_target": 187,
+    "dofollow_to_target": 187
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/hero/bathroom-remodeling.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 31,
+    "links_to_target": 100,
+    "dofollow_to_target": 100
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/product-slider/tub-to-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 29,
+    "links_to_target": 43,
+    "dofollow_to_target": 43
+  },
+  {
+    "url_to": "http://superiorbathsystem.com/",
+    "http_code_target": 301,
+    "target_redirect": "https://superiorbathsystem.com/",
+    "refdomains_target": 27,
+    "links_to_target": 74,
+    "dofollow_to_target": 43
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/bathcrest-5-06.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 26,
+    "links_to_target": 97,
+    "dofollow_to_target": 96
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2018/10/tub-to-shower-01.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 25,
+    "links_to_target": 60,
+    "dofollow_to_target": 60
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/pg/products/shower-stall.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 24,
+    "links_to_target": 42,
+    "dofollow_to_target": 42
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/hero/walk-in-tub.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 19,
+    "links_to_target": 52,
+    "dofollow_to_target": 52
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/product-slider/walk-in-shower-stall.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 17,
+    "links_to_target": 47,
+    "dofollow_to_target": 47
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/hp/beautiful-design.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 13,
+    "links_to_target": 16,
+    "dofollow_to_target": 16
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/slide/bathroom-remodeling.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 12,
+    "links_to_target": 16,
+    "dofollow_to_target": 16
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/showers/",
+    "http_code_target": 404,
+    "target_redirect": null,
+    "refdomains_target": 12,
+    "links_to_target": 22,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/tub-to-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 12,
+    "links_to_target": 25,
+    "dofollow_to_target": 25
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2016/01/large-bathroom-tub.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 12,
+    "links_to_target": 12,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/hero/tub-to-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 11,
+    "links_to_target": 31,
+    "dofollow_to_target": 31
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/pg/ada.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 11,
+    "links_to_target": 13,
+    "dofollow_to_target": 7
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2016/01/large-bathroom-tub-1080x675.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 11,
+    "links_to_target": 11,
+    "dofollow_to_target": 11
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/pg/products/bathroom-remodel.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 10,
+    "links_to_target": 30,
+    "dofollow_to_target": 30
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/sbs-fishers/product-slider/tub-to-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 10,
+    "links_to_target": 17,
+    "dofollow_to_target": 17
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2018/10/tub-to-shower-02.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 10,
+    "links_to_target": 12,
+    "dofollow_to_target": 12
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2018/10/tub-to-shower-04.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 10,
+    "links_to_target": 13,
+    "dofollow_to_target": 13
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2018/10/walkinshower-01.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 10,
+    "links_to_target": 11,
+    "dofollow_to_target": 11
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/bathtub-acrylic-liner-installation.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 9,
+    "links_to_target": 15,
+    "dofollow_to_target": 15
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/walk-in-bathtub-05-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 9,
+    "links_to_target": 32,
+    "dofollow_to_target": 32
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/slide/tub-to-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 8,
+    "links_to_target": 12,
+    "dofollow_to_target": 12
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/bathoffer/promo-slide/september/bathroom.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 7,
+    "links_to_target": 8,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/other/accessible-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 7,
+    "links_to_target": 14,
+    "dofollow_to_target": 14
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/walk-in-bathtub-07-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 7,
+    "links_to_target": 9,
+    "dofollow_to_target": 9
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/other/brochure.png",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 6,
+    "links_to_target": 7,
+    "dofollow_to_target": 7
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2018/10/corner-shower-remodel.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 6,
+    "links_to_target": 6,
+    "dofollow_to_target": 6
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/other/showerdoor-options.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 5,
+    "links_to_target": 9,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/pg/products/shower-stall.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 5,
+    "links_to_target": 10,
+    "dofollow_to_target": 10
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/17/2018/09/tub-to-shower-01.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 5,
+    "links_to_target": 7,
+    "dofollow_to_target": 7
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2016/02/tub-or-shower-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 5,
+    "links_to_target": 5,
+    "dofollow_to_target": 5
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 496,
+    "dofollow_to_target": 496
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/logo/easycare.svg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/logo/superior-bath-system.svg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 5,
+    "dofollow_to_target": 5
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/other/accessible-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/pg/products/bathtub-liners.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 17,
+    "dofollow_to_target": 17
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/pg/products/tub-to-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 6,
+    "dofollow_to_target": 6
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/pg/products/walk-in-tub.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/promo-slide/march-springclean/springcleanbg.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/slide/walk-in-tub.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 4,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/superior-indianapolis/other/showerpans.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 6,
+    "dofollow_to_target": 6
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/bathtub-acrylic-liner-installation.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 19,
+    "dofollow_to_target": 19
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/tub-to-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 20,
+    "dofollow_to_target": 19
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/walk-in-bathtub-02-1-1000x675.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 5,
+    "dofollow_to_target": 5
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2016/01/shower-system02-1024x683.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2018/10/tub-to-shower-03.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 7,
+    "dofollow_to_target": 7
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2018/10/tub-to-shower-04-400x284.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 4,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/about/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 5,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/baths/one-day-bath/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/bathrooms/one-day-baths/",
+    "refdomains_target": 3,
+    "links_to_target": 3,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bathtubs/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 3,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/contact-us/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 4,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/logo/superior-bath-system.svg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/offers/offer01.png",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/offers/offer02.png",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 7,
+    "dofollow_to_target": 7
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/pg/products/replacement-tubs.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 6,
+    "dofollow_to_target": 6
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/pg/products/replacement-tubs.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/sbs-fishers/pg/products/shower-stall.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/sbs-fishers/product-slider/bathroom-remodel.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 8,
+    "dofollow_to_target": 8
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/onyx/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/bath-conversions/onyx/",
+    "refdomains_target": 3,
+    "links_to_target": 3,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/projects/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 3,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/reviews/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 3,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/showers/tub-shower-conversion/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 10,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/walk-in-bathtubs/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/bath-conversions/walk-in-bathtubs/",
+    "refdomains_target": 3,
+    "links_to_target": 532,
+    "dofollow_to_target": 530
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/shower-system.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/walk-in-bathtub-02-1-1000x675.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 3,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/walk-in-bathtub-02-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 3,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/walk-in-bathtub-07-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 15,
+    "dofollow_to_target": 14
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2016/02/bathroom-remodel.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 3,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/17/2016/01/large-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 9,
+    "dofollow_to_target": 9
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2018/10/walkinshower-02-400x284.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 3,
+    "links_to_target": 28,
+    "dofollow_to_target": 28
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/about/reviews/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bathroom-remodeling/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/",
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/baths/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/bathrooms/",
+    "refdomains_target": 2,
+    "links_to_target": 6,
+    "dofollow_to_target": 5
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/offers/offer03.png",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 11,
+    "dofollow_to_target": 11
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/pg/products/bathroom-remodel.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/pg/products/bathtub-liners.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/pg/products/tub-to-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/pg/products/walk-in-shower-stall.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 3,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/promo-slide/december/dec-bg-750.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/sbs-fishers/hero/tub-to-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/slide/tub-to-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 5,
+    "dofollow_to_target": 5
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/slide/walk-in-tub.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/lawrence/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/mccordsville/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 3,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/monrovia/walk-in-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 6,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/news/tub-or-shower-stall/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/replacement-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 5,
+    "dofollow_to_target": 5
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/replacement-showers/shower-doors/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/shower-enclosures/",
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/replacement-showers/shower-enclosures/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/shower-enclosures/",
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Indianapolis-Bathroom-remodeling-baths-showers-Indy-Superior-Bath-System-65.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/bathtub-system.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 3,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/bathtub-system.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/shower-system.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/walk-in-bathtub-02-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 3,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2016/01/shower-system06-693x675.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2016/01/shower-system06.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2016/01/shower-system07.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2016/02/tub-or-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2017/11/tub-to-shower-01.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 7,
+    "dofollow_to_target": 7
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/17/2016/01/large-bathroom-tub-768x521.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/17/2016/02/bathroom-makeovers-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2016/01/walk-in-bath-pex.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/zionsville/replacement-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 2,
+    "links_to_target": 2,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/?ref=localdatabase",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/about-us/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/about/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/acrylic-showers/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 3,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bath-conversions/shower-to-tub-conversion/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/shower-to-tub-conversion/",
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bath-conversions/therapeutic-tubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bath-conversions/tub-to-shower-conversion/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/tub-to-shower-conversion/",
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bath-conversions/tub-to-tile/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bathroom-remodeling/accessible-bathroom/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/accessible-bathrooms/",
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bathroom-remodeling/cabinetry/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 12,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bathroom-remodeling/colors-patterns/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/bathrooms/color-patterns/",
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bathroom-remodeling/flooring-options/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/bathrooms/flooring-options/",
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bathroom-remodeling/replacement-bathtubs/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/replacement-bathtubs/",
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bathrooms/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bathrooms/installers/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 3,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/baths/acrylic-tub-liners/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/replacement-bathtubs/",
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/baths/bath-installers/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/bathrooms/installers/",
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/blog/bathroom-remodel-cost-guide/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/blog/best-shower-remodel-companies-indianapolis/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/bloomington/replacement-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/care-and-maintenance/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/carmel/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/case-studies/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 221,
+    "dofollow_to_target": 220
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/category/baths/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/cloverdale/walk-in-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 39,
+    "dofollow_to_target": 39
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/coatesville/new-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/coatesville/replacement-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/contact-us/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/contact-us/bath-shower-solutions-brochure/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/edinburgh/new-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/greensburg/replacement-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/greenwood/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 4,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/bathoffer/offers/2020/february-presidents/promo-offer.png",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/hp/beautiful-design.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/hp/safety-convienience.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/landing/may/memorial1000slidebar.png",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/offers/offer02.png",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/other/showerdoor-options.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 5,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/images/pg/products/bath%20remodel.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/pg/products/bath%20remodel.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/product-slider/bath-remodel.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/product-slider/walk-in-tub.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/promo-slide/january/jan2019bg.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/sbs-fishers/hp/better-choice.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/sbs-fishers/pg/products/replacement-tubs.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/sbs-fishers/product-slider/bath-remodel.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/sbs-fishers/product-slider/walkinshower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/images/superiorbathsystem-fishers/icons/elephant-test.png",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/lafayette/new-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/lafayette/replacement-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/lafayette/replacement-showers/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/martinsville/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/martinsville/new-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/martinsville/replacement-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/mccordsville/bath-conversions/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/mccordsville/new-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/mccordsville/replacement-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/monrovia/new-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/monrovia/replacement-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/monrovia/replacement-showers/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/new-palestine/new-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/new-palestine/replacement-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/news/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/news/remodeling-your-bathtub-into-a-large-shower/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/noblesville/new-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/offers/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 3,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/project/shower-remodel/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/project/walk-bathtub-dayton-oh/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 4,
+    "dofollow_to_target": 4
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/replacement-showers/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/replacement-showers/acrylic-shower/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/acrylic-showers/",
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/replacement-showers/shower-pans/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/shower-pans/",
+    "refdomains_target": 1,
+    "links_to_target": 11,
+    "dofollow_to_target": 11
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/service-areas/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/shower-enclosures/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/shower-pans/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 11,
+    "dofollow_to_target": 11
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/shower-remodeling/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/showers/shower-pans/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/southport/new-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/tub-to-shower-conversion/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/virtual-estimate/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/walk-in-bathtubs/therapeutic-tubs/",
+    "http_code_target": 301,
+    "target_redirect": "https://www.superiorbathsystem.com/bath-conversions/therapeutic-tubs/",
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/walk-in-tubs/hydrotherapy-tubs/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 21,
+    "dofollow_to_target": 21
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/walk-in-tubs/hydrotherapy-tubs/",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 42,
+    "dofollow_to_target": 42
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/westfield/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/westfield/new-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/westfield/replacement-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/westfield/replacement-showers/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/westport/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Bath-Remodel-Indianapolis-Shower-Remodel-Indy-tub-to-shower-conversions-Superior-Bath-System.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Indianapolis-Bathroom-remodeling-baths-showers-Indy-Superior-Bath-System-16.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Indianapolis-Bathroom-remodeling-baths-showers-Indy-Superior-Bath-System-44.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/bathroom-remodeling-Indianapolis-baths-showers-shower-remodel-Superior-Bath-System-15.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/financing.png",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 20,
+    "dofollow_to_target": 20
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/walkinshower-Indianapolis-Superior-Bath-System.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 8,
+    "dofollow_to_target": 8
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/2020/11/Bath-replacement-bath-installation-Indianapolis-Superior-Baths-aka-Luxury-Bath-Indianapolis-14.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/2020/11/Bath-replacement-bath-installation-Indianapolis-Superior-Baths-aka-Luxury-Bath-Indianapolis-27.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/05/walk-in-tub-05-878x1024.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 3,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/05/walk-in-tub-05.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 3,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/11/Walk-in-Tub-3D-Book.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/hydrotherapy-tubs-01.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/monticello-tub-shower-chrome.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/walk-in-bathtub-03-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/walk-in-bathtub-03-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/walk-in-bathtub-04-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2015/12/walk-in-bathtub-04-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2016/01/bathtub-system04.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2016/01/shower-system02-1080x675.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2016/01/shower-system02.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2016/01/shower-system06.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2016/01/shower-system08.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 3,
+    "dofollow_to_target": 3
+  },
+  {
+    "url_to": "http://www.superiorbathsystem.com/wp-content/uploads/sites/13/2017/11/tub-to-shower-04.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/13/2017/11/tub-to-shower-04.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/17/2016/01/jacuzzi-tub.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/17/2016/01/large-shower-684x675.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/17/2016/01/showerstall.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/17/2018/09/tub-to-shower-04.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/17/2018/10/shower-system06.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/17/2018/10/shower-system08.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2016/01/bathroom-must-haves.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2016/01/large-shower-684x675.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2016/01/large-shower.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2016/01/small-modern-bathroom.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 2,
+    "dofollow_to_target": 2
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2016/02/bathroom-makeovers-1.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/wp-content/uploads/sites/40/2018/10/walk-in-bathtub-07.jpg",
+    "http_code_target": null,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 1
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/zionsville/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/zionsville/new-bathtubs/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  },
+  {
+    "url_to": "https://www.superiorbathsystem.com/zionsville/replacement-showers/",
+    "http_code_target": 200,
+    "target_redirect": null,
+    "refdomains_target": 1,
+    "links_to_target": 1,
+    "dofollow_to_target": 0
+  }
+]

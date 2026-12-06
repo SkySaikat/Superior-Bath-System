@@ -1,0 +1,490 @@
+{
+ "url": "https://www.superiorbathsystem.com/say-payback/",
+ "meta": {
+  "description": "Discover how bathroom remodeling and energy efficiency upgrades pay for themselves. Get a free estimate from Superior Bath System today.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "link:canonical": "https://www.superiorbathsystem.com/say-payback/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "Remodeling Payback & Energy Savings: How Upgrades Pay for Themselves | Superior Bath System",
+  "og:description": "Discover how bathroom remodeling and energy efficiency upgrades pay for themselves. Get a free estimate from Superior Bath System today.",
+  "og:url": "https://www.superiorbathsystem.com/say-payback/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png",
+  "og:image:width": "300",
+  "og:image:height": "92",
+  "og:image:type": "image/png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Remodeling Payback & Energy Savings: How Upgrades Pay for Themselves | Superior Bath System",
+  "twitter:description": "Discover how bathroom remodeling and energy efficiency upgrades pay for themselves. Get a free estimate from Superior Bath System today.",
+  "twitter:label1": "Est. reading time",
+  "twitter:data1": "8 minutes"
+ },
+ "title_tag": "Remodeling Payback & Energy Savings: How Upgrades Pay for Themselves | Superior Bath System",
+ "h1": [
+  "Superior Bath System Energy Efficient Remodeling"
+ ],
+ "body_class": "wp-singular page-template page-template-elementor_canvas page page-id-17464 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-no-js hello-elementor-default elementor-default elementor-template-canvas elementor-kit-21 elementor-page elementor-page-17464",
+ "elementor_templates": [
+  [
+   "wp-page",
+   "17464"
+  ],
+  [
+   "section",
+   "15641"
+  ]
+ ],
+ "widgets": {
+  "heading": 17,
+  "call-to-action": 6,
+  "icon-list": 6,
+  "text-editor": 5,
+  "image": 4,
+  "html": 4,
+  "image-box": 3,
+  "divider": 2,
+  "button": 1,
+  "form": 1,
+  "spacer": 1,
+  "image-carousel": 1,
+  "social-icons": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": []
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "say-payback"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  },
+  [
+   {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "description": "BCI Acrylics is a top-of-the-line bathroom remodeling manufacturer that includes a limited lifetime warranty and exclusive colors",
+    "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+    "name": "BCI Bathtubs &amp; Shower products",
+    "url": "https://www.superiorbathsystem.com/",
+    "offers": {
+     "@type": "AggregateOffer",
+     "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": 5,
+     "reviewCount": 203,
+     "bestRating": 5,
+     "worstRating": 0
+    },
+    "@id": "https://www.superiorbathsystem.com/#product"
+   }
+  ]
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "17464",
+    "form_id": "6ce6c52",
+    "queried_id": "17464"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png",
+   "alt": "Superior Bath System logo featuring a blue and teal design with the slogan \"We Won&apos;t Let You Down,\" representing a business focused on high-quality bathroom renovations.",
+   "width": "300",
+   "height": "92"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/sbs-white-logo-e1749487533209.png",
+   "alt": "Superior Bath System logo featuring stylized text and a circular design, promoting high-quality bathroom renovation services.",
+   "width": "700",
+   "height": "210"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2025/06/loupe.png",
+   "alt": "Magnifying glass symbolizing detailed home energy audits and efficiency assessments for Superior Bath System services.",
+   "width": "512",
+   "height": "512"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2025/06/test.png",
+   "alt": "Laboratory flask icon representing scientific analysis and diagnostic testing for home energy efficiency.",
+   "width": "512",
+   "height": "512"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2025/06/hammer.png",
+   "alt": "Hammer and wrench crossed, symbolizing home improvement and energy efficiency services.",
+   "width": "512",
+   "height": "512"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Google-Reviews-Superior-Bath-System.png",
+   "alt": "Google Reviews logo with five stars, highlighting positive customer feedback for Superior Bath System's bathroom remodeling services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Yelp-Reviews-Superior-Bath-System.png",
+   "alt": "Yelp reviews featuring five-star ratings highlighting customer satisfaction with Superior Bath System's bathroom remodeling services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Facebook-Reviews-Superior-Bath-System.png",
+   "alt": "Facebook reviews for Superior Bath System featuring five-star ratings, emphasizing customer satisfaction and quality bathroom remodeling services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Home-Advisor-Reviews-Superior-Bath-System.png",
+   "alt": "HomeAdvisor logo with five-star reviews highlighting customer satisfaction for Superior Bath System's bathroom remodeling services.",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/sbs-white-logo-e1749487533209.png",
+   "alt": "Superior Bath System logo featuring stylized text and a circular design, promoting high-quality bathroom renovation services.",
+   "width": "700",
+   "height": "210"
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Built-by-Built-Right-Digital-Logo-White-300x38.png",
+   "alt": "Built by Built Right Digital logo, featured on the Superior Bath System website, emphasizing quality design and renovation services.",
+   "width": "300",
+   "height": "38"
+  }
+ ],
+ "links": [
+  {
+   "href": "/",
+   "text": ""
+  },
+  {
+   "href": "tel:+13179423277",
+   "text": "(317) 942-3277"
+  },
+  {
+   "href": "/payback-program/",
+   "text": "Click here to learn more! →"
+  },
+  {
+   "href": "/payback-program/",
+   "text": "PAYBACK PROGRAM"
+  },
+  {
+   "href": "/baths/",
+   "text": "Baths   Boost your home’s efficiency and curb appeal with high-quality replacement windows installed by the pros at Supe"
+  },
+  {
+   "href": "/replacement-showers/",
+   "text": "Showers   Transform your bathroom into a place of luxury with a 1-Day shower remodel by the experts at Superior Bath Sys"
+  },
+  {
+   "href": "https://www.energysmartrestoration.com/windows/",
+   "text": "Windows   Boost your home’s efficiency and curb appeal with high-quality replacement windows installed by the pros at Su"
+  },
+  {
+   "href": "https://www.energysmartrestoration.com/roofing/",
+   "text": "Roofing   Protect your greatest investment with a durable, weather-resistant new roof installed by the skilled contracto"
+  },
+  {
+   "href": "https://www.energysmartrestoration.com/siding/",
+   "text": "Siding   Transform your home’s exterior with beautiful, low-maintenance siding installed by the exterior specialists at "
+  },
+  {
+   "href": "https://www.energysmartrestoration.com/gutters/",
+   "text": "Gutters   Keep your foundation safe and dry with a high-performance gutter system installed by the drainage experts at S"
+  },
+  {
+   "href": "/",
+   "text": ""
+  },
+  {
+   "href": "tel:+13179423277",
+   "text": "(317) 942-3277"
+  },
+  {
+   "href": "/sitemap/",
+   "text": "Sitemap"
+  },
+  {
+   "href": "/privacy-policy/",
+   "text": "Privacy Policy"
+  },
+  {
+   "href": "/terms-conditions/",
+   "text": "Terms and Conditions"
+  },
+  {
+   "href": "/bathroom-remodeling/",
+   "text": "Bathroom Remodel"
+  },
+  {
+   "href": "/baths/",
+   "text": "Baths"
+  },
+  {
+   "href": "/replacement-showers/",
+   "text": "Showers"
+  },
+  {
+   "href": "/bath-conversions/tub-to-shower-conversion/",
+   "text": "Tub to Shower"
+  },
+  {
+   "href": "/walk-in-bathtubs/",
+   "text": "Walk-In Bathtubs"
+  },
+  {
+   "href": "/bathroom-remodeling/bathroom-renovation/",
+   "text": "Bathroom Renovation"
+  },
+  {
+   "href": "/about-us/",
+   "text": "About"
+  },
+  {
+   "href": "/reviews/",
+   "text": "Reviews"
+  },
+  {
+   "href": "/special-financing/",
+   "text": "Finance"
+  },
+  {
+   "href": "/blog/",
+   "text": "Blog"
+  },
+  {
+   "href": "/offers/",
+   "text": "Offers"
+  },
+  {
+   "href": "/contact-us/",
+   "text": "Contact Us"
+  },
+  {
+   "href": "/bathroom-remodeling/",
+   "text": "Bathroom Remodel"
+  },
+  {
+   "href": "/bathroom-remodeling/bathroom-renovation/",
+   "text": "Bathroom Renovation"
+  },
+  {
+   "href": "/bathroom-remodeling/bathroom-remodelers/",
+   "text": "Bathroom Remodelers"
+  },
+  {
+   "href": "/bath-conversions/",
+   "text": "Bath Conversions"
+  },
+  {
+   "href": "/bath-conversions/tub-to-shower-conversion/",
+   "text": "Tub To Shower"
+  },
+  {
+   "href": "/bath-conversions/shower-to-tub-conversion/",
+   "text": "Shower To Tub"
+  },
+  {
+   "href": "/baths/",
+   "text": "Baths"
+  },
+  {
+   "href": "/baths/bath-remodel/",
+   "text": "Bath Remodel"
+  },
+  {
+   "href": "/baths/bath-installers/",
+   "text": "Bath Installation"
+  },
+  {
+   "href": "/baths/one-day-bath/",
+   "text": "One-Day Baths"
+  },
+  {
+   "href": "/walk-in-bathtubs/",
+   "text": "Walk-In Bathtubs"
+  },
+  {
+   "href": "/baths/bath-surrounds/",
+   "text": "Bath Surrounds"
+  },
+  {
+   "href": "/replacement-showers/",
+   "text": "Showers"
+  },
+  {
+   "href": "/replacement-showers/shower-remodel/",
+   "text": "Shower Remodel"
+  },
+  {
+   "href": "/replacement-showers/baths-and-showers/",
+   "text": "Baths & Showers"
+  },
+  {
+   "href": "/replacement-showers/shower-surrounds/",
+   "text": "Shower Surrounds"
+  },
+  {
+   "href": "/replacement-showers/shower-enclosures/",
+   "text": "Shower Enclosures"
+  },
+  {
+   "href": "/replacement-showers/shower-doors/",
+   "text": "Shower Doors"
+  },
+  {
+   "href": "/about-us/",
+   "text": "About"
+  },
+  {
+   "href": "/reviews/",
+   "text": "Reviews"
+  },
+  {
+   "href": "/offers/special-financing/",
+   "text": "Special Financing"
+  },
+  {
+   "href": "/contact-us/",
+   "text": "Offers"
+  },
+  {
+   "href": "/blog/",
+   "text": "Blog"
+  },
+  {
+   "href": "/contact-us/",
+   "text": "Contact"
+  },
+  {
+   "href": "https://builtrightdigital.com/bath-remodelers/",
+   "text": ""
+  }
+ ],
+ "wp_meta_seo": {
+  "_yoast_wpseo_estimated-reading-time-minutes": "8",
+  "_yoast_wpseo_content_score": "90",
+  "_yoast_wpseo_meta-robots-noindex": "2",
+  "_metasync_plugin_sync_ts": "{\"yoast\":\"2026-09-16T14:37:48+00:00\"}",
+  "_metasync_otto_last_update": "1795847775",
+  "_metasync_otto_title": "Remodeling Payback & Energy Savings: How Upgrades Pay for Themselves | Superior Bath System",
+  "_metasync_otto_description": "Discover how bathroom remodeling and energy efficiency upgrades pay for themselves. Get a free estimate from Superior Bath System today.",
+  "_metasync_metatitle": "Remodeling Payback & Energy Savings: How Upgrades Pay for Themselves | Superior Bath System",
+  "_metasync_metadesc": "Discover how bathroom remodeling and energy efficiency upgrades pay for themselves. Get a free estimate from Superior Bath System today."
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "url": "https://www.superiorbathsystem.com/tag/acrylic-showers-fishers/",
+ "meta": {
+  "description": "Explore expert guides on acrylic showers in Fishers, IN. Discover remodeling tips, design trends, and maintenance insights for your bathroom project.",
+  "link:canonical": "https://www.superiorbathsystem.com/tag/acrylic-showers-fishers/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "acrylic showers fishers Archives - Superior Bath System",
+  "og:url": "https://www.superiorbathsystem.com/tag/acrylic-showers-fishers/",
+  "og:site_name": "Superior Bath System",
+  "twitter:card": "summary_large_image",
+  "robots": "noindex, follow"
+ },
+ "title_tag": "Acrylic Showers in Fishers, IN: Remodeling Insights & Guides | Superior Bath System",
+ "h1": [
+  "Superior Bath System Blog"
+ ],
+ "body_class": "archive tag tag-acrylic-showers-fishers tag-488 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-no-js hello-elementor-default elementor-page-628 elementor-default elementor-template-full-width elementor-kit-21",
+ "elementor_templates": [
+  [
+   "header",
+   "192"
+  ],
+  [
+   "archive",
+   "628"
+  ],
+  [
+   "footer",
+   "195"
+  ],
+  [
+   "popup",
+   "18068"
+  ],
+  [
+   "popup",
+   "188"
+  ],
+  [
+   "widget",
+   "15799"
+  ]
+ ],
+ "widgets": {
+  "heading": 1,
+  "button": 1,
+  "breadcrumbs": 1,
+  "posts": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "https://www.superiorbathsystem.com/tag/acrylic-showers-fishers/",
+     "url": "https://www.superiorbathsystem.com/tag/acrylic-showers-fishers/",
+     "name": "acrylic showers fishers Archives - Superior Bath System",
+     "isPartOf": {
+      "@id": "https://www.superiorbathsystem.com/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://www.superiorbathsystem.com/tag/acrylic-showers-fishers/#primaryimage"
+     },
+     "image": {
+      "@id": "https://www.superiorbathsystem.com/tag/acrylic-showers-fishers/#primaryimage"
+     },
+     "thumbnailUrl": "https://www.superiorbathsystem.com/wp-content/uploads/2026/04/acrylic-showers-in-hendricks-county-in-superior-bath-system.webp",
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://www.superiorbathsystem.com/tag/acrylic-showers-fishers/#primaryimage",
+     "url": "https://www.superiorbathsystem.com/wp-content/uploads/2026/04/acrylic-showers-in-hendricks-county-in-superior-bath-system.webp",
+     "contentUrl": "https://www.superiorbathsystem.com/wp-content/uploads/2026/04/acrylic-showers-in-hendricks-county-in-superior-bath-system.webp",
+     "width": 1024,
+     "height": 1024,
+     "caption": "Modern acrylic shower remodel with glass enclosure and tile surround in Hendricks County, IN."
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.superiorbathsystem.com/#website",
+     "url": "https://www.superiorbathsystem.com/",
+     "name": "Superior Bath System",
+     "description": "Indianapolis Bathroom Remodeling",
+     "publisher": {
+      "@id": "https://www.superiorbathsystem.com/#organization"
+     },
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.superiorbathsystem.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://www.superiorbathsystem.com/#organization",
+     "name": "Superior Bath System",
+     "url": "https://www.superiorbathsystem.com/",
+     "logo": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://www.superiorbathsystem.com/#/schema/logo/image/",
+      "url": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png",
+      "contentUrl": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png",
+      "width": 300,
+      "height": 92,
+      "caption": "Superior Bath System"
+     },
+     "image": {
+      "@id": "https://www.superiorbathsystem.com/#/schema/logo/image/"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "acrylic showers fishers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  }
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "18068",
+    "form_id": "5b478c3"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [],
+ "links": [
+  {
+   "href": "tel:13179423277",
+   "text": "CALL NOW! (317) 942-3277"
+  }
+ ],
+ "wp_meta_seo": {}
+}

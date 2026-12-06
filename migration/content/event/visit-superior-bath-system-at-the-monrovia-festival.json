@@ -1,0 +1,273 @@
+{
+ "url": "https://www.superiorbathsystem.com/event/visit-superior-bath-system-at-the-monrovia-festival/",
+ "meta": {
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "description": "Attending the Monrovia Festival Sept 11-13? Stop by the Superior Bath System booth to learn about our 1-day bath remodels and get a free quote!",
+  "link:canonical": "https://www.superiorbathsystem.com/event/visit-superior-bath-system-at-the-monrovia-festival/",
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "Monrovia Festival: Visit Our Booth | Superior Bath System",
+  "og:description": "Attending the Monrovia Festival Sept 11-13? Stop by the Superior Bath System booth to learn about our 1-day bath remodels and get a free quote!",
+  "og:url": "https://www.superiorbathsystem.com/event/visit-superior-bath-system-at-the-monrovia-festival/",
+  "og:site_name": "Superior Bath System",
+  "og:image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/09/monrovia-festival-logo.jpg",
+  "og:image:width": "529",
+  "og:image:height": "325",
+  "og:image:type": "image/jpeg",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Monrovia Festival: Visit Our Booth | Superior Bath System",
+  "twitter:label1": "Est. reading time",
+  "twitter:data1": "2 minutes",
+  "twitter:description": "When: September 11th, 12th, and 13th Where: Monrovia, IN Get ready for a fantastic weekend of community fun! Superior Bath System is proud to be a vendor at the annual...",
+  "twitter:image": "https://www.superiorbathsystem.com/wp-content/uploads/2026/09/monrovia-festival-logo.jpg"
+ },
+ "title_tag": "Monrovia Festival: Visit Our Booth | Superior Bath System",
+ "h1": [
+  "Visit Superior Bath System at the Monrovia Festival!"
+ ],
+ "body_class": "wp-singular tribe_events-template-default single single-tribe_events postid-18145 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor tribe-events-page-template tribe-no-js tribe-filter-live hello-elementor-default events-single tribe-events-style-full tribe-events-style-theme elementor-default elementor-kit-21",
+ "elementor_templates": [
+  [
+   "header",
+   "192"
+  ],
+  [
+   "section",
+   "15641"
+  ],
+  [
+   "footer",
+   "195"
+  ],
+  [
+   "popup",
+   "18068"
+  ],
+  [
+   "popup",
+   "188"
+  ],
+  [
+   "widget",
+   "15799"
+  ]
+ ],
+ "widgets": {
+  "heading": 17,
+  "icon-list": 6,
+  "html": 5,
+  "image": 4,
+  "text-editor": 4,
+  "nav-menu": 3,
+  "spacer": 2,
+  "divider": 2,
+  "form": 2,
+  "button": 1,
+  "social-icons": 1,
+  "premium-addon-fancy-text": 1
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "url": "https://www.superiorbathsystem.com",
+   "logo": "https://www.google.com/s2/favicons?sz=256&domain_url=https://www.superiorbathsystem.com",
+   "name": "Superior Bath System",
+   "description": "Superior Bath System is a bathroom remodeling company serving Greater Indianapolis and surrounding communities. A division of Energy Smart, Inc., the firm focuses on transforming bathrooms with solutions that enhance comfort, safety, and style. Since 2015, the company has emphasized a customer‑first approach, offering free quotes and attentive service throughout each project to deliver a reliable, stress‑reduced remodeling experience.\n\nThe company’s core services include full bathroom remodels, replacement baths and showers, one‑day bath projects, walk‑in bathtubs, and bath conversions such as tub‑to‑shower and shower‑to‑tub. Installations feature non‑porous acrylic systems and The Onyx Collection solid‑surface products available in a range of colors and patterns. Factory‑trained, certified installers tailor designs to each home’s layout and the homeowner’s preferences for usability and aesthetics.\n\nSuperior Bath System differentiates itself with efficient project timelines, often completing installations in as little as one day, while maintaining workmanship standards supported by industry‑leading manufacturer warranties. Easy‑to‑clean, low‑maintenance surfaces resist mold and mildew, and the company provides financing options to help homeowners start projects sooner. Periodic promotions and programs are highlighted to maximize value without compromising material quality or installation rigor.\n\nThe company primarily serves residential homeowners seeking to refresh outdated bathrooms, improve accessibility, or add safety features. Its offerings are well suited to households across life stages—from families seeking durable upgrades to seniors who benefit from the added security of walk‑in tubs and barrier‑free showers. Superior Bath System’s service footprint covers Indianapolis and many nearby cities and counties across Central Indiana.\n\nOperating from its Fishers, Indiana location, Superior Bath System provides phone support during weekday business hours and invites prospective clients to initiate projects via a brief online form or direct call. The team’s process emphasizes custom design, clear communication, and dependable installation, backed by strong local reviews and recognizable product and warranty credentials.",
+   "telephone": "(317) 942-3277",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "10089 Allisonville Rd suite c-3",
+     "addressLocality": "Fishers",
+     "addressCountry": "United States",
+     "postalCode": "46038"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": []
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.superiorbathsystem.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Events",
+       "item": "https://www.superiorbathsystem.com/events/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Visit Superior Bath System at the Monrovia Festival!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HomeAndConstructionBusiness",
+   "name": "Superior Bath System",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10089 Allisonville Rd suite c-3, ",
+    "addressLocality": "Fishers",
+    "addressRegion": "IN ",
+    "postalCode": "46038"
+   },
+   "image": "https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-system.png",
+   "email": "bath@superiorbathsystem.com",
+   "telePhone": "(317) 942-3277",
+   "url": "https://www.superiorbathsystem.com/",
+   "openingHours": "Mo,Tu,We,Th,Fr,Sa 0-0",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "0",
+     "closes": "0"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.933772",
+    "longitude": "-86.056306"
+   },
+   "priceRange": ""
+  }
+ ],
+ "faqs": [],
+ "forms": [
+  {
+   "name": "New Form",
+   "hidden": {
+    "post_id": "18068",
+    "form_id": "5b478c3",
+    "queried_id": "18145"
+   },
+   "fields": [
+    {
+     "name": "form_fields[field_7c1038a]",
+     "type": "text",
+     "placeholder": "First Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[lastname]",
+     "type": "text",
+     "placeholder": "Last Name",
+     "required": true
+    },
+    {
+     "name": "form_fields[email]",
+     "type": "email",
+     "placeholder": "Email",
+     "required": true
+    },
+    {
+     "name": "form_fields[phone]",
+     "type": "text",
+     "placeholder": "Phone Number",
+     "required": true
+    },
+    {
+     "name": "form_fields[field_e12a102]",
+     "type": "checkbox",
+     "placeholder": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif",
+   "alt": "Loading Events",
+   "width": null,
+   "height": null
+  },
+  {
+   "src": "https://www.superiorbathsystem.com/wp-content/uploads/2026/09/monrovia-festival-logo.jpg",
+   "alt": "Monrovia Festival & Community Association",
+   "width": "529",
+   "height": "325"
+  }
+ ],
+ "links": [
+  {
+   "href": "/events/",
+   "text": "« All Events"
+  },
+  {
+   "href": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20260911T000000/20260913T235959&text=Visit%20Superior%20Bath%20System%20at%20the%20Monrovia%20Festival%21&details=%3Cp+data-path-to-node%3D%223%22%3E%3Cb+data-path-to-node%3D%223%22+data-index-in-node%3D%220%22%3EWhen%3A%3C%2Fb%3E+September+11th%2C+12th%2C+and+13th%3C%2Fp%3E+%3Cp+data-path-to-node%3D%223%22%3E%3Cb+data-path-to-node%3D%223%22+data-index-in-node%3D%2237%22%3EWhere%3A%3C%2Fb%3E+Monrovia%2C+IN%3C%2Fp%3E+%3Cp+data-path-to-node%3D%224%22%3EGet+ready+for+a+fantastic+weekend+of+community+fun%21+%3Cb+data-path-to-node%3D%224%22+data-index-in-node%3D%2252%22%3ESuperior+Bath+System%3C%2Fb%3E+is+proud+to+be+a+vendor+at+the+annual+Monrovia+Festival+this+September+11th+through+13th.+Hosted+by+the+Monrovia+Festival+%26amp%3B+Community+Association%2C+this+beloved+local+tradition+is+the+perfect+place+to+enjoy+great+food%2C+browse+unique+craft+booths%2C+and+celebrate+with+neighbors.%3C%2Fp%3E+%3Cp+data-path-to-node%3D%225%22%3EWhile+you+are+out+enjoying+the+parade%2C+the+car+show%2C+and+the+festival+atmosphere%2C+make+sure+to+swing+by+the+Superior+Bath+System+booth%21+If+you%27ve+been+thinking+about+updating+your+home%2C+this+is+the+perfect+opportunity+to+chat+with+our+local+experts+in+a+relaxed%2C+no-pressure+environment.%3C%2Fp%3E+%3Cp+data-path-to-+%28View+Full+event+Description+Here%3A+https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2Fvisit-superior-bath-system-at-the-monrovia-festival%2F%29&location=Monrovia,%20IN,%2050%20Walnut%20St%20​Monrovia,%20Indiana%2046157&trp=false&ctz=UTC-5&sprop=website:https://www.superiorbathsystem.com",
+   "text": "Google Calendar"
+  },
+  {
+   "href": "/event/visit-superior-bath-system-at-the-monrovia-festival/?ical=1",
+   "text": "iCalendar"
+  },
+  {
+   "href": "https://outlook.office.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2026-09-11T00%3A00%3A00-04%3A00&enddt=2026-09-13T00%3A00%3A00&location=Monrovia,%20IN,%2050%20Walnut%20St%20​Monrovia,%20Indiana%2046157&subject=Visit%20Superior%20Bath%20System%20at%20the%20Monrovia%20Festival%21&body=%3Cp%20data-path-to-node%3D%223%22%3EWhen%3A%20September%2011th%2C%2012th%2C%20and%2013th%3C%2Fp%3E%3Cp%20data-path-to-node%3D%223%22%3EWhere%3A%20Monrovia%2C%20IN%3C%2Fp%3E%3Cp%20data-path-to-node%3D%224%22%3EGet%20ready%20for%20a%20fantastic%20weekend%20of%20community%20fun%21%20Superior%20Bath%20System%20is%20proud%20to%20be%20a%20vendor%20at%20the%20annual%20Monrovia%20Festival%20this%20September%2011th%20through%2013th.%20Hosted%20by%20the%20Monrovia%20Festival%20%26amp%3B%20Community%20Association%2C%20this%20beloved%20local%20tradition%20is%20the%20perfect%20place%20to%20enjoy%20great%20food%2C%20browse%20unique%20craft%20booths%2C%20and%20celebrate%20with%20neighbors.%3C%2Fp%3E%3Cp%20data-path-to-node%3D%225%22%3EWhile%20you%20are%20out%20enjoying%20the%20parade%2C%20the%20car%20show%2C%20and%20the%20festival%20atmosphere%2C%20make%20sure%20to%20swing%20by%20the%20Superior%20Bath%20System%20booth%21%20If%20you%27ve%20been%20thinking%20about%20updating%20your%20home%2C%20this%20is%20the%20perfect%20opportunity%20to%20chat%20with%20our%20local%20experts%20in%20a%20relaxed%2C%20no-pressure%20environment.%3C%2Fp%3E%3Cp%20data-path-to-node%3D%226%22%3EStop%20by%20our%20booth%20to%20discover%3A%3C%2Fp%3E%20%09%3Cp%20data-path-%20%28View%20Full%20Event%20Description%20Here%3A%20https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2Fvisit-superior-bath-system-at-the-monrovia-festival%2F%29",
+   "text": "Outlook 365"
+  },
+  {
+   "href": "https://outlook.live.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2026-09-11T00%3A00%3A00-04%3A00&enddt=2026-09-13T00%3A00%3A00&location=Monrovia,%20IN,%2050%20Walnut%20St%20​Monrovia,%20Indiana%2046157&subject=Visit%20Superior%20Bath%20System%20at%20the%20Monrovia%20Festival%21&body=%3Cp%20data-path-to-node%3D%223%22%3EWhen%3A%20September%2011th%2C%2012th%2C%20and%2013th%3C%2Fp%3E%3Cp%20data-path-to-node%3D%223%22%3EWhere%3A%20Monrovia%2C%20IN%3C%2Fp%3E%3Cp%20data-path-to-node%3D%224%22%3EGet%20ready%20for%20a%20fantastic%20weekend%20of%20community%20fun%21%20Superior%20Bath%20System%20is%20proud%20to%20be%20a%20vendor%20at%20the%20annual%20Monrovia%20Festival%20this%20September%2011th%20through%2013th.%20Hosted%20by%20the%20Monrovia%20Festival%20%26amp%3B%20Community%20Association%2C%20this%20beloved%20local%20tradition%20is%20the%20perfect%20place%20to%20enjoy%20great%20food%2C%20browse%20unique%20craft%20booths%2C%20and%20celebrate%20with%20neighbors.%3C%2Fp%3E%3Cp%20data-path-to-node%3D%225%22%3EWhile%20you%20are%20out%20enjoying%20the%20parade%2C%20the%20car%20show%2C%20and%20the%20festival%20atmosphere%2C%20make%20sure%20to%20swing%20by%20the%20Superior%20Bath%20System%20booth%21%20If%20you%27ve%20been%20thinking%20about%20updating%20your%20home%2C%20this%20is%20the%20perfect%20opportunity%20to%20chat%20with%20our%20local%20experts%20in%20a%20relaxed%2C%20no-pressure%20environment.%3C%2Fp%3E%3Cp%20data-path-to-node%3D%226%22%3EStop%20by%20our%20booth%20to%20discover%3A%3C%2Fp%3E%20%09%3Cp%20data-path-%20%28View%20Full%20Event%20Description%20Here%3A%20https%3A%2F%2Fwww.superiorbathsystem.com%2Fevent%2Fvisit-superior-bath-system-at-the-monrovia-festival%2F%29",
+   "text": "Outlook Live"
+  },
+  {
+   "href": "https://www.monroviafestival.com/",
+   "text": "https://www.monroviafestival.com/"
+  },
+  {
+   "href": "https://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=50+Walnut+St+%E2%80%8BMonrovia%2C+Indiana+46157",
+   "text": "+ Google Map"
+  }
+ ],
+ "wp_meta_seo": {
+  "metasync_advance_robots": "a:3:{s:11:\"max-snippet\";a:1:{s:6:\"length\";s:0:\"\";}s:17:\"max-video-preview\";a:1:{s:6:\"length\";s:0:\"\";}s:17:\"max-image-preview\";a:1:{s:6:\"length\";s:5:\"large\";}}",
+  "_metasync_og_enabled": "1",
+  "_metasync_og_title": "Auto Draft",
+  "_metasync_plugin_sync_ts": "{\"yoast\":\"2026-09-11T22:25:57+00:00\"}",
+  "_metasync_og_description": "Auto Draft",
+  "_metasync_og_image": "",
+  "_metasync_og_type": "article",
+  "_metasync_twitter_card": "summary_large_image",
+  "_metasync_twitter_site": "",
+  "_metasync_twitter_title": "Auto Draft",
+  "_metasync_twitter_description": "Auto Draft",
+  "_metasync_twitter_image": "",
+  "_metasync_twitter_image_alt": "",
+  "_metasync_og_url": "https://www.superiorbathsystem.com/event/visit-superior-bath-system-at-the-monrovia-festival/",
+  "_yoast_wpseo_primary_tribe_events_cat": "",
+  "_yoast_wpseo_title": "Visit Superior Bath System at the Monrovia Festival",
+  "_yoast_wpseo_metadesc": "Attending the Monrovia Festival Sept 11-13? Stop by the Superior Bath System booth to learn about our 1-day bath remodels and get a free quote!",
+  "_yoast_wpseo_content_score": "60",
+  "_yoast_wpseo_seo_title_score": "61",
+  "_yoast_wpseo_meta_description_score": "50",
+  "_yoast_wpseo_estimated-reading-time-minutes": "2",
+  "_metasync_otto_title": "Monrovia Festival: Visit Our Booth | Superior Bath System",
+  "_metasync_metatitle": "Monrovia Festival: Visit Our Booth | Superior Bath System",
+  "_metasync_otto_last_update": "1794910778",
+  "_metasync_otto_image_alt_data": "{\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/superior-bath-systems.png\":\"Superior Bath System logo featuring a blue and teal design with the slogan \"We Won't Let You Down,\" representing a business focused on high-quality bathroom renovations.\",\"https://www.superiorbathsystem.com/wp-content/uploads/2026/09/monrovia-festival-logo.jpg\":\"Monrovia Festival & Community Association\",\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/sbs-white-logo-e1749487533209.png\":\"Superior Bath System logo featuring stylized text and a circular design, promoting high-quality bathroom renovation services.\",\"https://www.superiorbathsystem.com/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif\":\"Loading animation indicating processing for event details at the Mansfield Mushroom Festival and Car Show, promoting Superior Bath System's bathroom remodeling services.\",\"https://www.superiorbathsystem.com/wp-content/uploads/2020/10/Built-by-Built-Right-Digital-Logo-White-300x38.png\":\"Built by Built Right Digital logo, featured on the Superior Bath System website, emphasizing quality design and renovation services.\"}",
+  "_metasync_otto_headings_data": "[{\"type\":\"h2\",\"current_value\":\"Details\",\"recommended_value\":\"Event Information and Location Details\"}]"
+ }
+}
