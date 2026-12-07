@@ -1,0 +1,95 @@
+{
+  "process": [
+    {
+      "title": "Free in-home estimate",
+      "text": "A Superior Bath System designer visits your home, listens to what you want to change, measures your bathroom, and talks through your options with no obligation."
+    },
+    {
+      "title": "Choose your design",
+      "text": "Pick the style, colors and patterns, hardware, and add-ons such as grab bars, benches, or glass doors. Your designer helps you narrow the choices."
+    },
+    {
+      "title": "Your system is built to measure",
+      "text": "Acrylic baths and showers are custom made to your bathroom's exact dimensions before installation day, which is what keeps the work in your home short."
+    },
+    {
+      "title": "Professional installation",
+      "text": "Trained installers remove the old fixtures and install the new system. Acrylic bath and shower systems can be installed in as little as one day; custom tile projects vary by project."
+    }
+  ],
+  "materials": [
+    {
+      "title": "Acrylic",
+      "text": "Custom-built acrylic baths, showers, and wall systems have a smooth, non-porous surface that resists mold and mildew and wipes clean, so there is no grout to scrub."
+    },
+    {
+      "title": "Onyx Collection",
+      "text": "Solid-surface shower bases, pans, and wall panels that give the look of luxury stone. The surface is non-porous and low maintenance, and all Onyx Collection products are guaranteed for life."
+    },
+    {
+      "title": "The look of tile, without the grout",
+      "text": "Wall systems come in marble, granite, and classic subway tile looks, and Dreamstone panels reproduce a subway tile pattern with no grout lines."
+    },
+    {
+      "title": "Easy care",
+      "text": "Cleaning guides for acrylic surfaces and shower doors are available on the care and maintenance page, covering recommended cleaners and what to avoid."
+    }
+  ],
+  "whyUs": [
+    {
+      "title": "Serving Central Indiana since 2015",
+      "text": "Superior Bath System is a Fishers-based division of Energy Smart, Inc. that has worked with hundreds of homeowners on bathroom remodels."
+    },
+    {
+      "title": "Our own installation crews",
+      "text": "Superior Bath System uses its own crews, and installers have factory and manufacturer-certified training."
+    },
+    {
+      "title": "Built to your bathroom",
+      "text": "Systems are custom built to your measurements by a trusted manufacturing partner in the USA, so they arrive ready to fit."
+    },
+    {
+      "title": "Acrylic and custom tile",
+      "text": "Fast one-day acrylic systems are the specialty, and the same team also builds custom tile showers and bathrooms when tile is the right choice."
+    },
+    {
+      "title": "Free, no-obligation consultation",
+      "text": "Meet a designer at home, get a straight answer on options, and see financing choices before you decide anything."
+    }
+  ],
+  "faqsExtra": [
+    {
+      "q": "How should I prepare my bathroom before the remodel?",
+      "a": "Superior Bath System recommends removing all of your belongings from the bathroom before work begins. That lets the crew work efficiently and helps prevent damage to your things."
+    },
+    {
+      "q": "Do you use your own crews or subcontractors?",
+      "a": "Superior Bath System uses its own crews. The company says its installers are the backbone of the business."
+    },
+    {
+      "q": "Do you only work on the tub or shower?",
+      "a": "No. In addition to the wet space, the team does floors, vanity tops, and more. Superior Bath System offers both polymer and man-made stone products for different needs."
+    },
+    {
+      "q": "What happens if something goes wrong during my project?",
+      "a": "The team works with you to fix any problem as quickly as possible, with the goal of your complete satisfaction. Superior Bath System does what it takes for customer satisfaction, and the team asks you to let it fix the problem."
+    },
+    {
+      "q": "How do I care for my new acrylic surfaces and shower doors?",
+      "a": "Superior Bath System publishes cleaning guides for acrylic surfaces and for shower doors, covering recommended cleaners, drain cleaners, glass care, and hardware care. You can find both PDFs on the care and maintenance page."
+    }
+  ],
+  "financing": {
+    "title": "Financing options that make starting easier",
+    "text": "Superior Bath System offers special financing programs with approved credit, so a bathroom project does not have to wait. No deposit is required for any of the financing programs, and most credit applications are reviewed in just seconds.",
+    "bullets": [
+      "No money down, 0% APR for 60 months with 60 equal monthly payments",
+      "$3,000 off your full bathroom remodel",
+      "$1,200 off your tub or shower replacement",
+      "Payments as low as $89 per month, or 18 months no payment, no interest",
+      "Shorter 0% introductory programs and longer-term options for approved credit",
+      "Apply securely on your representative's tablet or through the financing application website",
+      "Only certain bathroom setups qualify; restrictions apply and approval is based on credit"
+    ]
+  }
+}

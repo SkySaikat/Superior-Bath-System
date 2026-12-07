@@ -1,7 +1,7 @@
 ---
 url: "/blog/eco-friendly-elegant-modern-shower-enclosures-for-greenfield-homeowners/"
 type: "blog-post"
-title: "Eco-Friendly &amp; Elegant: Modern Shower Enclosures for Greenfield Homeowners"
+title: "Eco-Friendly & Elegant: Modern Shower Enclosures for Greenfield Homeowners"
 h1: "Modern Eco-Friendly Shower Enclosures for Greenfield Homes"
 seo_title: "Eco-Friendly Shower Enclosures in Greenfield | Superior Bath System"
 seo_description: "Eco-friendly shower enclosures in Greenfield: Superior Bath System delivers 2026 sustainable designs and expert installations. Call now for a free estimate."

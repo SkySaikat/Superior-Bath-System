@@ -1,0 +1,9 @@
+{
+  "id": "concept-material-macro",
+  "model": "gemini-3.1-flash-image",
+  "purpose": "Abstract close-up of a smooth, glossy white solid-surface material with a soft light reflection, for the home page materials section. Illustrative, not a product swatch or project photo.",
+  "prompt": "Abstract macro photograph of a smooth glossy white solid-surface material with a gentle curved edge and soft light reflections, a faint hint of pale sky blue in the shadows, calm and minimal, extremely clean, no objects, no text, no logos, no people, no bathroom fixtures visible.",
+  "aspect": "4:3",
+  "generated": "2026-12-07T18:26:29.722Z",
+  "generatedByAI": true
+}

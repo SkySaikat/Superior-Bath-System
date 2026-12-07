@@ -1,0 +1,1541 @@
+[
+ {
+  "slug": "anderson",
+  "name": "Anderson",
+  "displayName": "Anderson, IN",
+  "type": "city",
+  "county": "Madison",
+  "region": "east",
+  "path": "/anderson/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "tub-to-shower-conversion",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": true
+ },
+ {
+  "slug": "avon",
+  "name": "Avon",
+  "displayName": "Avon, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/avon/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "bath-surrounds",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": true
+ },
+ {
+  "slug": "beech-grove",
+  "name": "Beech Grove",
+  "displayName": "Beech Grove, IN",
+  "type": "city",
+  "county": "Marion",
+  "region": "central",
+  "path": "/beech-grove/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "bloomington",
+  "name": "Bloomington",
+  "displayName": "Bloomington, IN",
+  "type": "city",
+  "county": "Monroe",
+  "region": "outlying",
+  "path": "/bloomington/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "one-day-bath",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "boggstown",
+  "name": "Boggstown",
+  "displayName": "Boggstown, IN",
+  "type": "town",
+  "county": "Shelby",
+  "region": "south",
+  "path": "/boggstown/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "boone-county",
+  "name": "Boone County",
+  "displayName": "Boone County, IN",
+  "type": "county",
+  "county": "Boone",
+  "region": "north",
+  "path": null,
+  "services": [],
+  "hasHub": false,
+  "extraPages": [
+   {
+    "label": "Bathroom remodeling in Boone County",
+    "path": "/bathroom-remodeling-boone-county-in/"
+   },
+   {
+    "label": "Replacement bathtubs in Boone County",
+    "path": "/boone-county-in-replacement-bathtubs/"
+   }
+  ],
+  "popular": false
+ },
+ {
+  "slug": "brownsburg",
+  "name": "Brownsburg",
+  "displayName": "Brownsburg, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/brownsburg/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "shower-enclosures",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": true
+ },
+ {
+  "slug": "camby",
+  "name": "Camby",
+  "displayName": "Camby, IN",
+  "type": "town",
+  "county": "Marion",
+  "region": "central",
+  "path": "/camby/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "carmel",
+  "name": "Carmel",
+  "displayName": "Carmel, IN",
+  "type": "city",
+  "county": "Hamilton",
+  "region": "north",
+  "path": "/carmel/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "shower-doors"
+  ],
+  "hasHub": true,
+  "popular": true
+ },
+ {
+  "slug": "cicero",
+  "name": "Cicero",
+  "displayName": "Cicero, IN",
+  "type": "town",
+  "county": "Hamilton",
+  "region": "north",
+  "path": "/cicero/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "clayton",
+  "name": "Clayton",
+  "displayName": "Clayton, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/clayton/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "clermont",
+  "name": "Clermont",
+  "displayName": "Clermont, IN",
+  "type": "town",
+  "county": "Marion",
+  "region": "central",
+  "path": "/clermont/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "cloverdale",
+  "name": "Cloverdale",
+  "displayName": "Cloverdale, IN",
+  "type": "town",
+  "county": "Putnam",
+  "region": "west",
+  "path": "/cloverdale/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "coatesville",
+  "name": "Coatesville",
+  "displayName": "Coatesville, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/coatesville/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "columbus",
+  "name": "Columbus",
+  "displayName": "Columbus, IN",
+  "type": "city",
+  "county": "Bartholomew",
+  "region": "south",
+  "path": "/columbus/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "tub-to-shower-conversion",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "country-club-heights",
+  "name": "Country Club Heights",
+  "displayName": "Country Club Heights, IN",
+  "type": "town",
+  "county": "Madison",
+  "region": "east",
+  "path": "/country-club-heights/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "daleville",
+  "name": "Daleville",
+  "displayName": "Daleville, IN",
+  "type": "town",
+  "county": "Delaware",
+  "region": "east",
+  "path": "/daleville/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "danville",
+  "name": "Danville",
+  "displayName": "Danville, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/danville/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "edinburgh",
+  "name": "Edinburgh",
+  "displayName": "Edinburgh, IN",
+  "type": "town",
+  "county": "Johnson",
+  "region": "south",
+  "path": "/edinburgh/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "fairland",
+  "name": "Fairland",
+  "displayName": "Fairland, IN",
+  "type": "town",
+  "county": "Shelby",
+  "region": "south",
+  "path": "/fairland/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "fishers",
+  "name": "Fishers",
+  "displayName": "Fishers, IN",
+  "type": "city",
+  "county": "Hamilton",
+  "region": "north",
+  "path": "/fishers/",
+  "services": [
+   "accessible-bathroom-remodel"
+  ],
+  "hasHub": true,
+  "popular": true
+ },
+ {
+  "slug": "fortville",
+  "name": "Fortville",
+  "displayName": "Fortville, IN",
+  "type": "town",
+  "county": "Hancock",
+  "region": "east",
+  "path": "/fortville/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "one-day-bath",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "fountaintown",
+  "name": "Fountaintown",
+  "displayName": "Fountaintown, IN",
+  "type": "town",
+  "county": "Shelby",
+  "region": "south",
+  "path": "/fountaintown/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "franklin",
+  "name": "Franklin",
+  "displayName": "Franklin, IN",
+  "type": "city",
+  "county": "Johnson",
+  "region": "south",
+  "path": "/franklin/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "frankton",
+  "name": "Frankton",
+  "displayName": "Frankton, IN",
+  "type": "town",
+  "county": "Madison",
+  "region": "east",
+  "path": "/frankton/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "friendswood",
+  "name": "Friendswood",
+  "displayName": "Friendswood, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/friendswood/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "greencastle",
+  "name": "Greencastle",
+  "displayName": "Greencastle, IN",
+  "type": "city",
+  "county": "Putnam",
+  "region": "west",
+  "path": "/greencastle/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "greenfield",
+  "name": "Greenfield",
+  "displayName": "Greenfield, IN",
+  "type": "city",
+  "county": "Hancock",
+  "region": "east",
+  "path": "/greenfield/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "bathroom-remodelers",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": true
+ },
+ {
+  "slug": "greensburg",
+  "name": "Greensburg",
+  "displayName": "Greensburg, IN",
+  "type": "city",
+  "county": "Decatur",
+  "region": "south",
+  "path": "/greensburg/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "greenwood",
+  "name": "Greenwood",
+  "displayName": "Greenwood, IN",
+  "type": "city",
+  "county": "Johnson",
+  "region": "south",
+  "path": "/greenwood/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "bath-installation",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": true
+ },
+ {
+  "slug": "hamilton-county",
+  "name": "Hamilton County",
+  "displayName": "Hamilton County, IN",
+  "type": "county",
+  "county": "Hamilton",
+  "region": "north",
+  "path": "/hamilton-county/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "hancock-county",
+  "name": "Hancock County",
+  "displayName": "Hancock County, IN",
+  "type": "county",
+  "county": "Hancock",
+  "region": "east",
+  "path": null,
+  "services": [],
+  "hasHub": false,
+  "extraPages": [
+   {
+    "label": "Acrylic showers in Hancock County",
+    "path": "/acrylic-showers-hancock-county-in/"
+   }
+  ],
+  "popular": false
+ },
+ {
+  "slug": "hendricks-county",
+  "name": "Hendricks County",
+  "displayName": "Hendricks County, IN",
+  "type": "county",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/hendricks-county/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "henry-county",
+  "name": "Henry County",
+  "displayName": "Henry County, IN",
+  "type": "county",
+  "county": "Henry",
+  "region": "east",
+  "path": null,
+  "services": [],
+  "hasHub": false,
+  "popular": false
+ },
+ {
+  "slug": "homecroft",
+  "name": "Homecroft",
+  "displayName": "Homecroft, IN",
+  "type": "town",
+  "county": "Marion",
+  "region": "central",
+  "path": "/homecroft/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "howard-county",
+  "name": "Howard County",
+  "displayName": "Howard County, IN",
+  "type": "county",
+  "county": "Howard",
+  "region": "north",
+  "path": null,
+  "services": [],
+  "hasHub": false,
+  "popular": false
+ },
+ {
+  "slug": "indianapolis",
+  "name": "Indianapolis",
+  "displayName": "Indianapolis, IN",
+  "type": "city",
+  "county": "Marion",
+  "region": "central",
+  "path": "/marion-county/",
+  "services": [],
+  "hasHub": false,
+  "extraPages": [
+   {
+    "label": "Accessible bathrooms in Indianapolis",
+    "path": "/accessible-bathroom-indianapolis-in/"
+   }
+  ],
+  "popular": true
+ },
+ {
+  "slug": "ingalls",
+  "name": "Ingalls",
+  "displayName": "Ingalls, IN",
+  "type": "town",
+  "county": "Madison",
+  "region": "east",
+  "path": "/ingalls/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "jamestown",
+  "name": "Jamestown",
+  "displayName": "Jamestown, IN",
+  "type": "town",
+  "county": "Boone",
+  "region": "north",
+  "path": "/jamestown/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "johnson-county",
+  "name": "Johnson County",
+  "displayName": "Johnson County, IN",
+  "type": "county",
+  "county": "Johnson",
+  "region": "south",
+  "path": null,
+  "services": [],
+  "hasHub": false,
+  "extraPages": [
+   {
+    "label": "Replacement bathtubs in Johnson County",
+    "path": "/replacement-bathtubs-johnson-county-in/"
+   }
+  ],
+  "popular": false
+ },
+ {
+  "slug": "kirklin",
+  "name": "Kirklin",
+  "displayName": "Kirklin, IN",
+  "type": "town",
+  "county": "Clinton",
+  "region": "north",
+  "path": "/kirklin/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "lafayette",
+  "name": "Lafayette",
+  "displayName": "Lafayette, IN",
+  "type": "city",
+  "county": "Tippecanoe",
+  "region": "outlying",
+  "path": "/lafayette/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "lapel",
+  "name": "Lapel",
+  "displayName": "Lapel, IN",
+  "type": "town",
+  "county": "Madison",
+  "region": "east",
+  "path": "/lapel/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "lawrence",
+  "name": "Lawrence",
+  "displayName": "Lawrence, IN",
+  "type": "city",
+  "county": "Marion",
+  "region": "central",
+  "path": "/lawrence/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "shower-surrounds",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "lebanon",
+  "name": "Lebanon",
+  "displayName": "Lebanon, IN",
+  "type": "city",
+  "county": "Boone",
+  "region": "north",
+  "path": "/lebanon/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "little-point",
+  "name": "Little Point",
+  "displayName": "Little Point, IN",
+  "type": "town",
+  "county": "Morgan",
+  "region": "west",
+  "path": "/little-point/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "lizton",
+  "name": "Lizton",
+  "displayName": "Lizton, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/lizton/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "madison-county",
+  "name": "Madison County",
+  "displayName": "Madison County, IN",
+  "type": "county",
+  "county": "Madison",
+  "region": "east",
+  "path": null,
+  "services": [],
+  "hasHub": false,
+  "extraPages": [
+   {
+    "label": "Shower surrounds in Madison County",
+    "path": "/shower-surrounds-madison-county-in/"
+   }
+  ],
+  "popular": false
+ },
+ {
+  "slug": "marion-county",
+  "name": "Marion County",
+  "displayName": "Marion County, IN",
+  "type": "county",
+  "county": "Marion",
+  "region": "central",
+  "path": "/marion-county/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "markleville",
+  "name": "Markleville",
+  "displayName": "Markleville, IN",
+  "type": "town",
+  "county": "Madison",
+  "region": "east",
+  "path": "/markleville/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "martinsville",
+  "name": "Martinsville",
+  "displayName": "Martinsville, IN",
+  "type": "city",
+  "county": "Morgan",
+  "region": "west",
+  "path": "/martinsville/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "maxwell",
+  "name": "Maxwell",
+  "displayName": "Maxwell, IN",
+  "type": "town",
+  "county": "Hancock",
+  "region": "east",
+  "path": "/maxwell/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "mccordsville",
+  "name": "McCordsville",
+  "displayName": "McCordsville, IN",
+  "type": "town",
+  "county": "Hancock",
+  "region": "east",
+  "path": "/mccordsville/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "mechanicsburg",
+  "name": "Mechanicsburg",
+  "displayName": "Mechanicsburg, IN",
+  "type": "town",
+  "county": null,
+  "region": "outlying",
+  "path": "/mechanicsburg/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "meridian-hills",
+  "name": "Meridian Hills",
+  "displayName": "Meridian Hills, IN",
+  "type": "town",
+  "county": "Marion",
+  "region": "central",
+  "path": "/meridian-hills/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "middletown",
+  "name": "Middletown",
+  "displayName": "Middletown, IN",
+  "type": "town",
+  "county": "Henry",
+  "region": "east",
+  "path": "/middletown/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "monrovia",
+  "name": "Monrovia",
+  "displayName": "Monrovia, IN",
+  "type": "town",
+  "county": "Morgan",
+  "region": "west",
+  "path": "/monrovia/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "mooresville",
+  "name": "Mooresville",
+  "displayName": "Mooresville, IN",
+  "type": "town",
+  "county": "Morgan",
+  "region": "west",
+  "path": "/mooresville/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "morgan-county",
+  "name": "Morgan County",
+  "displayName": "Morgan County, IN",
+  "type": "county",
+  "county": "Morgan",
+  "region": "west",
+  "path": "/morgan-county/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "morristown",
+  "name": "Morristown",
+  "displayName": "Morristown, IN",
+  "type": "town",
+  "county": "Shelby",
+  "region": "south",
+  "path": "/morristown/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "new-palestine",
+  "name": "New Palestine",
+  "displayName": "New Palestine, IN",
+  "type": "town",
+  "county": "Hancock",
+  "region": "east",
+  "path": "/new-palestine/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "noblesville",
+  "name": "Noblesville",
+  "displayName": "Noblesville, IN",
+  "type": "city",
+  "county": "Hamilton",
+  "region": "north",
+  "path": "/noblesville/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "bathroom-renovation",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "shower-remodel",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": true
+ },
+ {
+  "slug": "north-salem",
+  "name": "North Salem",
+  "displayName": "North Salem, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/north-salem/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "pendleton",
+  "name": "Pendleton",
+  "displayName": "Pendleton, IN",
+  "type": "town",
+  "county": "Madison",
+  "region": "east",
+  "path": "/pendleton/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "pittsboro",
+  "name": "Pittsboro",
+  "displayName": "Pittsboro, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/pittsboro/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "plainfield",
+  "name": "Plainfield",
+  "displayName": "Plainfield, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/plainfield/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "one-day-baths",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": true
+ },
+ {
+  "slug": "providence",
+  "name": "Providence",
+  "displayName": "Providence, IN",
+  "type": "town",
+  "county": "Johnson",
+  "region": "south",
+  "path": "/providence/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "rocklane",
+  "name": "Rocklane",
+  "displayName": "Rocklane, IN",
+  "type": "town",
+  "county": "Johnson",
+  "region": "south",
+  "path": "/rocklane/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "rush-county",
+  "name": "Rush County",
+  "displayName": "Rush County, IN",
+  "type": "county",
+  "county": "Rush",
+  "region": "east",
+  "path": null,
+  "services": [],
+  "hasHub": false,
+  "popular": false
+ },
+ {
+  "slug": "shelby-county",
+  "name": "Shelby County",
+  "displayName": "Shelby County, IN",
+  "type": "county",
+  "county": "Shelby",
+  "region": "south",
+  "path": null,
+  "services": [],
+  "hasHub": false,
+  "popular": false
+ },
+ {
+  "slug": "shelbyville",
+  "name": "Shelbyville",
+  "displayName": "Shelbyville, IN",
+  "type": "city",
+  "county": "Shelby",
+  "region": "south",
+  "path": "/shelbyville/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "sheridan",
+  "name": "Sheridan",
+  "displayName": "Sheridan, IN",
+  "type": "town",
+  "county": "Hamilton",
+  "region": "north",
+  "path": "/sheridan/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "smith-valley",
+  "name": "Smith Valley",
+  "displayName": "Smith Valley, IN",
+  "type": "town",
+  "county": "Johnson",
+  "region": "south",
+  "path": "/smith-valley/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "southport",
+  "name": "Southport",
+  "displayName": "Southport, IN",
+  "type": "city",
+  "county": "Marion",
+  "region": "central",
+  "path": "/southport/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "speedway",
+  "name": "Speedway",
+  "displayName": "Speedway, IN",
+  "type": "town",
+  "county": "Marion",
+  "region": "central",
+  "path": "/speedway/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "springtown",
+  "name": "Springtown",
+  "displayName": "Springtown, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/springtown/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "stilesville",
+  "name": "Stilesville",
+  "displayName": "Stilesville, IN",
+  "type": "town",
+  "county": "Hendricks",
+  "region": "west",
+  "path": "/stilesville/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "terhune",
+  "name": "Terhune",
+  "displayName": "Terhune, IN",
+  "type": "town",
+  "county": "Boone",
+  "region": "north",
+  "path": "/terhune/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "tipton-county",
+  "name": "Tipton County",
+  "displayName": "Tipton County, IN",
+  "type": "county",
+  "county": "Tipton",
+  "region": "north",
+  "path": null,
+  "services": [],
+  "hasHub": false,
+  "popular": false
+ },
+ {
+  "slug": "ulen",
+  "name": "Ulen",
+  "displayName": "Ulen, IN",
+  "type": "town",
+  "county": "Boone",
+  "region": "north",
+  "path": "/ulen/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "warren-park",
+  "name": "Warren Park",
+  "displayName": "Warren Park, IN",
+  "type": "town",
+  "county": "Marion",
+  "region": "central",
+  "path": "/warren-park/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "westfield",
+  "name": "Westfield",
+  "displayName": "Westfield, IN",
+  "type": "city",
+  "county": "Hamilton",
+  "region": "north",
+  "path": "/westfield/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "shower-to-tub-conversion",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": true
+ },
+ {
+  "slug": "westport",
+  "name": "Westport",
+  "displayName": "Westport, IN",
+  "type": "town",
+  "county": "Decatur",
+  "region": "south",
+  "path": "/westport/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "whiteland",
+  "name": "Whiteland",
+  "displayName": "Whiteland, IN",
+  "type": "town",
+  "county": "Johnson",
+  "region": "south",
+  "path": "/whiteland/",
+  "services": [
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": false
+ },
+ {
+  "slug": "zionsville",
+  "name": "Zionsville",
+  "displayName": "Zionsville, IN",
+  "type": "town",
+  "county": "Boone",
+  "region": "north",
+  "path": "/zionsville/",
+  "services": [
+   "accessible-bathroom-remodel",
+   "bath-conversions",
+   "new-bathtubs",
+   "replacement-bathtubs",
+   "replacement-showers",
+   "shower-enclosures",
+   "walk-in-bathtubs"
+  ],
+  "hasHub": true,
+  "popular": true
+ }
+]

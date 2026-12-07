@@ -1,7 +1,7 @@
 ---
 url: "/care-and-maintenance/"
 type: "page"
-title: "Care &amp; Maintenance"
+title: "Care & Maintenance"
 h1: "Bathroom Surface Care & Maintenance Guide by Superior Bath System"
 seo_title: "Bathroom Care & Maintenance Guide | Superior Bath System"
 seo_description: "Superior Bath System: Expert tips for caring for your bathroom surfaces. Ensure longevity & pristine condition. Read our guide."

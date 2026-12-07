@@ -1,7 +1,7 @@
 ---
 url: "/wall-colors/"
 type: "page"
-title: "Premium Wall Colors &amp; Patterns"
+title: "Premium Wall Colors & Patterns"
 h1: "Premium Wall Colors & Patterns"
 seo_title: "Bath and Shower Wall Colors in Fishers, IN | Superior Bath System"
 seo_description: "Superior Bath System offers custom bath and shower wall colors in Fishers, IN. Explore premium acrylic and solid-surface designs. Get a free estimate!"

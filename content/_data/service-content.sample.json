@@ -1,0 +1,25 @@
+{
+  "/acrylic-showers/": {
+    "intro": "A sample introduction used only to test the service template while the real content file is being written.",
+    "benefits": [
+      { "title": "Sample benefit one", "text": "Short supporting sentence for layout testing." },
+      { "title": "Sample benefit two", "text": "Short supporting sentence for layout testing." },
+      { "title": "Sample benefit three", "text": "Short supporting sentence for layout testing." }
+    ],
+    "process": [
+      { "title": "Sample step one", "text": "Describe the first step of the project." },
+      { "title": "Sample step two", "text": "Describe the second step of the project." },
+      { "title": "Sample step three", "text": "Describe the third step of the project." }
+    ],
+    "costFactors": [
+      { "title": "Size of the space", "text": "Larger footprints generally involve more materials and labor." },
+      { "title": "Style and finishes", "text": "Color, pattern and fixture choices change the overall scope." }
+    ],
+    "comparison": {
+      "title": "Acrylic compared with tile",
+      "columns": ["Acrylic", "Tile"],
+      "rows": [["Surface", "Seamless panels", "Grout lines"], ["Upkeep", "Wipe clean", "Periodic regrouting"]]
+    },
+    "faqs": [{ "q": "Sample question for layout testing?", "a": "Sample answer for layout testing." }]
+  }
+}

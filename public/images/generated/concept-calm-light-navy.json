@@ -1,0 +1,9 @@
+{
+  "id": "concept-calm-light-navy",
+  "model": "gemini-3.1-flash-image",
+  "purpose": "Soft abstract light-and-shadow atmosphere in navy and white for the home page process section. Abstract.",
+  "prompt": "Abstract soft diagonal light beams and gentle shadows on a smooth pale wall, white and light grey with a subtle deep navy blue accent, very minimal and calm, no objects, no text, no logos, no people.",
+  "aspect": "16:9",
+  "generated": "2026-12-07T18:26:38.835Z",
+  "generatedByAI": true
+}

@@ -24,7 +24,7 @@ export const OFFERS = {
   promoStrip: 'No money down, 0% APR for 60 months with 60 equal monthly payments*',
   promoCta: { label: 'Get qualified', href: '/special-financing/' },
   endDate: '01-01-2027',
-  lines: ['$3,000 off your full bathroom remodel', '$1,200 off your tub or shower replacement', 'Payments as low as $89 per month', 'or 18 months no payment, no interest'],
+  lines: ['$3,000 off your full bathroom remodel', '$1,200 off your tub or shower replacement', 'Payments as low as $89 per month', 'Or 18 months no payment, no interest'],
   disclosure: 'Only certain bathroom setups qualify, based on size and shape of footprint. Includes a new shower area, floor, vanity, vanity top, faucet and more. Not valued with any other offer. Restrictions apply. Restrictions apply and based on approved credit.',
 };
 
@@ -115,7 +115,7 @@ export const FOOTER_COLS: { title: string; links: [string, string][] }[] = [
 export const LANDING_PATHS = new Set(['/one-day-bath-promotion/', '/ads/', '/price-calculator/', '/bathroom-remodel/']);
 
 /** Pages with bespoke routes; the catch-all must not generate them. */
-export const BESPOKE_PATHS = new Set(['/', '/blog/', '/reviews/', '/events/', '/sitemap/']);
+export const BESPOKE_PATHS = new Set(['/', '/blog/', '/reviews/', '/events/', '/sitemap/', '/service-areas/']);
 
 export const FALLBACK_HEROES = [
   '/wp-content/uploads/2020/10/Indianapolis-Bathroom-remodeling-baths-showers-Indy-Superior-Bath-System-44.jpg',

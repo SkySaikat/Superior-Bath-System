@@ -30,11 +30,11 @@ faqs: []
 
 *Partner with the best bathroom remodelers in the Indianapolis neighborhood!*
 
-If you consider your options, when you are intending to start remodeling your bathroom and your property, you will want to put your remodeling project in the hands of a company you know you can count on. It’s easy to see that is why so many homeowners in Indianapolis and the neighboring area choose Superior Bath System for their **bathroom remodeling** plans.
+When you are ready to remodel your bathroom, you want a company you know you can count on. That is why so many homeowners in Indianapolis and the neighboring area choose Superior Bath System for their **bathroom remodeling** plans.
 
 ## Give Superior Bath System a Call
 
-If you are starting to renovate your bathroom with a fresh and perfectly installed replacement bathtub, give us a call. We have a holistic range of **bathroom remodeling** projects that are a just the pairing for your goals. Looking for top-notch Indianapolis bathroom remodeling? Give us a call today to get started!
+If you are starting to renovate your bathroom with a fresh and perfectly installed replacement bathtub, give us a call. We offer a full range of **bathroom remodeling** projects to match your goals. Looking for top-notch Indianapolis bathroom remodeling? Give us a call today to get started!
 
 - [Carmel, IN, USA](/carmel/)
 - [Fishers, IN, USA](/fishers/)

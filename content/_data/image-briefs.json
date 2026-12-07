@@ -28,5 +28,17 @@
     "purpose": "Soft sky-blue gradient with light haze for hero fallbacks behind text. Abstract.",
     "aspect": "16:9",
     "prompt": "Very soft abstract gradient from pale sky blue to white with a faint light haze, smooth and minimal, no objects, no text, no logos."
+  },
+  {
+    "id": "concept-material-macro",
+    "purpose": "Abstract close-up of a smooth, glossy white solid-surface material with a soft light reflection, for the home page materials section. Illustrative, not a product swatch or project photo.",
+    "aspect": "4:3",
+    "prompt": "Abstract macro photograph of a smooth glossy white solid-surface material with a gentle curved edge and soft light reflections, a faint hint of pale sky blue in the shadows, calm and minimal, extremely clean, no objects, no text, no logos, no people, no bathroom fixtures visible."
+  },
+  {
+    "id": "concept-calm-light-navy",
+    "purpose": "Soft abstract light-and-shadow atmosphere in navy and white for the home page process section. Abstract.",
+    "aspect": "16:9",
+    "prompt": "Abstract soft diagonal light beams and gentle shadows on a smooth pale wall, white and light grey with a subtle deep navy blue accent, very minimal and calm, no objects, no text, no logos, no people."
   }
 ]

@@ -11,7 +11,7 @@ const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/M
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/130.0 Safari/537.36';
 const [outDir, ...targets] = process.argv.slice(2);
 mkdirSync(outDir, { recursive: true });
-const port = 9333;
+const port = Number(process.env.CDP_PORT) || 9300 + Math.floor(Math.random() * 600);
 const chrome = spawn(CHROME, ['--headless=new', '--disable-gpu', '--hide-scrollbars', `--remote-debugging-port=${port}`,
   `--user-data-dir=${mkdtempSync(join(tmpdir(), 'sbs-shot-'))}`, 'about:blank'], { stdio: 'ignore' });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -47,7 +47,7 @@ for (const t of targets) {
   let [name, url] = [t.slice(0, t.indexOf('=')), t.slice(t.indexOf('=') + 1)];
   const mobile = url.endsWith('@mobile');
   if (mobile) url = url.slice(0, -7);
-  const width = mobile ? 390 : 1440, vh = mobile ? 844 : 900;
+  const width = mobile ? 390 : (Number(process.env.WIDTH) || 1440), vh = mobile ? 844 : 900;
   await send('Emulation.setDeviceMetricsOverride', { width, height: vh, deviceScaleFactor: 1, mobile });
   await send('Page.navigate', { url });
   await sleep(6000);

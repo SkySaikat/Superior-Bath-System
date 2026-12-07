@@ -1,7 +1,7 @@
 ---
 url: "/blog/the-2026-guide-to-walk-in-tubs-for-noblesville-seniors-their-families/"
 type: "blog-post"
-title: "The 2026 Guide to Walk-In Tubs for Noblesville Seniors &amp; Their Families"
+title: "The 2026 Guide to Walk-In Tubs for Noblesville Seniors & Their Families"
 h1: "Walk-In Bathtubs in Noblesville: 2026 Safety Guide for Seniors"
 seo_title: "Walk-In Tubs Guide for Noblesville Seniors | Superior Bath System"
 seo_description: "Walk-in tubs can help Noblesville seniors age in place with greater safety and comfort. Explore key features and benefits in this 2026 guide. Learn more today!"

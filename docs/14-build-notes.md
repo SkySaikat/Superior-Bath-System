@@ -85,3 +85,13 @@ Regenerate content after a re-crawl: run the scripts listed in `docs/README.md`,
 - Content improvements from doc 06 (answer blocks, FAQs, rewritten titles) are not started. `fm.answer` is read by the templates when present.
 - No hosting deployment, no DNS, nothing sent to the live WordPress site.
 - Lighthouse and axe runs have not been done.
+
+## Redesign round (2026-12-08)
+
+Five Sonnet 5.5 builders redesigned the site in parallel (design system and chrome, home page, service areas, page templates, service-page content), then three Opus 5.5 reviewers audited and fixed design, UI/UX, accessibility, SEO integrity and claims. Production build verified: 836/836 pages, 149/149 redirects, titles and descriptions identical to the live site.
+
+What changed: new design system (`app/globals.css`), refined header/footer, richer home page, a single canonical locations dataset (`content/_data/locations.json`, 85 areas, all shown as "City, IN", grouped by region with search), richer service pages from `content/_data/service-content.json`, cleaner blog/reviews/events/gallery/FAQ/pricing presentation, working filters, accessible quote form.
+
+Claims for the client to confirm (flagged by QA): "#1 rated", BBB A+, 4.8 / 301 reviews, "our own crews", walk-in tub timing (one day vs one to three days), "Made in the USA", "factory-trained and certified installers", Onyx lifetime guarantee wording, older home FAQ price ranges and 65 to 75 percent return. Offers disagree across pages (/ads/ vs quote band vs financing page); /pricing/ lost its package labels; /warranty/ is one sentence. Four extra phone numbers appear in page copy (probably call tracking).
+
+Open: `content/_data/home-extra.json` is written but not used by a page; city pages show FAQs without FAQPage schema; some migrated pages (/ads/) still have fused headings.

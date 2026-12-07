@@ -43,9 +43,9 @@ We offer the most flexible, various financing options available, including:
 
 ### PROGRAMS
 
-- [#1012] – 0% interest for 12 months, low monthly payments*
-- [#2006] – 0% interest for 6 months, NO payments, same as cash*
-- [#4132] – 9.99% APR for 120 months, $10,000 for only $132/ month!*
+- – 0% interest for 12 months, low monthly payments*
+- – 0% interest for 6 months, NO payments, same as cash*
+- – 9.99% APR for 120 months, $10,000 for only $132/ month!*
 
 No deposit required for any of our affordable financing programs!
 
